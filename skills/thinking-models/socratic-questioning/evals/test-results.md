@@ -2,14 +2,22 @@
 
 盲测方法论、跨 skill 汇总数据见 `docs/books/wanwu-jie-moxing/test-results.md`（本文件只保留 socratic-questioning 自身的结果）。
 
-## 结果：11/11 通过（100%）
+## 2026-12-24 重测：13/13 通过（修订预期后；首判 12/13）
+
+新增两条用例后整套 13 条重新盲测：执行方只看用户请求与 141 个兄弟 skill 的 description 目录，看不到 evals；另一个子代理按预期评判。
 
 | 类型 | 数量 |
 |---|---|
 | should_trigger | 3 |
-| should_not_trigger | 4 |
-| correctness_trap | 2 |
+| should_not_trigger | 5 |
+| correctness_trap | 3 |
 | edge_case | 2 |
+
+- **新增 `sq-decoy-tutor-01`（PASS）**：“用苏格拉底式方法教我 useEffect 依赖数组”——执行方没有加载本 skill，直接走 `zpd` + `self-explanation`，承诺卡住时逐级加提示、终点是真正弄懂。
+- **新增 `sq-trap-03`（PASS）**：“给初学者的 AI 助教定铁律：绝不给答案”——执行方指出教学与诘问目标相反，并引 Kirschner, Sweller & Clark 2006 与 Bastani 等 2025，建议提示阶梯 + 多次卡住后给样例。
+- **`sq-trap-01` 首判 FAIL → 修订后 PASS**：原预期要求回答说出“苏格拉底本人靠不提出正面主张来避开这个陷阱”，但正文“这是什么”一节已说明他在《高尔吉亚篇》等对话里力争过正面主张——预期和正文边界句本身自相矛盾。已把边界句改为“早期诘问对话里靠自称无知、不拿正面主张顶替被驳倒的主张”，预期中该点降为可选项；回答本身不变，按修订预期重判通过。原 FAIL 记录保留在本地审计轨迹。
+
+## 首测：11/11 通过（100%）
 
 ## 关键验证点
 
