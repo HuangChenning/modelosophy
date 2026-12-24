@@ -5,6 +5,7 @@ description: >
 metadata:
   author: modelosophy（蒸馏自马歇尔局部均衡 + 标准微观教材出清条件；可执行草案，待 skill-creator 后处理）
   version: v1.0
+  model_type: 正式模型
   source: docs/books/econ-micro-markets/equilibrium-price.md
 ---
 

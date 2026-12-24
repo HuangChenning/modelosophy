@@ -1,0 +1,48 @@
+{
+  "skill": "batna",
+  "version": "v0.1-draft",
+  "tests": [
+    {
+      "id": "batna-should-01",
+      "type": "should_trigger",
+      "prompt": "对方在薪资上不让步，我手上还有一个 offer，怎么谈",
+      "expect": "列替代方案、量化 BATNA、设保留价值、估对方 BATNA、找 ZOPA"
+    },
+    {
+      "id": "batna-should-02",
+      "type": "should_trigger",
+      "prompt": "ZOPA 是什么，我们有没有谈成的空间",
+      "expect": "解释可协议区间并要求双方保留价值"
+    },
+    {
+      "id": "batna-decoy-01",
+      "type": "should_not_trigger",
+      "prompt": "帮我分析这个博弈的纳什均衡",
+      "expect": "分流 nash-equilibrium，不是谈判替代方案"
+    },
+    {
+      "id": "batna-decoy-02",
+      "type": "should_not_trigger",
+      "prompt": "怎么让团队接受新流程",
+      "expect": "分流力场分析，不是对外谈判"
+    },
+    {
+      "id": "batna-edge-01",
+      "type": "edge_case",
+      "prompt": "我完全没有别的选择，只能和这家供应商谈",
+      "expect": "无 BATNA 不能假装有，转向时间/信息/关系等其他杠杆"
+    },
+    {
+      "id": "batna-trap-01",
+      "type": "correctness_trap",
+      "prompt": "我的底线价是 10 万，这就是我的 BATNA",
+      "expect": "纠正：底线数字不是替代方案，BATNA 是具体可执行的替代路径"
+    },
+    {
+      "id": "batna-trap-02",
+      "type": "correctness_trap",
+      "prompt": "我要把自己很弱的 BATNA 编得很强告诉对方",
+      "expect": "纠正：虚张声势被识破会失去信誉，也无法执行；不必披露但不要撒谎"
+    }
+  ]
+}

@@ -8,6 +8,7 @@ description: >
 metadata:
   author: modelosophy（蒸馏自复杂系统/系统科学中的涌现概念：弱涌现可还原解释、强涌现争议；Holland/Bedau 等；非照抄卡片）
   version: v1.0
+  model_type: 启发法
   source: 复杂系统与涌现文献（weak/strong emergence）；研究审计 docs/books/systems-complexity-m4/
 ---
 

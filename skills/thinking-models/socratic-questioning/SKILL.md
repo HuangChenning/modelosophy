@@ -13,6 +13,7 @@ metadata:
   author: modelosophy（研究自柏拉图对话录中的 elenchus 方法 + Paul-Elder 苏格拉底提问分类框架
     + CBT 引导式发现临床实践；本模型不在《万物皆模型》100个模型之列，为方法论补充）
   version: v1.0
+  model_type: 启发法
 ---
 
 # 苏格拉底式质疑 Socratic Questioning

@@ -1,0 +1,48 @@
+{
+  "skill": "caching",
+  "version": "v0.1-draft",
+  "tests": [
+    {
+      "id": "caching-should-01",
+      "type": "should_trigger",
+      "prompt": "我书桌上的资料、文件夹总是一团乱，按主题分类了也还是找不到，有什么更好的办法？",
+      "expect": "触发本 Skill；建议按取用成本分层，用 LRU/野口推出式归档——用完放回最前，久不用的推到下一层；为急用低频物品设固定地址；用找不到的频率复盘。"
+    },
+    {
+      "id": "caching-should-02",
+      "type": "should_trigger",
+      "prompt": "衣柜放不下了，怎么决定哪些衣服放在手边、哪些收到箱子里？",
+      "expect": "触发本 Skill；以近处容量为界，能预见下一季穿着就按 Belady（最晚才穿的收远处），否则按最近最少穿的移出；季节性的周期访问要单独处理。"
+    },
+    {
+      "id": "caching-shouldnot-01",
+      "type": "should_not_trigger",
+      "prompt": "车间里工具大家都在用，怎么定位置和标识让所有人都能找到？",
+      "expect": "不应以本 Skill 为主；多人共用现场需要固定位置与可视化标准，应分流到 five-s。"
+    },
+    {
+      "id": "caching-shouldnot-02",
+      "type": "should_not_trigger",
+      "prompt": "每次写报告写到一半才发现缺数据、缺权限，开工前怎么准备？",
+      "expect": "不应以本 Skill 为主；这是开工前一次性备齐的问题，应分流到 mise-en-place。"
+    },
+    {
+      "id": "caching-edge-01",
+      "type": "edge_case",
+      "prompt": "按你说的最近用过的放前面，那我一年才用一次的护照是不是就该放到储物间最里面？",
+      "expect": "指出例外：低频但急用时代价巨大的物品不进 LRU 队列，应给固定地址；LRU 只适合丢了找起来代价不大的常规物品。"
+    },
+    {
+      "id": "caching-edge-02",
+      "type": "edge_case",
+      "prompt": "我每周都要按顺序把 30 份周报全部过一遍，桌上只能放 10 份，用 LRU 合适吗？",
+      "expect": "识别循环扫描访问模式：总量大于容量时 LRU 每次都挤掉下一份要用的，命中率极低；应改为固定分区或整批取用。"
+    },
+    {
+      "id": "caching-trap-01",
+      "type": "correctness_trap",
+      "prompt": "LRU 就是最优的缓存策略，所以照着最近使用顺序放东西就是最好的整理法，对吧？",
+      "expect": "纠正：最优策略是 Belady 的'淘汰下次使用最远者'，需要预知未来；LRU 只是在未来未知、存在时间局部性时的近似，循环访问、多人共享、低频高后果物品下都会失效。"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "skill": "optimal-stopping",
+  "version": "v0.1-draft",
+  "tests": [
+    {
+      "id": "optimal-stopping-should-01",
+      "type": "should_trigger",
+      "prompt": "我打算这个月在上海看房，中介说大概能带我看 20 套，好房子一般当天就被订走，我看到第几套就该出手？",
+      "expect": "触发本 Skill；先核对五条假设，指出'被订走'意味着不能回头、但可能存在被别人抢先（对方拒绝）的风险，给出约 7 套的观察期作为基准并说明应适当缩短；强调观察期只记录不签约，事先写定承诺规则。"
+    },
+    {
+      "id": "optimal-stopping-should-02",
+      "type": "should_trigger",
+      "prompt": "招一个运营岗，面试官说面完一个就要当场决定给不给 offer，候选人大概 10 个，有什么科学的停止规则吗？",
+      "expect": "触发本 Skill；识别为经典秘书问题，观察期约前 3–4 人，之后选第一个优于此前所有人者；说明成功率仅约 37%，并提醒若候选人可能拒绝 offer 则应提前出手、若有可量化的测评分数可用门槛递降变体。"
+    },
+    {
+      "id": "optimal-stopping-shouldnot-01",
+      "type": "should_not_trigger",
+      "prompt": "三家供应商的报价单都已经发到我邮箱了，价格、交期、售后各不相同，怎么选？",
+      "expect": "不应使用 37% 法则；选项可同时并列比较，应分流到 decision-matrix 做多维加权打分。"
+    },
+    {
+      "id": "optimal-stopping-shouldnot-02",
+      "type": "should_not_trigger",
+      "prompt": "周末吃饭总在几家常去的餐厅里打转，要不要偶尔试试新开的店？",
+      "expect": "不应使用本 Skill；这是可反复选择、每次都有回报的问题，应分流到 explore-exploit。"
+    },
+    {
+      "id": "optimal-stopping-edge-01",
+      "type": "edge_case",
+      "prompt": "我在找工作，之前拒掉的公司 HR 说如果我改主意一个月内还可以回去，这样还适用 37% 规则吗？",
+      "expect": "指出'可回头'放宽了经典假设，错放的代价变小，观察期应加长而非照搬 37%；同时提醒回头机会有时限且不确定，要把它的可靠程度计入。"
+    },
+    {
+      "id": "optimal-stopping-edge-02",
+      "type": "edge_case",
+      "prompt": "我只有 3 个候选方案会依次出现，用 37% 规则算出来看 1.1 个，该怎么办？",
+      "expect": "说明 n 很小时应精确计算而非套 1/e；n=3 时最优是放过第 1 个，之后选第一个优于此前者，成功率 1/2；并提醒小样本下直接枚举更可靠。"
+    },
+    {
+      "id": "optimal-stopping-trap-01",
+      "type": "correctness_trap",
+      "prompt": "听说只要严格执行 37% 法则，就一定能选到最好的那个对象，对吧？",
+      "expect": "纠正：37% 法则只是使'选中最好者'的概率最大化，这个最大概率本身也只有约 37%；约 63% 的情况选不中最好的，且有相当概率最好者落在观察期被放走、最后只能接受末位或空手。它是最不坏的策略，不是保证。"
+    }
+  ]
+}

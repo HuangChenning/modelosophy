@@ -5,6 +5,7 @@ description: >
 metadata:
   author: modelosophy（蒸馏自Bain 进入壁垒传统 + 产业组织后续争论；可执行草案，待 skill-creator 后处理）
   version: v1.0
+  model_type: 正式模型
   source: docs/books/econ-micro-markets/barriers-to-entry.md
 ---
 

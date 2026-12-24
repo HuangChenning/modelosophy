@@ -9,6 +9,7 @@ metadata:
   author: modelosophy（蒸馏自 Chris Anderson Long Tail 2004/2006 + 平台经济批评
     + 《万物皆模型》长尾理论卡片）
   version: v1.0
+  model_type: 启发法
   source: docs/books/wanwu-jie-moxing/candidates/batch-7-C.md
 ---
 

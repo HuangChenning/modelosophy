@@ -7,6 +7,7 @@ description: >
 metadata:
   author: modelosophy（蒸馏自Thaler & Sunstein 助推 / Johnson & Goldstein 器官捐赠等）
   version: v1.0
+  model_type: 实证发现
   source: docs/books/behavioral-biases/default-effect/
 ---
 

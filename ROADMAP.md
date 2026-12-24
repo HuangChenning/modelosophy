@@ -2,6 +2,83 @@
 
 记录项目当前进展：哪些工作已经完整交付，哪些还在待办队列。按主题分组，而不是按时间顺序。
 
+## 已完成（草稿阶段）：对照 `kcchien/model-thinking` 补齐 29 个缺口模型 + 吸收查核纪律（2026-12-24）—— 待盲测
+
+来源：[kcchien/model-thinking](https://github.com/kcchien/model-thinking)（MIT；见 `THIRD_PARTY_NOTICES.md`）。对照其 10 个领域参考档（253 个旧条目合并后的 ~90 张卡片）做逐项去重后，补齐本库缺失的 **29** 个高/中优先级模型（正文全部按学科原始文献用简体中文独立重写，未翻译或复制其卡片原文），同时吸收其认识论三分法与入口对话纪律。全库 **407 → 436**，`v1.0` 仍为 **384**，**`v0.1-draft` 共 52 个**（含前两批 23 个）。
+
+- **方法论吸收**：
+  - `skills/_templates/EXECUTABLE_SKILL.md` 新增 `metadata.model_type`（`正式模型` / `实证发现` / `启发法`）与「模型性质」说明，并对全库 **436** 个 Skill 完成全量标注（启发法 208、正式模型 139、实证发现 89）。
+  - `thinking-models/thinking-partner` 升级：第 1 步改为“先给条件式暂定判断，再只问一个最可能推翻它的缺口”；补入事实/推论/假设三分、各方案对称标尺检查、未核事实标“待查”、不按模型投票；路由表扩至 **15 类问题、114 个条目**，evals 扩至 12 条。
+  - 既有 `v1.0` Skill 反哺修正：`hot-hand-fallacy` 写入 Miller & Sanjurjo（2018）短序列条件取样偏差并将第 3 步改为置换检验基准；`ten-thousand-hours` 写入 Macnamara 等（2014/2019）元分析与重复研究，防止“刻意练习万能论”。
+- **新建 29 个模型（均 `v0.1-draft`，各 7 条四类 evals）**：
+  - `decision-probability`（9）：`optimal-stopping`、`explore-exploit`、`real-options`、`overfitting`、`confidence-interval`、`law-of-large-numbers`、`wrap-decision`、`ergodicity`、`precautionary-principle`
+  - `systems-complexity`（7）：`weak-ties`、`structural-holes`、`information-cascade`、`echo-chamber`、`complex-contagion`、`dunbars-number`、`resilience`
+  - `behavioral-biases`（4）：`denominator-neglect`、`hedonic-adaptation`、`self-serving-bias`、`bystander-effect`
+  - `efficiency-execution`（2）：`scheduling-rules`、`caching`；`cognitive-thinking-tools`（2）：`constraint-relaxation`、`falsifiability`；`strategy-competition`（2）：`first-mover-advantage`、`red-queen-effect`
+  - `game-theory-models`（1）：`skin-in-the-game`；`learning-growth`（1）：`desirable-difficulties`；`econ-micro-markets`（1）：`marginal-thinking`
+
+苏格拉底式自检代表性修正（完整记录见本机 `docs/books/model-thinking-gaps/AUDIT.md`）：
+
+- `optimal-stopping`：澄清 37% 规则即使在五条假设全部满足时也有约 63% 概率选不中最佳；步骤先核对假设再给出阈值移动方向。
+- `ergodicity`：限定为特定观测量上的性质，区分保险风险池与保险公司自身资本路径，并写入 Doctor, Wakker & Wang（2020）对 Peters 批评期望效用理论的学界反驳。
+- `skin-in-the-game`：区分行动者与独立审计/裁判——后者若与被评判方成败绑定反而构成利益冲突。
+- `bystander-effect`：拆分“单个旁观者出手概率下降”与“至少一人出手概率仍高”（Philpot 等 2020），写明 Kitty Genovese 38 人叙事失实（Manning 等 2007）。
+- `dunbars-number` / `echo-chamber` / `hedonic-adaptation`：分别写明 Lindenfors 等 2021 宽置信区间批评、Guess / Nyhan 等关于算法过滤效应有限的实验证据、Lucas 2007 对失业/残疾适应不完全的纵贯证据，禁止当成普适定律。
+- `falsifiability`：用海王星 vs 火神星对照说明 Duhem-Quine 与 Lakatos 进步/退化修补，`model_type` 标为 `启发法`。
+
+刻意未补的条目：排序算法取舍、抖动/优先级反转（已作为 `scheduling-rules` 边界并由 `task-switching-cost`/`wip-limits` 覆盖）、去中介化、生态系统播种、学习平台期、系统边界与层级，以及对方仓库自己降级/移除的能力阶梯、蔡格尼克效应和毒物兴奋效应（hormesis）。
+
+待办：全部 52 个 `v0.1-draft` Skill 需补齐 `≥10` 条 evals、独立 sub-agent 盲测与原始文献逐条数字核查后方可升 `v1.0`；`model_type` 对既有 404 个 Skill 的批量标注中有约 20 个跨界条目（如 `efficient-market-hypothesis`、`broken-windows`、`bounded-rationality`、`laffer-curve`）存在合理口径分歧，后续精审时可复核。
+
+## 已完成（草稿阶段）：入口路由 `thinking-partner` + 补缺 12 个模型（2026-12-24）—— 待盲测
+
+来源：[mattnowdev/thinking-partner](https://github.com/mattnowdev/thinking-partner)（MIT；见 `THIRD_PARTY_NOTICES.md`）。该仓库只有 1 个 Skill 和 150 多条一句话模型清单，真正值得借鉴的是“怎么陪用户思考”的流程，而不是清单本身。全库 **394 → 407**，`v1.0` 仍是 384，**其余 23 个均为 `v0.1-draft`**。
+
+- **入口**：`thinking-models/thinking-partner`——六步流程（澄清 → 观察状态 → 选 2–3 个模型 → 一次一问应用 → 挑战 → 收尾，收尾含“需持续监控的假设”）、对话约定与反模式、13 类问题的路由表。触发描述刻意收窄：用户已点名模型时直接走该模型，事实问答与执行类请求不触发。
+- **补缺**：`batna`、`goodhart-law`、`regression-to-the-mean`、`simpsons-paradox`、`resulting-fallacy`、`regret-minimization`、`correlation-vs-causation`、`force-field-analysis`、`chesterton-fence`、`hanlons-razor`、`bright-spots`、`curse-of-knowledge`。
+
+苏格拉底式自检的发现（已在正文中修正）：
+
+- 该仓库的 GT0–GT7 “思考状态”分类没有学术出处，属作者自创；入口里改用有文献支持的机制（动机性推理 Kunda 1990、认知闭合需求 Kruglanski & Webster 1996、自我辩护 Tavris & Aronson、论证理论 Mercier & Sperber 2011），并明确“不要对用户说出标签”。
+- `regret-minimization`：同名但两种东西（Bezos 的想象式启发 vs Savage 的极小化最大后悔），分开写，避免概念偷换。
+- `goodhart-law`：流传最广的“德里眼镜蛇”缺乏可靠考证，改用河内捕鼠案例并标注。
+- `hanlons-razor`：出处有争议（Hanlon 1980 投稿，更早见 Heinlein 1941），标明是经验启发式而非定律；补大众排放作弊作为“剃刀不适用”的反例。
+- `resulting-fallacy`：2015 年超级碗案例有争议，标明；强调“失败都归运气”是同一谬误的镜像。
+- `simpsons-paradox`：不写“永远看分组”，写明取决于因果结构（混杂 vs 中间变量 / 碰撞点）。
+
+仍未补的（优先级较低或学科依据弱）：无知之幕（Rawls）、故障树、SCAMPER、设计思维、强制函数、Oblique Strategies，以及惯性 / 激活能 / 共振 / 协同演化这类多属比喻的物理与生物类比，后者容易做成伪模型，暂不建议建（注：风险共担与红皇后效应已在后续 `model-thinking` 批次按组织学与代理理论补入）。
+
+待办：这 13 个需走“≥10 条 evals + 独立 sub-agent 盲测 + 事实核查”才能升 `v1.0`；入口的路由表需要在新增 Skill 后重新生成（脚本在本会话临时目录，尚未入库）。例证中的具体数字与出处（Newton 敲歌 2.5%、Lewin 32% 对 3%、伯克利 44% / 35%、Knight Capital 约 4.4 亿美元、Tetlock 的专家人数与预测条数等）凭公开资料写成，升版前应逐条核对。
+
+## 已完成（草稿阶段）：改编导入 cc-thinking-skills 的 10 个思维模型（2026-12-24）—— 待盲测
+
+来源：[tjboudreaux/cc-thinking-skills](https://github.com/tjboudreaux/cc-thinking-skills)（MIT；见 `THIRD_PARTY_NOTICES.md`）。对比后只导入本库没有的概念，按学科原始文献重写为中文，补齐「例证 / 常见误用 / 相关模型」，新建 **10** 个，全库 **384 → 394**，其中 `v1.0` 仍是 384，**这 10 个是 `v0.1-draft`**。
+
+| Skill | 分类 | 主要来源 |
+| --- | --- | --- |
+| `cynefin` | systems-complexity | Snowden & Kurtz 2003；Snowden & Boone 2007 |
+| `circle-of-competence` | thinking-models | Buffett 1996 致股东信；Munger |
+| `map-territory` | thinking-models | Korzybski 1931/1933 |
+| `via-negativa` | thinking-models | Taleb 2012；Adams 等 2021 Nature |
+| `effectuation` | strategy-competition | Sarasvathy 2001 / 2008 |
+| `jobs-to-be-done` | strategy-competition | Christensen 等 2016；Ulwick；Moesta |
+| `kepner-tregoe` | decision-probability | Kepner & Tregoe 1965；Mill 求异法 |
+| `margin-of-safety` | decision-probability | Graham 1934/1949；Feynman 附录 F |
+| `lindy-effect` | systems-classic-effects | Goldman 1964；Mandelbrot 1982；Taleb 2012；Daepp 等 2015 |
+| `steel-manning` | cognitive-thinking-tools | Mill 1859；Rapoport 规则（Dennett 2013）；Kahneman & Klein 2009 |
+
+未导入：`model-router`、`model-combination`（面向其自身 Skill 集合的路由元技能，在本库无对象）、`scientific-method`（与已有 `hypothesis-testing` 重叠），以及 15 个与本库已有 Skill 同概念的条目。
+
+苏格拉底式自检的发现（已在正文中修正）：
+
+- `circle-of-competence`：该外部条目把概念改写成了“AI 回答的事实依据检查”，偏离 Buffett/Munger 的原意；本库回归原始含义，把 AI 用法降为“延伸应用”并标注。
+- `margin-of-safety`：外部条目的“1.2×–3×”缓冲带没有可靠来源，未采用，改为用同类历史误差分布定缓冲，并补上 Feynman 对“把观察到的偏离当作余量”的批评。
+- `lindy-effect`：补上 Daepp 等 2015 的反例（公司死亡率与年龄近似无关），并明确“锁定而非质量”会让存活失去信息量。
+- `steel-manning`：补上“重建的最强版本可能并非对方主张”的局限，要求让对方确认。
+- `jobs-to-be-done`：说明不同流派对 “job” 的定义不一致，且奶昔案例属说明性叙述而非已验证实验。
+
+待办：这 10 个需走“≥10 条 evals + 独立 sub-agent 盲测 + 事实核查”才能升 `v1.0`；目前各只有 7 条自写用例，**从未被独立盲测**。例证中的具体数字（Greenland / Africa 面积比、Wells Fargo 账户数、奶昔 40%、Choosing Wisely 起始年份等）凭公开资料写成，升版前应逐条核对出处。
+
 ## 已完成：蒸馏 2 个高价值 Skill (ITR / SCQA) 补齐华为三大主流程与叙事开场（2026-08-23）—— 事后发现并修正 1 处重复
 
 通过 `search_web` 检索权威资料，蒸馏并交付 2 个高价值 Skill：

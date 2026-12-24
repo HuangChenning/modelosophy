@@ -11,6 +11,7 @@ metadata:
   author: modelosophy（蒸馏自微观经济学 sunk cost + Arkes & Blumer 沉没成本效应 + Staw 承诺升级
     + 《万物皆模型》100个思维模型卡片，cangjie-skill 阶段2产出）
   version: v1.0
+  model_type: 实证发现
   source: docs/books/wanwu-jie-moxing/candidates/{framework,case,principle,counter-example}.md
 ---
 

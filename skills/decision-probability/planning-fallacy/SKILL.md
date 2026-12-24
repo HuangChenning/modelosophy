@@ -8,6 +8,7 @@ description: >
 metadata:
   author: modelosophy（蒸馏自 Kahneman & Tversky 计划谬误 + Flyvbjerg 参考类预测在项目中的应用）
   version: v1.0
+  model_type: 实证发现
   source: Kahneman & Tversky；项目预测文献；研究审计 docs/books/decision-probability-m2/
 ---
 

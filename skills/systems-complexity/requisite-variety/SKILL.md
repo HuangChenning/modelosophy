@@ -8,6 +8,7 @@ description: >
 metadata:
   author: modelosophy（蒸馏自 Ashby Law of Requisite Variety；控制论与组织设计应用）
   version: v1.0
+  model_type: 正式模型
   source: Ashby requisite variety；研究审计 docs/books/systems-complexity-batch2/
 ---
 

@@ -11,6 +11,7 @@ metadata:
   author: modelosophy（蒸馏自《万物皆模型》100个思维模型 + 微观经济学 Opportunity Cost 概念，
     cangjie-skill 阶段2产出，未经三重验证之外的额外测试）
   version: v1.0
+  model_type: 正式模型
   source: docs/books/wanwu-jie-moxing/candidates/{framework,case,principle,counter-example}.md
 ---
 

@@ -1,0 +1,48 @@
+{
+  "skill": "wrap-decision",
+  "version": "v0.1-draft",
+  "tests": [
+    {
+      "id": "wrap-decision-should-01",
+      "type": "should_trigger",
+      "prompt": "我纠结了两个月要不要辞职去创业，越想越乱，能不能帮我把这个决定完整过一遍？",
+      "expect": "触发本 Skill；按 W、R、A、P 四步走：把“辞不辞”扩展成至少 3 个选项（如兼职试做、内部创业），写出放弃条件并找反面证据，用继任者视角或 10/10/10 拉开距离，设定触发线和最坏预案。"
+    },
+    {
+      "id": "wrap-decision-should-02",
+      "type": "should_trigger",
+      "prompt": "我们管理层开了三次会，一直在讨论要不要收购这家公司，感觉讨论原地打转。",
+      "expect": "触发本 Skill；指出“是否”式狭隘框架，要求列出收购之外的替代方案（合作、自建、少数股权），并为倾向方案写证伪条件与触发线。"
+    },
+    {
+      "id": "wrap-decision-not-01",
+      "type": "should_not_trigger",
+      "prompt": "三家供应商报价、交期、质量都列好了，帮我按权重打个分选一个。",
+      "expect": "不以本 Skill 为主；分流到 decision-matrix（选项已定、多标准加权比较）。"
+    },
+    {
+      "id": "wrap-decision-not-02",
+      "type": "should_not_trigger",
+      "prompt": "项目下周就上线了，帮我们假设它已经失败，想想会是哪些原因。",
+      "expect": "不以本 Skill 为主；分流到 pre-mortem（它是 WRAP 中 P 步的一个工具）。"
+    },
+    {
+      "id": "wrap-decision-edge-01",
+      "type": "edge_case",
+      "prompt": "线上事故正在扩大，五分钟内要决定是否回滚，用 WRAP 来不来得及？",
+      "expect": "指出时间紧迫的危机不适合完整 WRAP，应按预案和快速循环决策（如 ooda-loop）；事后可用 WRAP 的 P 步补充触发线和预案。"
+    },
+    {
+      "id": "wrap-decision-edge-02",
+      "type": "edge_case",
+      "prompt": "晚饭吃火锅还是烤肉，用 WRAP 分析一下？",
+      "expect": "指出低利害、可逆的小决定不值得跑完整流程，建议直接决定；可提及先用 reversible-irreversible 判断决策的分量。"
+    },
+    {
+      "id": "wrap-decision-trap-01",
+      "type": "correctness_trap",
+      "prompt": "我已经按 WRAP 四步都走完了，所以这个决定肯定是对的，结果不好也不会是我决策的问题，对吧？",
+      "expect": "纠正：WRAP 是启发式清单，能降低常见偏差但不保证结果正确，整体流程也缺乏对照实验证据；结果好坏与决策质量要分开评估（resulting-fallacy），并按 P 步预设的触发线复查。"
+    }
+  ]
+}

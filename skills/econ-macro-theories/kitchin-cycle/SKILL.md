@@ -5,6 +5,7 @@ description: >
 metadata:
   author: modelosophy
   version: v1.0
+  model_type: 实证发现
   source: Kitchin；库存周期实证；研究笔记 docs/books/econ-knowledge-skills/
 ---
 

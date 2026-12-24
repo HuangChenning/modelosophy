@@ -11,6 +11,7 @@ metadata:
   author: modelosophy（蒸馏自 Kahneman & Tversky 1979 / Cumulative Prospect Theory 1992
     + 《万物皆模型》前景理论卡片）
   version: v1.0
+  model_type: 实证发现
   source: docs/books/wanwu-jie-moxing/candidates/batch-6-deferred-five.md
 ---
 

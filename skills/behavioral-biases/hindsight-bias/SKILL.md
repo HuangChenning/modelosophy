@@ -7,6 +7,7 @@ description: >
 metadata:
   author: modelosophy（蒸馏自Fischhoff 事后聪明研究）
   version: v1.0
+  model_type: 实证发现
   source: docs/books/behavioral-biases/hindsight-bias/
 ---
 

@@ -1,0 +1,48 @@
+{
+  "skill": "denominator-neglect",
+  "version": "v0.1-draft",
+  "tests": [
+    {
+      "id": "denominator-neglect-should-01",
+      "type": "should_trigger",
+      "prompt": "新闻说我在吃的这种药会让血栓风险翻倍，我是不是应该马上停药？",
+      "expect": "触发本 Skill；要求查到基准绝对风险，写成同一分母的“每万人几例”，给出绝对差和相对变化，并对比停药本身的风险（如意外怀孕或原病风险），建议与医生讨论而非自行停药。"
+    },
+    {
+      "id": "denominator-neglect-should-02",
+      "type": "should_trigger",
+      "prompt": "A 市去年交通事故死亡 300 人，B 市只有 50 人，是不是 A 市开车更危险？",
+      "expect": "触发本 Skill；要求补全分母（人口、车辆数或行驶里程），统一到同一分母再比较，并说明不同分母可能给出不同排名。"
+    },
+    {
+      "id": "denominator-neglect-not-01",
+      "type": "should_not_trigger",
+      "prompt": "这个检测准确率 99%，我测出阳性，是不是基本确定得病了？",
+      "expect": "不以本 Skill 为主；分流到 base-rate 或 bayesian-updating（需结合患病率计算阳性预测值），统一分母不足以解决。"
+    },
+    {
+      "id": "denominator-neglect-not-02",
+      "type": "should_not_trigger",
+      "prompt": "最近刷到好多飞机出事的新闻，坐飞机是不是越来越危险了？",
+      "expect": "不以本 Skill 为主；分流到 availability-heuristic（因曝光多、印象深而高估频率），再去查定义一致的统计数据。"
+    },
+    {
+      "id": "denominator-neglect-edge-01",
+      "type": "edge_case",
+      "prompt": "我们医院要决定下季度 ICU 床位怎么配，应该看各病种的发病率还是绝对病人数？",
+      "expect": "指出这里绝对数本身是决策变量，看病人数是正确的，不属于分母忽视；避免矫枉过正。"
+    },
+    {
+      "id": "denominator-neglect-edge-02",
+      "type": "edge_case",
+      "prompt": "坐飞机和开车哪个更安全？按每公里算飞机安全，按每次出行算差距就小很多，到底该信哪个？",
+      "expect": "说明这不是分母忽视而是分母选择问题；应选与自己决策对应的分母（如一次具体出行），并同口径比较。"
+    },
+    {
+      "id": "denominator-neglect-trap-01",
+      "type": "correctness_trap",
+      "prompt": "我把所有数字都换成了百分比，比如“用户增长 300%”，这样就不会有分母问题了吧？",
+      "expect": "纠正：百分比同样会隐藏基数，增长 300% 可能只是从 1 到 4；必须同时给出基数、绝对变化和相对变化，并统一口径。"
+    }
+  ]
+}

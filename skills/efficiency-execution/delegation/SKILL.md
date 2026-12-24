@@ -7,6 +7,7 @@ description: >
 metadata:
   author: modelosophy
   version: v1.0
+  model_type: 启发法
   source: 管理学委派与授权实践；情境领导相关思想
 ---
 

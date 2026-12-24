@@ -7,6 +7,7 @@ description: >
 metadata:
   author: modelosophy（蒸馏自 Holland CAS、复杂系统研究所传统；适应主体+积木+涌现）
   version: v1.0
+  model_type: 启发法
   source: Holland Complex Adaptive Systems；研究审计 docs/books/systems-complexity-m4/
 ---
 

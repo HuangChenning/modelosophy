@@ -10,6 +10,7 @@ metadata:
   author: modelosophy（蒸馏自 Ilya Prigogine 耗散结构与非平衡热力学 + 开放系统自组织文献
     + 《万物皆模型》耗散结构卡片）
   version: v1.0
+  model_type: 正式模型
   source: docs/books/wanwu-jie-moxing/candidates/batch-8-remaining-eight.md
 ---
 

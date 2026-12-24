@@ -10,6 +10,7 @@ metadata:
   author: modelosophy（蒸馏自直复式营销 direct-response copywriting 广义实践；
     无单一可追溯的原始发明者或出版物，与 pas 同源但情绪基调相反）
   version: v1.0
+  model_type: 启发法
   source: 无单一权威出处，属直复式营销广义实践；研究审计 docs/books/bab-framework/
 ---
 

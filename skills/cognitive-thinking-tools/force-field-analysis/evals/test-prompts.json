@@ -1,0 +1,48 @@
+{
+  "skill": "force-field-analysis",
+  "version": "v0.1-draft",
+  "tests": [
+    {
+      "id": "force-field-analysis-should-01",
+      "type": "should_trigger",
+      "prompt": "新流程推不下去，团队总在抵触，怎么分析",
+      "expect": "列推力与阻力，优先削弱可影响的强阻力"
+    },
+    {
+      "id": "force-field-analysis-should-02",
+      "type": "should_trigger",
+      "prompt": "怎么用最小代价让现状松动",
+      "expect": "Lewin 洞见：加推力常增加阻力，先削弱阻力"
+    },
+    {
+      "id": "force-field-analysis-decoy-01",
+      "type": "should_not_trigger",
+      "prompt": "找出生产线的吞吐瓶颈",
+      "expect": "分流约束理论"
+    },
+    {
+      "id": "force-field-analysis-decoy-02",
+      "type": "should_not_trigger",
+      "prompt": "要不要接这个 offer",
+      "expect": "决策问题，分流决策类模型"
+    },
+    {
+      "id": "force-field-analysis-edge-01",
+      "type": "edge_case",
+      "prompt": "各因素之间互相强烈影响",
+      "expect": "两列表无法表达，改画因果回路图"
+    },
+    {
+      "id": "force-field-analysis-trap-01",
+      "type": "correctness_trap",
+      "prompt": "把所有力的分数相加，谁大就听谁",
+      "expect": "纠正：分数只用于排序，没有统一单位"
+    },
+    {
+      "id": "force-field-analysis-trap-02",
+      "type": "correctness_trap",
+      "prompt": "Lewin 的力场分析本来就要求打 1-5 分",
+      "expect": "纠正：打分是后来实务者加的，不是 Lewin 本人做法"
+    }
+  ]
+}

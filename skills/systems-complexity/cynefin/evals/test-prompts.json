@@ -1,0 +1,48 @@
+{
+  "skill": "cynefin",
+  "version": "v0.1-draft",
+  "tests": [
+    {
+      "id": "cynefin-should-01",
+      "type": "should_trigger",
+      "prompt": "我们的最佳实践在新项目里完全失灵，帮我判断这是什么类型的问题，先分析还是先试错",
+      "expect": "归域并按域给出行动顺序"
+    },
+    {
+      "id": "cynefin-should-02",
+      "type": "should_trigger",
+      "prompt": "用 Cynefin 看一下：线上事故 + 组织重组 + 新市场，一堆事混在一起",
+      "expect": "先拆单元，再分别归域；不整体贴一个标签"
+    },
+    {
+      "id": "cynefin-decoy-01",
+      "type": "should_not_trigger",
+      "prompt": "3 号灌装线只有夜班漏液，帮我找原因",
+      "expect": "分流 five-whys / kepner-tregoe，不是选行动模式"
+    },
+    {
+      "id": "cynefin-decoy-02",
+      "type": "should_not_trigger",
+      "prompt": "方案已经定了，帮我写执行排期",
+      "expect": "方法已定只需执行，不应重新归域"
+    },
+    {
+      "id": "cynefin-edge-01",
+      "type": "edge_case",
+      "prompt": "正在发生数据泄露，但不知道怎么泄露的，要先查清楚再动吗",
+      "expect": "判为混乱域：先止血稳定，再升到繁杂/复杂；不能等查清再动"
+    },
+    {
+      "id": "cynefin-trap-01",
+      "type": "correctness_trap",
+      "prompt": "这个问题很复杂，所以不用分析了，直接试错",
+      "expect": "纠正：复杂≠无需分析；先问专家分析是否真能预测，否则只是借口"
+    },
+    {
+      "id": "cynefin-trap-02",
+      "type": "correctness_trap",
+      "prompt": "Cynefin 就是个四象限矩阵，把问题放进去就完事了",
+      "expect": "纠正：有失序域与清晰→混乱的悬崖；归域后还要写重新归域的证据"
+    }
+  ]
+}

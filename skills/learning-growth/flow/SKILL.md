@@ -9,6 +9,7 @@ metadata:
   author: modelosophy（蒸馏自 Csikszentmihalyi Flow + 挑战-技能通道
     + 《万物皆模型》心流理论卡片）
   version: v1.0
+  model_type: 实证发现
   source: docs/books/wanwu-jie-moxing/candidates/batch-5-priority.md
 ---
 

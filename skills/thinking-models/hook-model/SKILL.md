@@ -9,6 +9,7 @@ metadata:
   author: modelosophy（蒸馏自 Nir Eyal Hooked 四步回路 + 行为设计实践
     + 《万物皆模型》HOOK 卡片）
   version: v1.0
+  model_type: 启发法
   source: docs/books/wanwu-jie-moxing/candidates/batch-7-D.md
 ---
 

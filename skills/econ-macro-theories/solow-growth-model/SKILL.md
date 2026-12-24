@@ -5,6 +5,7 @@ description: >
 metadata:
   author: modelosophy
   version: v1.0
+  model_type: 正式模型
   source: Solow 1956；增长核算；研究笔记 docs/books/econ-knowledge-skills/
 ---
 

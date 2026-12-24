@@ -7,6 +7,7 @@ description: >
 metadata:
   author: modelosophy（蒸馏自Cialdini 影响力·权威 / Milgram 服从研究传统）
   version: v1.0
+  model_type: 实证发现
   source: docs/books/behavioral-biases/authority-bias/
 ---
 

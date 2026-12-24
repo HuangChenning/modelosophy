@@ -8,6 +8,7 @@ description: >
 metadata:
   author: modelosophy（蒸馏自决策分析与建模中的敏感性/稳健性分析惯例）
   version: v1.0
+  model_type: 正式模型
   source: 决策分析敏感性方法；研究审计 docs/books/decision-probability-m2b/
 ---
 

@@ -12,7 +12,29 @@
 
 ## [Unreleased]
 
+### Added
+
+- 改编导入 10 个思维模型 Skill（均 `v0.1-draft`，各 7 条 evals，**未盲测**；仓库规模 **384 → 394**，其中 `v1.0` 仍为 384）：`cynefin`（systems-complexity）、`circle-of-competence` / `map-territory` / `via-negativa`（thinking-models）、`effectuation` / `jobs-to-be-done`（strategy-competition）、`kepner-tregoe` / `margin-of-safety`（decision-probability）、`lindy-effect`（systems-classic-effects）、`steel-manning`（cognitive-thinking-tools）。选题来自 [tjboudreaux/cc-thinking-skills](https://github.com/tjboudreaux/cc-thinking-skills)（MIT，见 [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md)），正文按学科原始文献重写为中文；该仓库的 `model-router` / `model-combination` / `scientific-method` 及 15 个与本库重叠的条目未导入。
+- 新增入口 Skill `thinking-models/thinking-partner`（`v0.1-draft`）：先澄清、再观察思考状态、按问题类型路由到 2 到 3 个模型并一次一问地应用；路由表覆盖 13 类问题、85 个条目，链接由脚本按真实目录生成并校验。参考 [mattnowdev/thinking-partner](https://github.com/mattnowdev/thinking-partner)（MIT）的对话流程与反模式，未采用其自创的 GT0–GT7 状态分类。
+- 补缺 12 个思维模型（均 `v0.1-draft`，未盲测）：`batna`（game-theory-models）、`goodhart-law`（systems-classic-effects）、`regression-to-the-mean` / `simpsons-paradox` / `resulting-fallacy` / `regret-minimization`（decision-probability）、`correlation-vs-causation` / `force-field-analysis`（cognitive-thinking-tools）、`chesterton-fence` / `hanlons-razor` / `bright-spots`（thinking-models）、`curse-of-knowledge`（behavioral-biases）。仓库规模 **394 → 407**，`v1.0` 仍为 384。
+- 对照 [kcchien/model-thinking](https://github.com/kcchien/model-thinking)（MIT，见 [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md)）盘点缺口并新建 **29 个思维模型 Skill**（均 `v0.1-draft`，各 7 条四类 evals，**未盲测**；仓库规模 **407 → 436**，`v1.0` 仍为 384，`v0.1-draft` 共 52 个）：
+  - `decision-probability`（+9）：`optimal-stopping`、`explore-exploit`、`real-options`、`overfitting`、`confidence-interval`、`law-of-large-numbers`、`wrap-decision`、`ergodicity`、`precautionary-principle`
+  - `systems-complexity`（+7）：`weak-ties`、`structural-holes`、`information-cascade`、`echo-chamber`、`complex-contagion`、`dunbars-number`、`resilience`
+  - `behavioral-biases`（+4）：`denominator-neglect`、`hedonic-adaptation`、`self-serving-bias`、`bystander-effect`
+  - `efficiency-execution`（+2）：`scheduling-rules`、`caching`
+  - `cognitive-thinking-tools`（+2）：`constraint-relaxation`、`falsifiability`
+  - `strategy-competition`（+2）：`first-mover-advantage`、`red-queen-effect`
+  - `game-theory-models`（+1）：`skin-in-the-game`；`learning-growth`（+1）：`desirable-difficulties`；`econ-micro-markets`（+1）：`marginal-thinking`
+- 引入认识论三分法 `metadata.model_type`（`正式模型` / `实证发现` / `启发法`）：更新 `skills/_templates/EXECUTABLE_SKILL.md` 并全量回填全部 **436** 个 Skill（启发法 208、正式模型 139、实证发现 89）。
+
+### Changed
+
+- 强化入口 `thinking-models/thinking-partner`：第 1 步改为“先给条件式暂定判断，再只问一个最可能推翻它的缺口”；对话约定新增事实/推论/假设三分、对称标尺检查、未核事实标“待查”、不按模型投票、无模型配额；路由表从 13 组 85 行扩至 **15 组 114 行**（新增“搜索、排序与时机”与“网络、传播与群体”两组），evals 扩至 12 条。
+
 ### Fixed
+
+- 补强 `behavioral-biases/hot-hand-fallacy` 证据史与检验步骤：写入 Miller & Sanjurjo（2018, *Econometrica*）有限序列条件取样偏差（短序列中朴素条件命中率系统性偏低），将第 3 步改为置换检验基准，并新增对应 `correctness_trap` 用例。
+- 补强 `learning-growth/ten-thousand-hours` 证据边界：写入 Macnamara 等（2014）元分析与 Macnamara & Maitra（2019）重复研究，防止从“凑时数迷思”矫枉过正成“刻意练习万能论”，并新增对应 `correctness_trap` 用例。
 
 - 删除 2026-08-23 误建的重复 Skill `thinking-models/pyramid-principle`、`thinking-models/scqa-framework`（与已有的 `cognitive-thinking-tools/pyramid-principle`、`cognitive-thinking-tools/scqa` 重复，后者更完整），全库 Skill 规模 **379 → 377**。
 - 修正 `huawei-customer-insight` 与 `org-it-intel-report` 的边界重叠：`huawei-customer-insight` 改用与 `org-it-intel-report` 一致的三级置信度标注（已证实/推断/待核实），替换原先较弱的单一 `[需补充]` 标记；两份 `SKILL.md` 均改写为"并列、各自独立、互不依赖"的关系描述（此前的表述暗示了一种未落地的 `data.json` 依赖）。

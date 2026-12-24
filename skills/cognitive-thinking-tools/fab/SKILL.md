@@ -10,6 +10,7 @@ metadata:
   author: modelosophy（蒸馏自 Xerox 1968 年 Professional Selling Skills 培训课程，
     经 B2B 销售培训与当代 SaaS 产品营销实践系统化传播）
   version: v1.0
+  model_type: 启发法
   source: Xerox PSS (1968)；Userpilot "Features, Advantages, Benefits — The FAB Model"；
     研究审计 docs/books/fab-framework/
 ---

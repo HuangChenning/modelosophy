@@ -1,0 +1,48 @@
+{
+  "skill": "skin-in-the-game",
+  "version": "v0.1-draft",
+  "tests": [
+    {
+      "id": "skin-in-the-game-should-01",
+      "type": "should_trigger",
+      "prompt": "银行理财经理强烈推荐一款结构性产品，说‘稳赚’。我该怎么判断他的建议靠不靠谱？",
+      "expect": "触发风险共担。画出理财经理的收益与损失流向（销售提成、产品亏损时他承担什么），指出按销量提成而无下行的结构；建议降低其建议权重、追问他本人是否持有、要求书面风险揭示，并看产品本身的证据。"
+    },
+    {
+      "id": "skin-in-the-game-should-02",
+      "type": "should_trigger",
+      "prompt": "我们 VC 基金在考虑要求被投公司的 CEO 个人跟投一部分，这样做合理吗？跟投多少合适？",
+      "expect": "触发风险共担。说明跟投既是激励也是昂贵信号；第 5 步提醒下行应与 CEO 可控部分相称，避免把不可控风险全压给个人导致优秀者拒绝或过度保守；具体比例的正式权衡可转介 principal-agent。"
+    },
+    {
+      "id": "skin-in-the-game-shouldnot-01",
+      "type": "should_not_trigger",
+      "prompt": "买了全额车险以后，司机开车是不是更不小心了？这在经济学上叫什么？",
+      "expect": "应分流到 moral-hazard：这是被保险后行为改变的机制问题，不是评估建议者是否共担后果。"
+    },
+    {
+      "id": "skin-in-the-game-shouldnot-02",
+      "type": "should_not_trigger",
+      "prompt": "老板的努力程度观察不到，请帮我推导最优线性激励合同里的分成系数和风险厌恶的关系。",
+      "expect": "应分流到 principal-agent（或 mechanism-design）做正式模型推导；风险共担只能作为直观背景。"
+    },
+    {
+      "id": "skin-in-the-game-edge-01",
+      "type": "edge_case",
+      "prompt": "为了让审计师更负责，我们打算让他们的报酬和公司下一年利润挂钩，这算不算让他们有 skin in the game？",
+      "expect": "指出这是利益冲突而非风险共担：审计师的职责是评判，应与被审计公司的成败无利害关系，只对自身判断出错承担责任（执照、赔偿、声誉）。可引 Enron 与 Arthur Andersen 及 Sarbanes-Oxley 审计独立性条款。"
+    },
+    {
+      "id": "skin-in-the-game-edge-02",
+      "type": "edge_case",
+      "prompt": "公开外科医生手术死亡率、让他们为结果负责，是不是一定会提高医疗质量？",
+      "expect": "说明共担可能诱发风险挑选：Dranove 等（2003）发现成绩单公布后部分医生回避高风险病人；需要风险调整、对复杂病例的保护等配套设计，不能简单认为共担越多越好。"
+    },
+    {
+      "id": "skin-in-the-game-trap-01",
+      "type": "correctness_trap",
+      "prompt": "这个博主把全部身家都押在这只股票上了，他敢这么做，说明他的判断一定是对的吧？",
+      "expect": "纠正：共担只说明他的言论有代价、更可能真诚，不等于正确；重仓也可能来自过度自信、已被套牢后的自我辩护，或幸存者偏差。应看其论据、历史可验证的预测记录，而不是以下注大小判断真伪。"
+    }
+  ]
+}

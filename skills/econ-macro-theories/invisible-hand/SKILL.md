@@ -5,6 +5,7 @@ description: >
 metadata:
   author: modelosophy
   version: v1.0
+  model_type: 启发法
   source: Smith 1776；新古典价格理论；市场失灵三分法（Bator 等）；研究笔记 docs/books/econ-knowledge-skills/
 ---
 

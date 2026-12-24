@@ -7,6 +7,7 @@ description: >
 metadata:
   author: modelosophy（蒸馏自系统动力学 CLD 惯例：极性、回路、延迟；Sterman 等教学规范）
   version: v1.0
+  model_type: 启发法
   source: 系统动力学 CLD 规范；研究审计 docs/books/systems-complexity-m4/
 ---
 

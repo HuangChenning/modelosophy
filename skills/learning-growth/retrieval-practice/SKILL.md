@@ -8,6 +8,7 @@ description: >
 metadata:
   author: modelosophy（蒸馏自 Roediger/Karpicke 等检索练习与 testing effect 文献；非照抄原书卡片）
   version: v1.0
+  model_type: 实证发现
   source: retrieval practice / testing effect；与 spaced-repetition 互补
 ---
 

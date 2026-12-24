@@ -8,6 +8,7 @@ description: >
 metadata:
   author: modelosophy（蒸馏自系统动力学 delay / oscillation 传统，Forrester/Sterman；与 feedback-loops 互补）
   version: v1.0
+  model_type: 正式模型
   source: system dynamics delays；研究审计 docs/books/systems-complexity-batch2/
 ---
 

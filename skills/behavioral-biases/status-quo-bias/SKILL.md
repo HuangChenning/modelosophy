@@ -7,6 +7,7 @@ description: >
 metadata:
   author: modelosophy（蒸馏自Samuelson & Zeckhauser 现状偏差）
   version: v1.0
+  model_type: 实证发现
   source: docs/books/behavioral-biases/status-quo-bias/
 ---
 

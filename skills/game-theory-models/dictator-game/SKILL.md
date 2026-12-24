@@ -7,6 +7,7 @@ description: >
 metadata:
   author: modelosophy
   version: v1.0
+  model_type: 实证发现
   source: 行为博弈实验传统
 ---
 

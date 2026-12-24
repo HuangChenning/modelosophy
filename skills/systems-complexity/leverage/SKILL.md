@@ -9,6 +9,7 @@ metadata:
   author: modelosophy（蒸馏自 Archimedes 隐喻 + Donella Meadows《Leverage Points》
     + 系统干预实践 + 《万物皆模型》杠杆原理卡片）
   version: v1.0
+  model_type: 启发法
   source: docs/books/wanwu-jie-moxing/candidates/batch-7-B.md
 ---
 

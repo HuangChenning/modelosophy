@@ -10,6 +10,7 @@ metadata:
   author: modelosophy（蒸馏自知识迁移 / SOP 提炼 / 精益试验实践
     + 《万物皆模型》可复制化卡片）
   version: v1.0
+  model_type: 启发法
   source: docs/books/wanwu-jie-moxing/candidates/batch-8-remaining-eight.md
 ---
 

@@ -9,6 +9,7 @@ description: >
 metadata:
   author: modelosophy
   version: v1.0
+  model_type: 实证发现
   source: Chi, Bassok, Lewis, Reimann & Glaser 1989 自我解释研究 + Chi, de Leeuw,
     Chiu & LaVancher 1994 提示自我解释因果研究 + Chi 2009/Chi & Wylie 2014 ICAP 框架
 ---

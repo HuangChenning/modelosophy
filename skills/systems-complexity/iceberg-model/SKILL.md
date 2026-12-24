@@ -10,6 +10,7 @@ metadata:
   author: modelosophy（蒸馏自 Schein 组织文化三层 + Hall 文化冰山隐喻
     + 系统思考中的事件—结构分层；原书萨提亚卡片仅作对照警示）
   version: v1.0
+  model_type: 启发法
   source: docs/books/wanwu-jie-moxing/candidates/batch-7-A.md
 ---
 

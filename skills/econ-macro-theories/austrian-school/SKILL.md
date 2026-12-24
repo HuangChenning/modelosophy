@@ -5,6 +5,7 @@ description: >
 metadata:
   author: modelosophy
   version: v1.0
+  model_type: 启发法
   source: Mises/Hayek；奥地利商业周期理论；自发秩序文献；研究笔记 docs/books/econ-knowledge-skills/
 ---
 

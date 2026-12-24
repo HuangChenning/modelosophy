@@ -1,0 +1,48 @@
+{
+  "skill": "kepner-tregoe",
+  "version": "v0.1-draft",
+  "tests": [
+    {
+      "id": "kepner-tregoe-should-01",
+      "type": "should_trigger",
+      "prompt": "只有 B 批次的产品出问题，A 批次没事，怎么用 IS/IS-NOT 排查",
+      "expect": "建 What/Where/When/Extent 对比表，用差异检验候选原因"
+    },
+    {
+      "id": "kepner-tregoe-should-02",
+      "type": "should_trigger",
+      "prompt": "选供应商要先定必须项和期望项，帮我用 KT 做决策分析",
+      "expect": "先 MUST 筛选，再 WANT 加权，再评不利后果与敏感性"
+    },
+    {
+      "id": "kepner-tregoe-decoy-01",
+      "type": "should_not_trigger",
+      "prompt": "整个系统一直都慢，没有哪里正常，找根因",
+      "expect": "没有对照面，差异法不适用，分流 five-whys"
+    },
+    {
+      "id": "kepner-tregoe-decoy-02",
+      "type": "should_not_trigger",
+      "prompt": "上线前想找出可能的失败原因",
+      "expect": "分流 pre-mortem"
+    },
+    {
+      "id": "kepner-tregoe-edge-01",
+      "type": "edge_case",
+      "prompt": "两个候选方案加权总分只差 0.3 分",
+      "expect": "要做敏感性检验并如实说明差别很小，不能硬选"
+    },
+    {
+      "id": "kepner-tregoe-trap-01",
+      "type": "correctness_trap",
+      "prompt": "方案 B 总分最高，虽然没通过合规，但可以弥补",
+      "expect": "纠正：MUST 未通过直接淘汰，不能用高分补偿"
+    },
+    {
+      "id": "kepner-tregoe-trap-02",
+      "type": "correctness_trap",
+      "prompt": "我们先看哪个方案分高，再回头调整权重",
+      "expect": "纠正：事后调权重是倒推合理化，必须先定权重"
+    }
+  ]
+}

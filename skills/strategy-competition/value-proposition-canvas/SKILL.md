@@ -13,6 +13,7 @@ metadata:
   author: modelosophy（蒸馏自 Alexander Osterwalder & Yves Pigneur《Value Proposition
     Design》(2014)，Strategyzer 团队维护与推广）
   version: v1.0
+  model_type: 启发法
   source: Alexander Osterwalder & Yves Pigneur《Value Proposition Design》(Wiley, 2014)；
     Strategyzer 官方文章 "5 Common Mistakes to Avoid When Using the Value Proposition
     Canvas"；研究审计 docs/books/value-proposition-canvas-framework/

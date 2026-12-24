@@ -8,6 +8,7 @@ description: >
 metadata:
   author: modelosophy（蒸馏自 Barney 资源基础观 VRIO/VRIN 框架）
   version: v1.0
+  model_type: 启发法
   source: Barney VRIO；RBV 战略管理
 ---
 

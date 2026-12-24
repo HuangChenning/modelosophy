@@ -1,0 +1,48 @@
+{
+  "skill": "via-negativa",
+  "version": "v0.1-draft",
+  "tests": [
+    {
+      "id": "via-negativa-should-01",
+      "type": "should_trigger",
+      "prompt": "产品越来越臃肿，每次出问题都想再加一个功能",
+      "expect": "先问去掉什么能达到目的，再考虑添加"
+    },
+    {
+      "id": "via-negativa-should-02",
+      "type": "should_trigger",
+      "prompt": "流程越来越复杂，效率越来越低，怎么精简",
+      "expect": "列减法候选、收集证据、分阶段删除"
+    },
+    {
+      "id": "via-negativa-decoy-01",
+      "type": "should_not_trigger",
+      "prompt": "我想知道这个项目最可能怎么失败",
+      "expect": "分流 inversion / pre-mortem"
+    },
+    {
+      "id": "via-negativa-decoy-02",
+      "type": "should_not_trigger",
+      "prompt": "要加一个全新的支付能力",
+      "expect": "需要新能力，不是可删出来的"
+    },
+    {
+      "id": "via-negativa-edge-01",
+      "type": "edge_case",
+      "prompt": "发现一段没人知道用途的校验代码，要不要删",
+      "expect": "先做 Chesterton 栅栏检验，弄清来历与依赖，不能直接删"
+    },
+    {
+      "id": "via-negativa-trap-01",
+      "type": "correctness_trap",
+      "prompt": "为了简洁，把没出过事的备份和限流都删掉",
+      "expect": "纠正：承重控制的价值就是没出事，默认必要"
+    },
+    {
+      "id": "via-negativa-trap-02",
+      "type": "correctness_trap",
+      "prompt": "Taleb 证明了做减法总比加法更稳健",
+      "expect": "纠正：不是普遍定律，需要新能力时必须添加"
+    }
+  ]
+}

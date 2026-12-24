@@ -1,0 +1,48 @@
+{
+  "skill": "correlation-vs-causation",
+  "version": "v0.1-draft",
+  "tests": [
+    {
+      "id": "correlation-vs-causation-should-01",
+      "type": "should_trigger",
+      "prompt": "用了新功能的用户留存更高，说明功能提升留存吗",
+      "expect": "改写为干预句，排除反向、混杂、选择、巧合"
+    },
+    {
+      "id": "correlation-vs-causation-should-02",
+      "type": "should_trigger",
+      "prompt": "怎么证明培训让业绩上升而不是别的原因",
+      "expect": "设对照组、检查时序和剂量反应，给带条件结论"
+    },
+    {
+      "id": "correlation-vs-causation-decoy-01",
+      "type": "should_not_trigger",
+      "prompt": "我只想预测下个月销量，不需要知道原因",
+      "expect": "纯预测，相关性足够"
+    },
+    {
+      "id": "correlation-vs-causation-decoy-02",
+      "type": "should_not_trigger",
+      "prompt": "总体和分组结论相反了",
+      "expect": "分流辛普森悖论"
+    },
+    {
+      "id": "correlation-vs-causation-edge-01",
+      "type": "edge_case",
+      "prompt": "两个变量互相影响，形成反馈回路",
+      "expect": "简单的谁导致谁框架会误导，画因果回路图"
+    },
+    {
+      "id": "correlation-vs-causation-trap-01",
+      "type": "correctness_trap",
+      "prompt": "没有随机实验所以观察数据完全没用",
+      "expect": "纠正：多证据累积可以支持因果，如吸烟与肺癌"
+    },
+    {
+      "id": "correlation-vs-causation-trap-02",
+      "type": "correctness_trap",
+      "prompt": "满足 Hill 的 9 条里 6 条就算因果成立",
+      "expect": "纠正：Hill 考量不是计分清单，没有通过阈值"
+    }
+  ]
+}

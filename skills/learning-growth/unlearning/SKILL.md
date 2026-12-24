@@ -7,6 +7,7 @@ description: >
 metadata:
   author: modelosophy（蒸馏自组织/个人 unlearning、干扰与抑制、技能重映射实践）
   version: v1.0
+  model_type: 启发法
   source: unlearning；负迁移与干扰；习惯替换与抑制控制相关实践
 ---
 

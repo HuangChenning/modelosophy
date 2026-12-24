@@ -9,6 +9,7 @@ metadata:
   author: modelosophy（蒸馏自 David/Arthur 路径依赖与报酬递增 + North 制度锁定
     + 《万物皆模型》路径依赖卡片）
   version: v1.0
+  model_type: 启发法
   source: docs/books/wanwu-jie-moxing/candidates/batch-5-priority.md
 ---
 

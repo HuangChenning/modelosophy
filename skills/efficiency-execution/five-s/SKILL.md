@@ -7,6 +7,7 @@ description: >
 metadata:
   author: modelosophy（蒸馏自丰田/精益现场 5S 实践）
   version: v1.0
+  model_type: 启发法
   source: 5S (seiri, seiton, seiso, seiketsu, shitsuke)
 ---
 

@@ -12,6 +12,7 @@ metadata:
   author: modelosophy（蒸馏自 Raiffa/Schlaifer 决策分析、期望效用与信息价值 +
     《万物皆模型》决策树卡片）
   version: v1.0
+  model_type: 正式模型
   source: docs/books/wanwu-jie-moxing/candidates/batch-01-18-remaining.md
 ---
 

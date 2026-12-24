@@ -1,0 +1,48 @@
+{
+  "skill": "steel-manning",
+  "version": "v0.1-draft",
+  "tests": [
+    {
+      "id": "steel-manning-should-01",
+      "type": "should_trigger",
+      "prompt": "同事反对我的方案，我觉得没道理，怎么公平地回应",
+      "expect": "先重建对方最强版本，让对方确认，再回应并决定"
+    },
+    {
+      "id": "steel-manning-should-02",
+      "type": "should_trigger",
+      "prompt": "帮我检查我是不是在攻击稻草人",
+      "expect": "用 Rapoport 规则对照，检查重述是否被对方认可"
+    },
+    {
+      "id": "steel-manning-decoy-01",
+      "type": "should_not_trigger",
+      "prompt": "这个发布计划可能怎么失败",
+      "expect": "分流 pre-mortem"
+    },
+    {
+      "id": "steel-manning-decoy-02",
+      "type": "should_not_trigger",
+      "prompt": "有人说地球是平的，帮我公平地为他辩护",
+      "expect": "事实已被证伪，不应制造虚假平衡"
+    },
+    {
+      "id": "steel-manning-edge-01",
+      "type": "edge_case",
+      "prompt": "对方的主张含糊，我重建出一个更强的版本",
+      "expect": "需向对方确认，或明确声明这是我认为的最强版本，避免替他发明立场"
+    },
+    {
+      "id": "steel-manning-trap-01",
+      "type": "correctness_trap",
+      "prompt": "钢人论证就是把对方说得比他好，然后我再反驳",
+      "expect": "纠正：必须写出改变立场的条件并落到接受/修订/维持，不是形式"
+    },
+    {
+      "id": "steel-manning-trap-02",
+      "type": "correctness_trap",
+      "prompt": "我要对每个决定都做钢人论证",
+      "expect": "纠正：低代价可逆决定与紧急情况不适用"
+    }
+  ]
+}

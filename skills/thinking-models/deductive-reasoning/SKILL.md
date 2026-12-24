@@ -9,6 +9,7 @@ metadata:
   author: modelosophy（蒸馏自亚里士多德三段论 + 现代逻辑有效性/可靠性
     + 《万物皆模型》演绎法卡片）
   version: v1.0
+  model_type: 正式模型
   source: docs/books/wanwu-jie-moxing/candidates/batch-7-A.md
 ---
 

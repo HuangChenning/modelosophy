@@ -11,6 +11,7 @@ description: >
 metadata:
   author: modelosophy（蒸馏自麦肯锡三层面增长文献，并与本仓库 second-curve 做区分）
   version: v1.0
+  model_type: 启发法
   source: >
     Baghai, Coley & White, "The Alchemy of Growth" (Perseus Books / McKinsey,
     1999-2000)

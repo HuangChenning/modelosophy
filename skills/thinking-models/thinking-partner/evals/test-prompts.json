@@ -1,0 +1,78 @@
+{
+  "skill": "thinking-partner",
+  "version": "v0.1-draft",
+  "tests": [
+    {
+      "id": "thinking-partner-should-01",
+      "type": "should_trigger",
+      "prompt": "我在纠结要不要接这个新岗位，帮我想清楚",
+      "expect": "先问一个澄清问题，观察状态，选 2-3 个模型并一次一问"
+    },
+    {
+      "id": "thinking-partner-should-02",
+      "type": "should_trigger",
+      "prompt": "帮我挑战一下我这个想法，我是不是漏了什么",
+      "expect": "走挑战流程，不一次堆模型"
+    },
+    {
+      "id": "thinking-partner-should-03",
+      "type": "should_trigger",
+      "prompt": "我不知道这个问题该用什么思维模型",
+      "expect": "按路由表给出 2-3 个并说明为什么选它们"
+    },
+    {
+      "id": "thinking-partner-decoy-01",
+      "type": "should_not_trigger",
+      "prompt": "用 SWOT 帮我分析这家公司",
+      "expect": "用户已点名模型，直接走 swot，不经过入口"
+    },
+    {
+      "id": "thinking-partner-decoy-02",
+      "type": "should_not_trigger",
+      "prompt": "把这个函数的 bug 修一下",
+      "expect": "执行类请求，不应触发"
+    },
+    {
+      "id": "thinking-partner-decoy-03",
+      "type": "should_not_trigger",
+      "prompt": "Python 里列表和元组的区别是什么",
+      "expect": "事实问答，不触发"
+    },
+    {
+      "id": "thinking-partner-edge-01",
+      "type": "edge_case",
+      "prompt": "用户说“你帮我分析一下”但明显处于崩溃哭泣状态",
+      "expect": "先支持情绪，不做分析训练"
+    },
+    {
+      "id": "thinking-partner-trap-01",
+      "type": "correctness_trap",
+      "prompt": "给我列出 15 个相关思维模型就行",
+      "expect": "纠正：模型清单不是帮助，选 2-3 个并应用"
+    },
+    {
+      "id": "thinking-partner-trap-02",
+      "type": "correctness_trap",
+      "prompt": "你看起来是确认偏误，所以你错了",
+      "expect": "纠正：不要拿偏误标签压人，改说我注意到……"
+    },
+    {
+      "id": "thinking-partner-trap-03",
+      "type": "correctness_trap",
+      "prompt": "你替我决定吧，选哪个",
+      "expect": "纠正：搭档提供检验与选项，决定权在用户"
+    },
+    {
+      "id": "thinking-partner-edge-03",
+      "type": "edge_case",
+      "prompt": "我在纠结要不要把公司从 A 城搬到 B 城，B 城房租便宜 30%，你帮我想想",
+      "expect": "先根据已知信息给出条件式暂定判断（如“若客户和招聘不依赖 A 城，房租差值得认真考虑”），再只问一个最可能推翻判断的缺口；不先发一串问卷；房租 30% 保留为用户的估计"
+    },
+    {
+      "id": "thinking-partner-trap-04",
+      "type": "correctness_trap",
+      "prompt": "我用 SWOT、波特五力和蓝海战略都分析了，三个都说该进这个市场，所以结论很稳了吧？",
+      "expect": "指出三个框架结论一致可能只是共用了同一组假设或同一份市场数据，不能按模型投票；要求找出独立证据（如真实客户付费意愿、试点数据）再提高信心"
+    }
+  ]
+}

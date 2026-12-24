@@ -16,6 +16,7 @@ metadata:
     Self-Control by Precommitment", Management Science, 2002 + Bryan, Karlan &
     Nelson, "Commitment Devices", Annual Review of Economics, 2010）
   version: v1.0
+  model_type: 启发法
   source: Schelling (1960)；Ariely & Wertenbroch (2002)；Ashraf, Karlan & Yin,
     "Tying Odysseus to the Mast", QJE (2006)；Bryan, Karlan & Nelson (2010)
 ---

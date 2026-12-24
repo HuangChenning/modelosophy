@@ -5,6 +5,7 @@ description: >
 metadata:
   author: modelosophy
   version: v1.0
+  model_type: 实证发现
   source: Phillips 1958；Friedman/Phelps 自然率；现代 NKPC 文献；研究笔记 docs/books/econ-knowledge-skills/
 ---
 

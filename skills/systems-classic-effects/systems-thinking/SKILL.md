@@ -11,6 +11,7 @@ metadata:
   author: modelosophy（蒸馏自 Forrester 系统动力学、Donella Meadows《Thinking in Systems》
     与 Leverage Points + 《万物皆模型》万物系统卡片）
   version: v1.0
+  model_type: 启发法
   source: docs/books/wanwu-jie-moxing/candidates/batch-01-18-remaining.md
 ---
 

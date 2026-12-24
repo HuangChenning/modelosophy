@@ -11,6 +11,7 @@ metadata:
   author: modelosophy（蒸馏自 Suzy Welch《10-10-10》(2009) + 情感预测研究 +
     《万物皆模型》101010 旁观卡片）
   version: v1.0
+  model_type: 启发法
   source: docs/books/wanwu-jie-moxing/candidates/batch-01-18-remaining.md
 ---
 

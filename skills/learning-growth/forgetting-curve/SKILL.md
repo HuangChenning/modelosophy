@@ -9,6 +9,7 @@ metadata:
   author: modelosophy（蒸馏自 Ebbinghaus 遗忘研究 + 现代间隔重复/检索练习文献
     + 《万物皆模型》遗忘曲线卡片）
   version: v1.0
+  model_type: 实证发现
   source: docs/books/wanwu-jie-moxing/candidates/batch-7-B.md
 ---
 

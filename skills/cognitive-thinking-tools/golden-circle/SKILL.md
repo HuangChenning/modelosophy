@@ -9,6 +9,7 @@ metadata:
   author: modelosophy（蒸馏自 Simon Sinek Golden Circle / Start With Why 沟通框架
     + 流行心理学争议边界 + 《万物皆模型》黄金圈卡片）
   version: v1.0
+  model_type: 启发法
   source: docs/books/wanwu-jie-moxing/candidates/batch-6-deferred-five.md
 ---
 

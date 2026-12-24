@@ -7,6 +7,7 @@ description: >
 metadata:
   author: modelosophy（蒸馏自 Ansoff 产品/市场增长矩阵及风险阶梯实践）
   version: v1.0
+  model_type: 启发法
   source: H. Igor Ansoff, “Strategies for Diversification” (HBR, 1957) 及后续产品-市场矩阵表述；docs/books/strategy-competition-batch/
 ---
 

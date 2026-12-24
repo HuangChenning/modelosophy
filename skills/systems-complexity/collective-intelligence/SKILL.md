@@ -8,6 +8,7 @@ description: >
 metadata:
   author: modelosophy（蒸馏自 Surowiecki 条件、Page 多样性定理、Woolley 集体智能研究线索；可执行设计）
   version: v1.0
+  model_type: 实证发现
   source: collective intelligence / wisdom of crowds；研究审计 docs/books/systems-complexity-batch2/
 ---
 

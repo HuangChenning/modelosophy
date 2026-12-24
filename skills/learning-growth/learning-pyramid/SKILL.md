@@ -8,6 +8,7 @@ description: >
 metadata:
   author: modelosophy（对照 Dale Cone 流传史与学习科学批评；强调边界与纠偏）
   version: v1.0
+  model_type: 启发法
   source: Edgar Dale Cone of Experience 流传与误用批评；主动学习证据导向实践
 ---
 

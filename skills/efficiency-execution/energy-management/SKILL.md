@@ -7,6 +7,7 @@ description: >
 metadata:
   author: modelosophy
   version: v1.0
+  model_type: 启发法
   source: Loehr & Schwartz The Power of Full Engagement；睡眠与昼夜节律常识
 ---
 

@@ -1,0 +1,48 @@
+{
+  "skill": "weak-ties",
+  "version": "v0.1-draft",
+  "tests": [
+    {
+      "id": "weak-ties-should-01",
+      "type": "should_trigger",
+      "prompt": "我失业三个月了，身边几个好朋友都帮我问过，还是没有合适的机会。是不是该去联系那些很久没联系的前同事？",
+      "expect": "触发弱关系：解释强关系信息冗余、弱关系是跨圈的桥；引导用互动频率与共同熟人两维筛选，优先激活中等强度、能想起你是谁的人，并把请求做小做具体。"
+    },
+    {
+      "id": "weak-ties-should-02",
+      "type": "should_trigger",
+      "prompt": "Granovetter 说的 strength of weak ties 到今天还成立吗？有没有因果证据？",
+      "expect": "介绍 1973/1974 的结构论证与调查，再介绍 Rajkumar 等 2022 LinkedIn 随机实验：因果支持，但呈倒 U 形，中等偏弱最有用，且随行业变化；说明群体层面与个体层面的区别。"
+    },
+    {
+      "id": "weak-ties-shouldnot-01",
+      "type": "should_not_trigger",
+      "prompt": "我在市场部和研发部之间做对接，两边都不太直接沟通，我这个位置能不能变成晋升优势？",
+      "expect": "应分流到 structural-holes：问题是经纪位置与信息/控制优势及其代价，而不是关系强弱。"
+    },
+    {
+      "id": "weak-ties-shouldnot-02",
+      "type": "should_not_trigger",
+      "prompt": "为什么全世界任意两个人平均只隔六个人？聚类那么高路径怎么还这么短？",
+      "expect": "应分流到 small-world-network：这是整体网络拓扑（高聚类+短路径）问题，可顺带提及弱关系是捷径的个体层解释。"
+    },
+    {
+      "id": "weak-ties-edge-01",
+      "type": "edge_case",
+      "prompt": "我想在老家县城的体制内单位找份工作，是该多认识点人，还是去找关系硬的亲戚？",
+      "expect": "指出边界：当机会靠影响力与人情分配而非信息匹配时，强关系（Bian 1997）可能更有效；弱关系仍可用于获取岗位信息，但担保与引荐需要强关系。不应机械推荐弱关系。"
+    },
+    {
+      "id": "weak-ties-edge-02",
+      "type": "edge_case",
+      "prompt": "我想推动我们公司全员改用一套新的项目管理流程，是不是应该找各部门不太熟的人去传播？",
+      "expect": "识别这是高成本、需要协同的行为采纳，属于复杂传染；长程弱关系强化不够，应建议集中在紧密群体内播种，转向 complex-contagion。"
+    },
+    {
+      "id": "weak-ties-trap-01",
+      "type": "correctness_trap",
+      "prompt": "既然弱关系比强关系更有用，那我是不是应该多加陌生人，越陌生越好？",
+      "expect": "纠正：弱关系不等于缺失关系，陌生人不传递信息也没有回应意愿；2022 实验显示倒 U 形，中等偏弱最有用；且单条强关系帮忙概率往往更高，弱关系赢在数量与非冗余。"
+    }
+  ]
+}

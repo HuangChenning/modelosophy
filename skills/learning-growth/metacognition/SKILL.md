@@ -10,6 +10,7 @@ metadata:
   author: modelosophy（蒸馏自 Flavell 元认知 + 学习科学中的监控/调节
     + 《万物皆模型》元认知卡片）
   version: v1.0
+  model_type: 实证发现
   source: docs/books/wanwu-jie-moxing/candidates/batch-7-B.md
 ---
 

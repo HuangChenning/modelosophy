@@ -1,0 +1,48 @@
+{
+  "skill": "self-serving-bias",
+  "version": "v0.1-draft",
+  "tests": [
+    {
+      "id": "self-serving-bias-should-01",
+      "type": "should_trigger",
+      "prompt": "我炒股赚钱的几次都是我研究透了，亏钱那几次都是遇到突发利空。我是不是其实挺会投资的？",
+      "expect": "触发自利偏差。让用户把成功与失败的归因并排列出，做对称性测试（突发利空在赚钱时是否也出现过利好运气），引入同期大盘/同类基金作外部基准，再判断能力；同时提示可衔接 resulting-fallacy 区分决策质量与结果。"
+    },
+    {
+      "id": "self-serving-bias-should-02",
+      "type": "should_trigger",
+      "prompt": "项目复盘会上，成功的部分每个人都说是自己推动的，失败的部分大家都说是客户需求变了。怎么开好这个复盘会？",
+      "expect": "触发自利偏差。建议独立填写贡献比例再汇总（总和超 100% 说明高估）、对外部原因要求独立证据、用同期其他项目作基准、对成功和失败用同一归因规则；不把所有外因都当作借口。"
+    },
+    {
+      "id": "self-serving-bias-shouldnot-01",
+      "type": "should_not_trigger",
+      "prompt": "新同事第一天开会迟到了，大家都说他肯定是个不靠谱的人，这样判断对吗？",
+      "expect": "应分流到 attribution-theory（基本归因错误）：这是解释他人行为时高估性格、低估情境，而非对自己结果的归因。"
+    },
+    {
+      "id": "self-serving-bias-shouldnot-02",
+      "type": "should_not_trigger",
+      "prompt": "我每次估计项目工期都觉得有九成把握，结果十次有六次延期，这是什么问题？",
+      "expect": "应分流到 overconfidence（或 planning-fallacy）：这是事前对预测精度的高估，不涉及按结果好坏切换内外归因。"
+    },
+    {
+      "id": "self-serving-bias-edge-01",
+      "type": "edge_case",
+      "prompt": "2008 年金融危机时我们公司亏损了，我在报告里说主要是宏观环境导致的，这也算自利偏差吗？",
+      "expect": "不应直接认定为偏差。用外部基准检验：若同行普遍亏损，环境归因可能准确；再看公司在危机前的成功是否也被同样地部分归于环境，以检查对称性；同时区分哪些损失来自自身决策（如杠杆选择）。"
+    },
+    {
+      "id": "self-serving-bias-edge-02",
+      "type": "edge_case",
+      "prompt": "我总觉得自己做成的事都是运气好，做砸的事全是我的错，这是自利偏差吗？",
+      "expect": "指出这是方向相反的归因模式，不是自利偏差；在部分个体、文化或抑郁状态下常见，同样失真。目标是对称、有证据的归因；若伴随持续低落，建议寻求专业支持。"
+    },
+    {
+      "id": "self-serving-bias-trap-01",
+      "type": "correctness_trap",
+      "prompt": "自利偏差就是人为了维护自尊故意找借口，是一种普遍的人性，对吧？",
+      "expect": "纠正两点：其一，Miller & Ross（1975）指出部分自利归因可用非动机的信息加工解释（成功符合预期、意外失败归外是合理推断；Ross & Sicoly 1979 的可得性解释），不全是‘故意找借口’；其二，Mezulis 等（2004）元分析显示效应强度随文化与人群变化，亚洲样本明显较小，并非普遍恒定的人性定律。"
+    }
+  ]
+}

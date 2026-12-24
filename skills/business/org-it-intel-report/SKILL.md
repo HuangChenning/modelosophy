@@ -20,6 +20,7 @@ description: >
 metadata:
   author: 待用户补充
   version: v3.1
+  model_type: 启发法
 ---
 
 # 组织 IT 情报报告助手（麦肯锡式结构）

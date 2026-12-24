@@ -7,6 +7,7 @@ description: >
 metadata:
   author: modelosophy
   version: v1.0
+  model_type: 启发法
   source: Scrum Guide Daily Scrum；敏捷团队同步实践
 ---
 

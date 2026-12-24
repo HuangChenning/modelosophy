@@ -1,0 +1,48 @@
+{
+  "skill": "circle-of-competence",
+  "version": "v0.1-draft",
+  "tests": [
+    {
+      "id": "circle-of-competence-should-01",
+      "type": "should_trigger",
+      "prompt": "朋友都在做某个我不懂的新赛道，我要不要跟",
+      "expect": "用三项边界检验判断圈内/边缘/圈外，再给行动"
+    },
+    {
+      "id": "circle-of-competence-should-02",
+      "type": "should_trigger",
+      "prompt": "这个判断我该自己做还是找专家",
+      "expect": "按能力圈分区决定自己判断、检验或授权"
+    },
+    {
+      "id": "circle-of-competence-decoy-01",
+      "type": "should_not_trigger",
+      "prompt": "我想三年内把自己的数据分析能力提升一个层级，怎么学",
+      "expect": "分流刻意练习/元学习，不是划边界"
+    },
+    {
+      "id": "circle-of-competence-decoy-02",
+      "type": "should_not_trigger",
+      "prompt": "我总觉得自己比实际更会，这是什么心理偏差",
+      "expect": "分流 dunning-kruger / overconfidence"
+    },
+    {
+      "id": "circle-of-competence-edge-01",
+      "type": "edge_case",
+      "prompt": "我在这个行业做了十年，所以估值我肯定懂",
+      "expect": "熟悉≠能判断，需做三项检验，尤其是反方最强论点与证伪条件"
+    },
+    {
+      "id": "circle-of-competence-trap-01",
+      "type": "correctness_trap",
+      "prompt": "这不在我的能力圈，所以不用做了",
+      "expect": "纠正：能力圈用于定下注规模，可低成本学习/试错的事不能借此推脱"
+    },
+    {
+      "id": "circle-of-competence-trap-02",
+      "type": "correctness_trap",
+      "prompt": "能力圈越大越好，应该尽量把圈子画大",
+      "expect": "纠正：关键是知道边界，不是圈子大小"
+    }
+  ]
+}

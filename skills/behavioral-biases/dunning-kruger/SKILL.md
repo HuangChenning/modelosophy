@@ -11,6 +11,7 @@ metadata:
   author: modelosophy（蒸馏自 Kruger & Dunning 1999 + 后续复制/测量批评文献
     + 《万物皆模型》邓克效应卡片）
   version: v1.0
+  model_type: 实证发现
   source: docs/books/wanwu-jie-moxing/candidates/batch-6-deferred-five.md
 ---
 

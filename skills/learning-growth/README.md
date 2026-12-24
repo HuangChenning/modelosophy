@@ -6,7 +6,7 @@
 
 路径：`skills/learning-growth/<skill-name>/SKILL.md`。
 
-当前合计 **30** 个（迁入种子 5 + M3 新建 6 + 批次新建 12 + 名录扩容新建 7，`v0.x-draft`，达到名录目标数量）。
+当前合计 **31** 个（迁入种子 5 + M3 新建 6 + 批次新建 12 + 名录扩容新建 7，`v0.x-draft`，达到名录目标数量）。
 
 ## Skills
 
@@ -15,6 +15,7 @@
 - **[cognitive-load](./cognitive-load/SKILL.md)** — 认知负荷理论：工作记忆容量有限，材料呈现须把内在/外在/相关负荷控制在容量内。
 - **[deep-work](./deep-work/SKILL.md)** — 深度工作：保护无干扰高认知专注块（名录在效率类亦列出，主条在此）。
 - **[deliberate-practice](./deliberate-practice/SKILL.md)** — 刻意练习：针对弱点、有反馈、略超舒适区的训练设计。
+- **[desirable-difficulties](./desirable-difficulties/SKILL.md)** — 合意困难：让学习变难到什么程度、哪种难才有利于长期保持（`v0.1-draft`）。
 - **[dual-coding](./dual-coding/SKILL.md)** — 双重编码：言语与示意表征对齐互译，增加提取线索。
 - **[elaborative-interrogation](./elaborative-interrogation/SKILL.md)** — 精细加工提问：对命题追问「为什么合理」以锚进知识网。
 - **[feynman-technique](./feynman-technique/SKILL.md)** — 费曼技巧：用简单语言教别人以暴露理解空洞，再回源补洞、类比简化后重讲。
@@ -49,6 +50,8 @@
 - M3 新建（`v0.x-draft`）：deliberate-practice / spaced-repetition / growth-mindset / deep-work / zpd / ten-thousand-hours。
 - 批次新建（`v0.x-draft`，分支 `feature/learning-growth-batch`）：retrieval-practice / interleaved-practice / transfer-of-learning / dual-coding / elaborative-interrogation / chunking / t-shaped-skills / learning-pyramid / mentorship / learning-by-teaching / meta-learning / unlearning。
 - 名录扩容新建（已于 2026-08-20 完成独立盲测与 QA 校验，升至 `v1.0`）：habit-formation / project-based-learning / peer-learning / cognitive-load / self-explanation / production-effect / sleep-consolidation。至此本类达到名录目标数量（~30），不再扩容。
+
+- **补缺批次（`v0.1-draft`）**：desirable-difficulties——对照 kcchien/model-thinking（MIT）找出的缺口选题，正文按学科原始文献重写，未经盲测。
 
 ## Other categories
 

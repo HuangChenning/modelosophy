@@ -12,6 +12,7 @@ metadata:
   author: modelosophy（蒸馏自 Maslow 1943 A Theory of Human Motivation、
     Wahba & Bridwell 1976 实证综述 + 《万物皆模型》马斯洛卡片）
   version: v1.0
+  model_type: 启发法
   source: docs/books/wanwu-jie-moxing/candidates/batch-01-18-remaining.md
 ---
 

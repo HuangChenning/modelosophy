@@ -5,6 +5,7 @@ description: >
 metadata:
   author: modelosophy（蒸馏自Pigou 福利经济学 + Coase 产权进路 + 标准公共经济学；可执行草案，待 skill-creator 后处理）
   version: v1.0
+  model_type: 正式模型
   source: docs/books/econ-micro-markets/externality.md
 ---
 

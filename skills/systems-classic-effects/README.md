@@ -6,7 +6,7 @@
 
 路径：`skills/systems-classic-effects/<skill-name>/SKILL.md`。
 
-当前合计 **30** 个（目标约 30；含既有成品与 `v0.x-draft` 新建）。
+当前合计 **32** 个（目标约 30；含既有成品与 `v0.x-draft` 新建）。
 
 ## Skills
 
@@ -20,9 +20,11 @@
 - **[entropy-increase](./entropy-increase/SKILL.md)** — 熵增定律：孤立系统趋向无序；组织隐喻需划清边界
 - **[feedback-loops](./feedback-loops/SKILL.md)** — 反馈回路：增强回路与调节回路的极性与干预
 - **[free-rider-effect](./free-rider-effect/SKILL.md)** — 搭便车效应：享受集体收益却少付成本，公共品供给不足
+- **[goodhart-law](./goodhart-law/SKILL.md)** — 古德哈特定律：指标一旦成为目标并挂钩激励，就会被针对性优化而失真（`v0.1-draft`）。
 - **[gray-rhino](./gray-rhino/SKILL.md)** — 灰犀牛：高概率大冲击且已在视野内却仍被拖延
 - **[halo-effect](./halo-effect/SKILL.md)** — 光环效应：单一突出特质不当外推到整体评价
 - **[hawthorne-effect](./hawthorne-effect/SKILL.md)** — 霍桑效应：被观察本身改变行为，污染因果解释
+- **[lindy-effect](./lindy-effect/SKILL.md)** — 林迪效应：非易腐事物存活越久，预期剩余寿命越长（`v0.1-draft`，改编导入）。
 - **[lock-in-effect](./lock-in-effect/SKILL.md)** — 锁定效应：转换成本困住用户或组织
 - **[long-tail](./long-tail/SKILL.md)** — 长尾理论：分发成本足够低时，利基需求聚合可观
 - **[matthew-effect](./matthew-effect/SKILL.md)** — 马太效应：累积优势使强者愈强、弱者愈弱
@@ -48,6 +50,10 @@
 - 新建条目为 `v0.x-draft`，未经 skill-creator 后处理压测；README「目前的进展」勿称为成品。
 - 名录第十二类（`systems-complexity`）承接冰山/杠杆/临界点/耗散结构等；本目录保留效应与经典系统条目。`long-term-thinking` 仍留 `thinking-models/`。
 - 清单「首因/近因」由 [`serial-position-effect`](./serial-position-effect/SKILL.md) 覆盖；「网络效应」由 [`metcalfes-law`](./metcalfes-law/SKILL.md) 覆盖。
+
+- **导入批次（`v0.1-draft`）**：lindy-effect——改编自 tjboudreaux/cc-thinking-skills（MIT）的同名条目，内容按学科原始文献重写，未经盲测。
+
+- **补缺批次（`v0.1-draft`）**：goodhart-law——参考 mattnowdev/thinking-partner（MIT）的模型清单选题，正文按学科原始文献重写，未经盲测。
 
 ## Other categories
 

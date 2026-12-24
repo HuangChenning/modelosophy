@@ -7,6 +7,7 @@ description: >
 metadata:
   author: modelosophy（蒸馏自Kahneman & Tversky 代表性启发 / 基率忽视）
   version: v1.0
+  model_type: 实证发现
   source: docs/books/behavioral-biases/representativeness-heuristic/
 ---
 

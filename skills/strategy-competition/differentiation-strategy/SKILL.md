@@ -7,6 +7,7 @@ description: >
 metadata:
   author: modelosophy（蒸馏自 Porter 通用战略之 Differentiation，与定位/蓝海/战略钟分流）
   version: v1.0
+  model_type: 启发法
   source: Porter, Competitive Strategy / Competitive Advantage；docs/books/strategy-competition-batch/
 ---
 

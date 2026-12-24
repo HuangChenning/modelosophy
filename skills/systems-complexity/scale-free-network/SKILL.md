@@ -7,6 +7,7 @@ description: >
 metadata:
   author: modelosophy（蒸馏自 Barabási–Albert 优先连接与网络科学无标度讨论；注意实证争议时仍用 hub 思维可操作）
   version: v1.0
+  model_type: 正式模型
   source: Barabási–Albert；网络科学 hub/幂律；研究审计 docs/books/systems-complexity-m4/
 ---
 

@@ -11,6 +11,7 @@ metadata:
   author: modelosophy（蒸馏自系统工程/管理咨询领域的责任分配矩阵实践；起源不可追溯到单一发明者，
     经项目管理文献与咨询工具包广泛系统化传播）
   version: v1.0
+  model_type: 启发法
   source: 起源不明，最早可追溯至 1950 年代思想萌芽，1970-1980 年代在系统工程/管理咨询实践中定型；
     Wikipedia "Responsibility assignment matrix"；Umbrex "RACI Matrix Explained"；
     研究审计 docs/books/raci-framework/

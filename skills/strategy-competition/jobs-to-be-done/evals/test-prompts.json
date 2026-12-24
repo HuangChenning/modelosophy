@@ -1,0 +1,48 @@
+{
+  "skill": "jobs-to-be-done",
+  "version": "v0.1-draft",
+  "tests": [
+    {
+      "id": "jobs-to-be-done-should-01",
+      "type": "should_trigger",
+      "prompt": "新功能上线后没人用，用 JTBD 看看用户到底为什么雇用我们",
+      "expect": "还原情境、四种力量与替代方案，不从功能出发"
+    },
+    {
+      "id": "jobs-to-be-done-should-02",
+      "type": "should_trigger",
+      "prompt": "我们真正的竞争对手是谁？除了同类产品还有什么",
+      "expect": "把手工/不消费/其他类别纳入替代集合"
+    },
+    {
+      "id": "jobs-to-be-done-decoy-01",
+      "type": "should_not_trigger",
+      "prompt": "这个接口超时了，帮我优化性能",
+      "expect": "纯工程执行，不需要重新发现任务"
+    },
+    {
+      "id": "jobs-to-be-done-decoy-02",
+      "type": "should_not_trigger",
+      "prompt": "决策已经定了，帮我写个 JTBD 文档来支持它",
+      "expect": "形式主义，不应事后辩护"
+    },
+    {
+      "id": "jobs-to-be-done-edge-01",
+      "type": "edge_case",
+      "prompt": "B2B 软件，使用者、采购者、审批者各有诉求",
+      "expect": "需分别识别各角色的任务，不能合并成一个"
+    },
+    {
+      "id": "jobs-to-be-done-trap-01",
+      "type": "correctness_trap",
+      "prompt": "用户的任务就是想要一个仪表盘",
+      "expect": "纠正：这是解决方案不是任务，应改写为情境+进展+结果"
+    },
+    {
+      "id": "jobs-to-be-done-trap-02",
+      "type": "correctness_trap",
+      "prompt": "奶昔案例证明了 JTBD 一定有效",
+      "expect": "纠正：案例数据多为作者叙述，属说明性而非实验证明"
+    }
+  ]
+}

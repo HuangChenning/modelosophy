@@ -12,6 +12,7 @@ metadata:
   author: modelosophy（蒸馏自 Nassim Nicholas Taleb《反脆弱》(2012) 原著概念体系 +
     《万物皆模型》100个思维模型卡片，cangjie-skill 阶段2产出）
   version: v1.0
+  model_type: 启发法
   source: docs/books/wanwu-jie-moxing/candidates/{framework,case,principle,counter-example}.md
 ---
 

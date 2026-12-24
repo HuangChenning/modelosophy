@@ -9,6 +9,7 @@ metadata:
   author: modelosophy（蒸馏自 SWOT/TOWS 战略分析传统
     + 《万物皆模型》SWOT 卡片）
   version: v1.0
+  model_type: 启发法
   source: docs/books/wanwu-jie-moxing/candidates/batch-5-priority.md
 ---
 

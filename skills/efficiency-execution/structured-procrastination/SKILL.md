@@ -11,6 +11,7 @@ description: >
 metadata:
   author: modelosophy（蒸馏自 John Perry 原始随笔 "Structured Procrastination"）
   version: v1.0
+  model_type: 启发法
   source: John Perry, "Structured Procrastination" (原载于个人网站，约 1995 年起流传，
     2011 年获 Ig Nobel Prize in Literature；后扩写为 The Art of Procrastination, 2012)
 ---

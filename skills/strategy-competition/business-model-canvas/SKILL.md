@@ -11,6 +11,7 @@ description: >
 metadata:
   author: modelosophy（蒸馏自 Osterwalder & Pigneur 商业模式画布文献）
   version: v1.0
+  model_type: 启发法
   source: >
     Osterwalder, "The Business Model Ontology" (PhD thesis, HEC Lausanne, 2004);
     Osterwalder & Pigneur, "Business Model Generation" (2010); Osterwalder, Pigneur,

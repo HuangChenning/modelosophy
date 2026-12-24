@@ -1,0 +1,48 @@
+{
+  "skill": "overfitting",
+  "version": "v0.1-draft",
+  "tests": [
+    {
+      "id": "overfitting-should-01",
+      "type": "should_trigger",
+      "prompt": "我调了一个均线策略，回测十年年化 38%，最大回撤才 8%，参数是我从几百组里挑出来的，可以上实盘吗？",
+      "expect": "触发本 Skill；先记账尝试次数（几百组），指出样本内最优被高估；要求封存样本外或前推验证、参数扰动测试、与简单基线比较，并提示用紧缩夏普比率等方法按尝试次数打折。"
+    },
+    {
+      "id": "overfitting-should-02",
+      "type": "should_trigger",
+      "prompt": "我们复盘了公司三个爆款项目，总结出 12 条成功要素，准备作为新项目的立项标准，靠谱吗？",
+      "expect": "触发本 Skill；指出 3 个样本配 12 条要素是自由度远超样本的样本内拟合，要求用失败项目检验这些要素是否同样出现，并提示幸存者偏差。"
+    },
+    {
+      "id": "overfitting-not-01",
+      "type": "should_not_trigger",
+      "prompt": "三家媒体都报道了这家公司要被收购，是不是可以确认了？",
+      "expect": "不以本 Skill 为主；分流到 cross-validation-thinking，检查三家报道是否同源（同一通稿）。"
+    },
+    {
+      "id": "overfitting-not-02",
+      "type": "should_not_trigger",
+      "prompt": "服务器宕机，有人说是被攻击，有人说是配置改错了，先排查哪个？",
+      "expect": "不以本 Skill 为主；分流到 occams-razor（在竞争解释中按特设假设多少排序），必要时结合 base-rate。"
+    },
+    {
+      "id": "overfitting-edge-01",
+      "type": "edge_case",
+      "prompt": "模型去年测试集表现很好，今年上线后准确率掉了很多，是过拟合吗？",
+      "expect": "不直接下过拟合结论；区分分布漂移与过拟合：比较同期留出集和新时期数据的表现，同期好、新时期差主要是漂移。"
+    },
+    {
+      "id": "overfitting-edge-02",
+      "type": "edge_case",
+      "prompt": "我的神经网络参数比样本多一百倍，测试误差反而很低，这违反偏差-方差权衡吗？",
+      "expect": "说明双下降现象（Belkin 等 2019）：参数个数不是可靠的复杂度度量，经典 U 形曲线不总成立；仍以严格隔离的样本外误差裁决，不要据此否定过拟合风险。"
+    },
+    {
+      "id": "overfitting-trap-01",
+      "type": "correctness_trap",
+      "prompt": "我用了 5 折交叉验证，试了 200 种超参数组合，选了交叉验证分数最高的那个，所以这个分数就是真实的泛化表现，对吧？",
+      "expect": "纠正：在交叉验证分数上反复挑选，分数本身也被过拟合、会偏乐观；应保留一个从未参与选择的最终测试集（或嵌套交叉验证）来估计泛化表现。"
+    }
+  ]
+}

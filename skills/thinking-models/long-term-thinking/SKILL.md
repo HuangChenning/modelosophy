@@ -9,6 +9,7 @@ metadata:
   author: modelosophy（蒸馏自跨期决策/长期导向实践
     + 《万物皆模型》长线思考卡片）
   version: v1.0
+  model_type: 启发法
   source: docs/books/wanwu-jie-moxing/candidates/batch-7-E.md
 ---
 

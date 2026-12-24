@@ -10,6 +10,7 @@ metadata:
   author: modelosophy（蒸馏自 gaslighting 概念史/文化用法 + Robin Stern《The Gaslight Effect》
     三阶段识别框架 + 权力/亲密关系操纵文献边界 + 《万物皆模型》煤气灯效应卡片）
   version: v1.0
+  model_type: 启发法
   source: docs/books/wanwu-jie-moxing/candidates/batch-8-remaining-eight.md
 ---
 

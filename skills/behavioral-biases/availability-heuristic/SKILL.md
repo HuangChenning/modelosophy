@@ -11,6 +11,7 @@ metadata:
   author: modelosophy（蒸馏自 Tversky & Kahneman 1973 Availability +
     生态理性批评 + 《万物皆模型》易得性偏差卡片）
   version: v1.0
+  model_type: 实证发现
   source: docs/books/wanwu-jie-moxing/candidates/batch-01-18-remaining.md
 ---
 

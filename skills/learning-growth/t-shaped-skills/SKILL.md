@@ -7,6 +7,7 @@ description: >
 metadata:
   author: modelosophy（蒸馏自 T-shaped professional 概念在知识工作/设计/咨询中的实践用法）
   version: v1.0
+  model_type: 启发法
   source: T-shaped skills（IDEO 等知识工作语境中的通行说法）；能力组合规划实践
 ---
 

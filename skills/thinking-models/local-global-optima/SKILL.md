@@ -9,6 +9,7 @@ metadata:
   author: modelosophy（蒸馏自优化理论 local/global optimum + 爬山算法隐喻 + 路径依赖
     + 《万物皆模型》局部、全局最优卡片）
   version: v1.0
+  model_type: 正式模型
   source: docs/books/wanwu-jie-moxing/candidates/batch-19-30.md
 ---
 

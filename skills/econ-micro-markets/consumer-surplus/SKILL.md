@@ -5,6 +5,7 @@ description: >
 metadata:
   author: modelosophy（蒸馏自Marshall 消费者剩余图示 + 应用福利分析入门；可执行草案，待 skill-creator 后处理）
   version: v1.0
+  model_type: 正式模型
   source: docs/books/econ-micro-markets/consumer-surplus.md
 ---
 

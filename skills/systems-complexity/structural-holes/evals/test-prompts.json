@@ -1,0 +1,48 @@
+{
+  "skill": "structural-holes",
+  "version": "v0.1-draft",
+  "tests": [
+    {
+      "id": "structural-holes-should-01",
+      "type": "should_trigger",
+      "prompt": "我是公司里唯一同时跟销售和产品两边都熟的人，两边平时几乎不直接沟通。这个位置怎么用好？",
+      "expect": "触发结构洞：画自我中心网、确认两边非冗余，区分信息优势与控制优势；推荐评估信任代价，长期协作优先联结型经纪（tertius iungens），并在两端配置强关系背书，提示单点故障风险。"
+    },
+    {
+      "id": "structural-holes-should-02",
+      "type": "should_trigger",
+      "prompt": "Burt 的结构洞理论和 Coleman 的闭合网络社会资本是不是矛盾的？团队该建开放网络还是紧密网络？",
+      "expect": "说明张力：经纪带来非冗余信息与新想法，闭合带来信任、规范与执行；引用 Burt 2005 的整合思路，按任务需要（创新 vs 执行）组合，并提及 Xiao & Tsui 2007 的情境依赖。"
+    },
+    {
+      "id": "structural-holes-shouldnot-01",
+      "type": "should_not_trigger",
+      "prompt": "找工作的时候，是好朋友更有用，还是一般认识的人更有用？",
+      "expect": "应分流到 weak-ties：问的是关系强度与新信息，不是网络位置。"
+    },
+    {
+      "id": "structural-holes-shouldnot-02",
+      "type": "should_not_trigger",
+      "prompt": "帮我计算一下这个组织协作网络里每个人的中介中心性和聚类系数。",
+      "expect": "应分流到 network-topology：这是全网结构度量任务；可提示中介中心性与结构洞相关，但不进入经纪收益分析。"
+    },
+    {
+      "id": "structural-holes-edge-01",
+      "type": "edge_case",
+      "prompt": "我们是一家很强调团队忠诚的公司，我总在两个事业部之间传递消息，最近两边都对我有意见。",
+      "expect": "指出边界：高承诺、集体导向的组织中经纪收益可能为负（Xiao & Tsui 2007）；建议从分隔型转为联结型，把两边直接拉到一起，并补信任，而不是继续两头传话。"
+    },
+    {
+      "id": "structural-holes-edge-02",
+      "type": "edge_case",
+      "prompt": "我们团队只有 6 个人，大家天天一起工作，要不要用结构洞理论优化一下？",
+      "expect": "指出全连接小团队内部不存在结构洞，本模型价值有限；若要用，应看团队对外的连接（与其他团队之间是否有洞），而不是团队内部。"
+    },
+    {
+      "id": "structural-holes-trap-01",
+      "type": "correctness_trap",
+      "prompt": "我微信好友有三千多人，所以我肯定占据了很多结构洞吧？",
+      "expect": "纠正：结构洞看的是联系人之间是否互不相连、所属群体与信息是否非冗余，而不是联系人数量；若好友多来自同一圈子且彼此认识，约束度高、洞很少。"
+    }
+  ]
+}

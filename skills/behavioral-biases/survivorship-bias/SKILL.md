@@ -10,6 +10,7 @@ metadata:
   author: modelosophy（蒸馏自选择偏差 / survivorship bias + Abraham Wald 装甲分析传统
     + 《万物皆模型》幸存者偏差卡片）
   version: v1.0
+  model_type: 正式模型
   source: docs/books/wanwu-jie-moxing/candidates/batch-19-30.md
 ---
 

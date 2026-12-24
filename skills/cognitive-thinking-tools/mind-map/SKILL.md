@@ -9,6 +9,7 @@ metadata:
   author: modelosophy（蒸馏自 Tony Buzan 思维导图核心操作：中心、主干、层级、联想关键词
     + 笔记/头脑风暴实践；与 concept map 严格分流）
   version: v1.0
+  model_type: 启发法
   source: Buzan mind mapping 实践要点；研究审计 docs/books/cognitive-thinking-tools-m1/
 ---
 

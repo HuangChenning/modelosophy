@@ -1,0 +1,48 @@
+{
+  "skill": "regret-minimization",
+  "version": "v0.1-draft",
+  "tests": [
+    {
+      "id": "regret-minimization-should-01",
+      "type": "should_trigger",
+      "prompt": "要不要辞职创业，到八十岁会不会后悔",
+      "expect": "分行动后悔与不行动后悔，做下行检验并校准预测"
+    },
+    {
+      "id": "regret-minimization-should-02",
+      "type": "should_trigger",
+      "prompt": "概率没法估，怎么选方案最稳",
+      "expect": "用 Savage 极小化最大后悔表计算"
+    },
+    {
+      "id": "regret-minimization-decoy-01",
+      "type": "should_not_trigger",
+      "prompt": "这个项目期望收益多少，值不值得做",
+      "expect": "概率可估，走期望值/期望效用"
+    },
+    {
+      "id": "regret-minimization-decoy-02",
+      "type": "should_not_trigger",
+      "prompt": "情绪上头，想拉开时间看这件小事",
+      "expect": "分流 10/10/10"
+    },
+    {
+      "id": "regret-minimization-edge-01",
+      "type": "edge_case",
+      "prompt": "失败会导致不可恢复的破产",
+      "expect": "后悔最小化不能替代风险控制，先看安全边际"
+    },
+    {
+      "id": "regret-minimization-trap-01",
+      "type": "correctness_trap",
+      "prompt": "Bezos 的后悔最小化就是鼓励大胆冒险",
+      "expect": "纠正：只是评估框架，需配合下行检验，且存在幸存者叙事"
+    },
+    {
+      "id": "regret-minimization-trap-02",
+      "type": "correctness_trap",
+      "prompt": "后悔最小化只有一种含义",
+      "expect": "纠正：区分 Bezos 想象式启发与 Savage 极小化最大后悔"
+    }
+  ]
+}

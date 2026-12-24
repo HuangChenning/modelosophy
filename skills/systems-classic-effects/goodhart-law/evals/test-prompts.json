@@ -1,0 +1,48 @@
+{
+  "skill": "goodhart-law",
+  "version": "v0.1-draft",
+  "tests": [
+    {
+      "id": "goodhart-law-should-01",
+      "type": "should_trigger",
+      "prompt": "考核指标一定下来，数据就好看了，业务却没变好",
+      "expect": "识别 Goodhart：列投机路径、加反向指标、抽样核查"
+    },
+    {
+      "id": "goodhart-law-should-02",
+      "type": "should_trigger",
+      "prompt": "怎么设计 KPI 才不会被刷",
+      "expect": "先写真实目标与代理指标，预判投机路径"
+    },
+    {
+      "id": "goodhart-law-decoy-01",
+      "type": "should_not_trigger",
+      "prompt": "帮我设计一套完整的 KPI 体系和权重",
+      "expect": "分流 kpi-framework，本模型只做压力测试"
+    },
+    {
+      "id": "goodhart-law-decoy-02",
+      "type": "should_not_trigger",
+      "prompt": "我想看看这个报表有没有数据口径问题",
+      "expect": "口径核对不等于指标被针对优化，不应触发"
+    },
+    {
+      "id": "goodhart-law-edge-01",
+      "type": "edge_case",
+      "prompt": "这个指标只用于监测，不挂钩奖金",
+      "expect": "激励绑定弱，影响小，可继续使用并留意"
+    },
+    {
+      "id": "goodhart-law-trap-01",
+      "type": "correctness_trap",
+      "prompt": "古德哈特定律说明指标都不可信，不要量化管理",
+      "expect": "纠正：问题在设计不是度量本身"
+    },
+    {
+      "id": "goodhart-law-trap-02",
+      "type": "correctness_trap",
+      "prompt": "眼镜蛇效应的德里案例就是历史事实",
+      "expect": "纠正：德里版本真实性缺乏可靠考证，河内捕鼠记录更扎实"
+    }
+  ]
+}

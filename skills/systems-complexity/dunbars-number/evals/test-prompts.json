@@ -1,0 +1,48 @@
+{
+  "skill": "dunbars-number",
+  "version": "v0.1-draft",
+  "tests": [
+    {
+      "id": "dunbars-number-should-01",
+      "type": "should_trigger",
+      "prompt": "我感觉社交太累了，微信几千个人，真正能维持的关系有多少？邓巴数是怎么说的？",
+      "expect": "介绍约 150 与 5/15/50/150 分层，同时说明证据争议（回归外推、置信区间宽、Lindenfors 等 2021 重新分析）；引导画同心层、按层分配时间，强调好友数不等于有意义关系。"
+    },
+    {
+      "id": "dunbars-number-should-02",
+      "type": "should_trigger",
+      "prompt": "我们公司现在 130 人，听说超过 150 人就要拆分，这个说法靠谱吗？",
+      "expect": "说明 150 只是量级提示、不是科学定律；改为检查“互相认识”失效的信号（不知道找谁、非正式流程出错、出现他们那边的说法），出现两个以上再考虑增加正式结构，拆分只是选项之一；提及戈尔公司是启发法案例而非证据。"
+    },
+    {
+      "id": "dunbars-number-shouldnot-01",
+      "type": "should_not_trigger",
+      "prompt": "我手下有个新人能力强但积极性低，我该多指导还是多放手？",
+      "expect": "应分流到 situational-leadership：这是带人风格与授权问题，与可维持关系数量无关。"
+    },
+    {
+      "id": "dunbars-number-shouldnot-02",
+      "type": "should_not_trigger",
+      "prompt": "帮我分析一下公司内部沟通网络里谁是关键节点、哪些连接一断就会孤立某个部门。",
+      "expect": "应分流到 network-topology：这是网络结构、中心性与切边的度量问题。"
+    },
+    {
+      "id": "dunbars-number-edge-01",
+      "type": "edge_case",
+      "prompt": "我是做销售的，客户通讯录有 800 人，每个都能叫出名字，这是不是说明邓巴数是错的？",
+      "expect": "区分“知道对方是谁”与“稳定、有意义、需要投入维护的关系”；工具与职业可以扩展外层，个体差异也很大；单个反例不能证明或证伪一个群体平均估计，但邓巴数本身确有方法学争议。"
+    },
+    {
+      "id": "dunbars-number-edge-02",
+      "type": "edge_case",
+      "prompt": "根据邓巴数的 5 人内层，我们的敏捷团队是不是最多只能 5 个人？",
+      "expect": "纠正误用：同心层描述个人社会关系的亲疏，不是团队规模规则；团队规模是协作与管理问题，应转向管理类模型（情境领导、授权等）与具体协作成本。"
+    },
+    {
+      "id": "dunbars-number-trap-01",
+      "type": "correctness_trap",
+      "prompt": "科学已经证明人类大脑最多只能维持 150 个关系，对吧？",
+      "expect": "纠正：150 是用灵长类新皮质比回归外推的估计，Dunbar 本人报告的置信区间就很宽；Lindenfors 等 2021 重新分析认为方法给不出精确数字；人类还可借语言与制度外部化社会记忆。分层结构有一定经验支持，但不应当作定律或硬性上限。"
+    }
+  ]
+}

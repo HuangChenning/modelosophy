@@ -1,0 +1,48 @@
+{
+  "skill": "marginal-thinking",
+  "version": "v0.1-draft",
+  "tests": [
+    {
+      "id": "marginal-thinking-should-01",
+      "type": "should_trigger",
+      "prompt": "我们工厂单件平均成本 80 元，现在有个客户出 70 元要一批货，产能还有富余，要不要接？",
+      "expect": "触发；指出应比较这批货的新增收益与新增成本（材料、计件工资等），而非平均成本；确认不挤占更高价订单、不引发现有客户要求降价后再决定。"
+    },
+    {
+      "id": "marginal-thinking-should-02",
+      "type": "should_trigger",
+      "prompt": "信息流广告每天再多投 1 万块还值不值？前面几万块 ROI 都不错。",
+      "expect": "触发；强调看新增这 1 万的边际回报而非平均 ROI，边际回报通常随投放递减，逐档推进直到边际收益不再大于边际成本。"
+    },
+    {
+      "id": "marginal-thinking-not-01",
+      "type": "should_not_trigger",
+      "prompt": "我在读研和直接工作之间纠结，读研的真正代价到底是什么？",
+      "expect": "不触发本 Skill；这是两个互斥选项之间放弃了什么的问题，应走 opportunity-cost。"
+    },
+    {
+      "id": "marginal-thinking-not-02",
+      "type": "should_not_trigger",
+      "prompt": "项目已经砸了两年和几百万，我心里就是放不下，明知道该停还想再撑撑，为什么会这样？",
+      "expect": "不触发本 Skill 为主；这是沉没成本带来的心理与行为偏差问题，应走 sunk-cost；本 Skill 只提供“已投入不进入决策”的规范规则。"
+    },
+    {
+      "id": "marginal-thinking-edge-01",
+      "type": "edge_case",
+      "prompt": "要不要新建一条产线？按边际收益等于边际成本怎么算？",
+      "expect": "说明建产线是不可分、带大额固定成本的决策，逐单位边际分析不够，应做“建与不建”的总收益总成本比较，再在建成后用边际分析决定产量。"
+    },
+    {
+      "id": "marginal-thinking-edge-02",
+      "type": "edge_case",
+      "prompt": "每次只是多拖延一点点交付、多降一点点标准，单看每次都划算，这样做有问题吗？",
+      "expect": "指出逐单位比较会忽略累积效应与阈值，每一步边际划算可能累积成跨越不可逆的阈值；应结合整体检查与原则性约束（可链接 threshold-effect）。"
+    },
+    {
+      "id": "marginal-thinking-trap-01",
+      "type": "correctness_trap",
+      "prompt": "边际思维说只要做到边际收益等于边际成本就是最优，所以只要找到两条曲线的交点就行了，对吧？",
+      "expect": "纠正：交点是最优只在边际收益递减、边际成本递增等良好形状下成立；存在固定成本、规模报酬递增或网络效应时，交点可能是最差点，且还要检查“做不做”的整体条件（如价格是否覆盖平均可变成本）。"
+    }
+  ]
+}

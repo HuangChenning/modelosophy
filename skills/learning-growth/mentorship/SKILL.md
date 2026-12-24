@@ -8,6 +8,7 @@ description: >
 metadata:
   author: modelosophy（蒸馏自师徒制/认知学徒制与职场 mentorship 实践要点）
   version: v1.0
+  model_type: 启发法
   source: mentorship；cognitive apprenticeship 相关思路；职场带教实践
 ---
 

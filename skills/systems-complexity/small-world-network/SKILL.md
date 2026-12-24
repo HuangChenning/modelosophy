@@ -7,6 +7,7 @@ description: >
 metadata:
   author: modelosophy（蒸馏自 Watts & Strogatz 小世界模型与网络科学教学）
   version: v1.0
+  model_type: 正式模型
   source: Watts–Strogatz small-world；网络科学；研究审计 docs/books/systems-complexity-m4/
 ---
 

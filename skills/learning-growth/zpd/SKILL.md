@@ -8,6 +8,7 @@ description: >
 metadata:
   author: modelosophy（蒸馏自 Vygotsky ZPD 与支架教学实践；教育心理学惯例）
   version: v1.0
+  model_type: 启发法
   source: Vygotsky；scaffolding 教学文献
 ---
 

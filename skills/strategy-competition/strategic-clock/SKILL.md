@@ -7,6 +7,7 @@ description: >
 metadata:
   author: modelosophy（蒸馏自 Cliff Bowman Strategy Clock，对照 Porter 通用战略）
   version: v1.0
+  model_type: 启发法
   source: Bowman strategy clock；docs/books/strategy-competition-batch/
 ---
 

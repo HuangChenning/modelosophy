@@ -1,0 +1,48 @@
+{
+  "skill": "effectuation",
+  "version": "v0.1-draft",
+  "tests": [
+    {
+      "id": "effectuation-should-01",
+      "type": "should_trigger",
+      "prompt": "市场还不存在，估算不了规模，我只有这些技能和人脉，怎么开始",
+      "expect": "盘点手段、设可承受损失、选可控下一步、争取承诺"
+    },
+    {
+      "id": "effectuation-should-02",
+      "type": "should_trigger",
+      "prompt": "计划总被变化打乱，我不想赌上全部",
+      "expect": "用可承受损失与柠檬水原则，而不是更精细的预测"
+    },
+    {
+      "id": "effectuation-decoy-01",
+      "type": "should_not_trigger",
+      "prompt": "我们是成熟的快消品牌，要做明年的增长规划",
+      "expect": "市场可预测，应走因果式战略规划，不是效果推理"
+    },
+    {
+      "id": "effectuation-decoy-02",
+      "type": "should_not_trigger",
+      "prompt": "我要验证用户是否愿意为这个功能付费",
+      "expect": "分流 MVP，验证具体假设"
+    },
+    {
+      "id": "effectuation-edge-01",
+      "type": "edge_case",
+      "prompt": "我想做医疗器械创业，先边做边看",
+      "expect": "亏损无法限定、失败致命：先做风险隔离，不能套亏得起的小步走"
+    },
+    {
+      "id": "effectuation-trap-01",
+      "type": "correctness_trap",
+      "prompt": "效果推理就是想到什么做什么",
+      "expect": "纠正：必须有可承受损失上限和真实承诺，否则只是冒险"
+    },
+    {
+      "id": "effectuation-trap-02",
+      "type": "correctness_trap",
+      "prompt": "好几个朋友说这个想法很棒，说明有人承诺了",
+      "expect": "纠正：无资源/时间的押注的赞美不算承诺"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "skill": "chesterton-fence",
+  "version": "v0.1-draft",
+  "tests": [
+    {
+      "id": "chesterton-fence-should-01",
+      "type": "should_trigger",
+      "prompt": "这条审批流程没人知道为什么，要不要砍掉",
+      "expect": "先找来历、判断原因是否仍存在、估依赖与可逆性"
+    },
+    {
+      "id": "chesterton-fence-should-02",
+      "type": "should_trigger",
+      "prompt": "遗留代码看起来没用，能直接删吗",
+      "expect": "弄清来历，查不清则灰度可回滚"
+    },
+    {
+      "id": "chesterton-fence-decoy-01",
+      "type": "should_not_trigger",
+      "prompt": "我想知道做减法的原则",
+      "expect": "分流 via-negativa"
+    },
+    {
+      "id": "chesterton-fence-decoy-02",
+      "type": "should_not_trigger",
+      "prompt": "这个规则明确违法，要不要废除",
+      "expect": "已知违法无需先尊重"
+    },
+    {
+      "id": "chesterton-fence-edge-01",
+      "type": "edge_case",
+      "prompt": "调查来历的成本远高于删除风险",
+      "expect": "用灰度代替调查，按代价与可逆性分配投入"
+    },
+    {
+      "id": "chesterton-fence-trap-01",
+      "type": "correctness_trap",
+      "prompt": "切斯特顿栅栏说明旧东西都不能动",
+      "expect": "纠正：这是要求先弄清再决定，不是永远保留，Knight Capital 反面例子"
+    },
+    {
+      "id": "chesterton-fence-trap-02",
+      "type": "correctness_trap",
+      "prompt": "查不到来历就说明可以直接拆",
+      "expect": "纠正：查不到只是信息缺失，应小步可回滚"
+    }
+  ]
+}

@@ -8,6 +8,7 @@ description: >
 metadata:
   author: modelosophy（蒸馏自统计物理/网络科学幂律讨论与 Zipf/Pareto 传统；强调可操作检验而非标签崇拜）
   version: v1.0
+  model_type: 正式模型
   source: power-law / Zipf / Pareto；研究审计 docs/books/systems-complexity-batch2/
 ---
 

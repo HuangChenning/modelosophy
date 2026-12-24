@@ -7,6 +7,7 @@ description: >
 metadata:
   author: modelosophy
   version: v1.0
+  model_type: 实证发现
   source: Berg, Dickhaut, McCabe；信任实验
 ---
 

@@ -8,6 +8,7 @@ description: >
 metadata:
   author: modelosophy（蒸馏自 elaborative interrogation / elaborative encoding 学习科学文献）
   version: v1.0
+  model_type: 实证发现
   source: elaborative interrogation；Pressley 等；与深度加工传统相关
 ---
 

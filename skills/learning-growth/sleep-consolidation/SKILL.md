@@ -9,6 +9,7 @@ description: >
 metadata:
   author: modelosophy
   version: v1.0
+  model_type: 实证发现
   source: Born & Wilhelm 2012 主动系统巩固假说综述 + Plihal & Born 1997 早/晚睡眠对照
     研究 + Yoo et al. 2007 睡眠剥夺与编码研究
 ---

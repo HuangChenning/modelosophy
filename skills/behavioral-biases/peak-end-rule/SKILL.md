@@ -9,6 +9,7 @@ metadata:
   author: modelosophy（蒸馏自 Kahneman 等 remembered utility / peak-end / duration neglect
     + 《万物皆模型》峰终定律卡片）
   version: v1.0
+  model_type: 实证发现
   source: docs/books/wanwu-jie-moxing/candidates/batch-7-C.md
 ---
 

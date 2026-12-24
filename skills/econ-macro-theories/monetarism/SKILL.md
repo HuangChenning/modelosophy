@@ -5,6 +5,7 @@ description: >
 metadata:
   author: modelosophy
   version: v1.0
+  model_type: 启发法
   source: Friedman & Schwartz；自然率假说；货币数量论传统；研究笔记 docs/books/econ-knowledge-skills/
 ---
 

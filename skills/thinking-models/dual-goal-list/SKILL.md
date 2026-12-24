@@ -11,6 +11,7 @@ metadata:
   author: modelosophy（蒸馏自流行 25/5 两清单实践与目标设定研究中的承诺/焦点原则
     + 《万物皆模型》双目标清单卡片；轶事归因存疑）
   version: v1.0
+  model_type: 启发法
   source: docs/books/wanwu-jie-moxing/candidates/batch-8-remaining-eight.md
 ---
 

@@ -8,6 +8,7 @@ description: >
 metadata:
   author: modelosophy（蒸馏自自组织理论、Prigogine/复杂系统传统与 Hayek 自发秩序的可操作交汇；非照抄卡片）
   version: v1.0
+  model_type: 启发法
   source: 自组织 / dissipative systems / spontaneous order；研究审计 docs/books/systems-complexity-batch2/
 ---
 

@@ -1,0 +1,48 @@
+{
+  "skill": "margin-of-safety",
+  "version": "v0.1-draft",
+  "tests": [
+    {
+      "id": "margin-of-safety-should-01",
+      "type": "should_trigger",
+      "prompt": "估值有很大误差，买入价要留多少安全边际",
+      "expect": "用历史误差分布与代价定缓冲，不拍脑袋倍数"
+    },
+    {
+      "id": "margin-of-safety-should-02",
+      "type": "should_trigger",
+      "prompt": "这个服务的容量和超时要怎么留余量",
+      "expect": "先点估计，再按误差分位与越界代价定缓冲并设监控"
+    },
+    {
+      "id": "margin-of-safety-decoy-01",
+      "type": "should_not_trigger",
+      "prompt": "这个参数我可以直接压测拿到真实值",
+      "expect": "能测量就先测量，不是留缓冲的场景"
+    },
+    {
+      "id": "margin-of-safety-decoy-02",
+      "type": "should_not_trigger",
+      "prompt": "怎么决定调研做到什么程度就停",
+      "expect": "分流有限理性/满意化，是停止搜索问题"
+    },
+    {
+      "id": "margin-of-safety-edge-01",
+      "type": "edge_case",
+      "prompt": "自动扩容 1 分钟内生效，还要不要预留大量余量",
+      "expect": "调整近乎免费时静态缓冲浪费，应缩小"
+    },
+    {
+      "id": "margin-of-safety-trap-01",
+      "type": "correctness_trap",
+      "prompt": "所有预估一律乘 2 就够安全了",
+      "expect": "纠正：魔数无依据，缓冲应依据误差分布与代价"
+    },
+    {
+      "id": "margin-of-safety-trap-02",
+      "type": "correctness_trap",
+      "prompt": "历史上 O 形环烧蚀都没出事，说明余量充足",
+      "expect": "纠正：把观察到的偏离当余量是反用，原本就不该烧蚀"
+    }
+  ]
+}

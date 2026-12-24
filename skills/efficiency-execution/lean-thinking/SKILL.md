@@ -7,6 +7,7 @@ description: >
 metadata:
   author: modelosophy（蒸馏自 Womack/Jones Lean Thinking + 丰田生产系统浪费观）
   version: v1.0
+  model_type: 启发法
   source: Lean Thinking；TPS muda 分类
 ---
 

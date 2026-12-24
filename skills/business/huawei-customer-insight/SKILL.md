@@ -11,6 +11,7 @@ description: >
 metadata:
   author: modelosophy
   version: v1.0
+  model_type: 启发法
   category: business
   tags:
     - customer-insight

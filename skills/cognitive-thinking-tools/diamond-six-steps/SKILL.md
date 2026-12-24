@@ -10,6 +10,7 @@ metadata:
   author: modelosophy（蒸馏自创造性问题解决中的 diverge–converge 菱形节奏
     + Design Council Double Diamond 的可执行六步拆解；非单一商标流程的完整认证课）
   version: v1.0
+  model_type: 启发法
   source: diverge–converge / Double Diamond 实践；研究审计 docs/books/cognitive-thinking-tools-m1/
 ---
 

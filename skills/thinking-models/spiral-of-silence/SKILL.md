@@ -9,6 +9,7 @@ metadata:
   author: modelosophy（蒸馏自 Elisabeth Noelle-Neumann 沉默的螺旋 + 后续批评与网络传播修正
     + 《万物皆模型》沉默的螺旋卡片）
   version: v1.0
+  model_type: 实证发现
   source: docs/books/wanwu-jie-moxing/candidates/batch-7-C.md
 ---
 

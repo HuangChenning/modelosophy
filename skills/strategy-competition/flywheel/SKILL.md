@@ -9,6 +9,7 @@ metadata:
   author: modelosophy（蒸馏自 Collins 飞轮概念 + Amazon 等增长飞轮实践
     + 《万物皆模型》飞轮效应卡片）
   version: v1.0
+  model_type: 启发法
   source: docs/books/wanwu-jie-moxing/candidates/batch-5-priority.md
 ---
 

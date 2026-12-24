@@ -8,6 +8,7 @@ description: >
 metadata:
   author: modelosophy（蒸馏自 Ericsson 刻意练习研究 + Peak 等综述；非照抄《万物皆模型》卡片）
   version: v1.0
+  model_type: 实证发现
   source: Ericsson deliberate practice；学习科学反馈/目标设定文献
 ---
 
