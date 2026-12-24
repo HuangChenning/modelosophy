@@ -10,7 +10,7 @@ SWOT, first principles, MECE, compound thinking, second-order thinking — each 
 
 This repository is early. There are **441** executable Skills under `skills/<category>/` (category READMEs remain the per-domain index; `_templates` is not a skill). Every Skill carries a `metadata.model_type` tag (`正式模型` formal model / `实证发现` empirical finding / `启发法` heuristic) so heuristics are not taught as universal laws.
 
-**389 of the 441 Skills have completed Socratic self-checks, test set creation (>=10 test prompts per skill covering 4 categories with >=2 correctness traps), `quick_validate.py` structure validation, and independent blind testing, and are `version: v1.0`. The other 52 are `v0.1-draft` and have not been blind-tested: 10 were adapted from [tjboudreaux/cc-thinking-skills](https://github.com/tjboudreaux/cc-thinking-skills) (MIT), 13 were added after reviewing [mattnowdev/thinking-partner](https://github.com/mattnowdev/thinking-partner) (MIT) — 12 models plus the `thinking-partner` entry-point router — and 29 were added after a gap audit against [kcchien/model-thinking](https://github.com/kcchien/model-thinking) (MIT), all rewritten from primary sources with 7–12 eval cases each. The lateral-thinking toolkit (`provocation`, `random-stimulus`, `concept-fan`, `scamper`, `reverse-brainstorming`, routed from `lateral-thinking`) was added after reviewing [danium/lateral-thinking](https://github.com/danium/lateral-thinking) (MIT) and went through the full v1.0 gate; `critical-thinking` absorbed a "price the verdict" step (base rate → range → falsifier) after reviewing [Johna2an/critical-thinking](https://github.com/Johna2an/critical-thinking) (MIT).**
+**389 of the 441 Skills have completed Socratic self-checks, test set creation (>=10 test prompts per skill covering 4 categories with >=2 correctness traps), `quick_validate.py` structure validation, and independent blind testing, and are `version: v1.0`. The other 52 are `v0.1-draft` and have not been blind-tested: 10 were adapted from [tjboudreaux/cc-thinking-skills](https://github.com/tjboudreaux/cc-thinking-skills) (MIT), 13 were added after reviewing [mattnowdev/thinking-partner](https://github.com/mattnowdev/thinking-partner) (MIT) — 12 models plus the `thinking-partner` entry-point router — and 29 were added after a gap audit against [kcchien/model-thinking](https://github.com/kcchien/model-thinking) (MIT), all rewritten from primary sources with 7–14 eval cases each. The lateral-thinking toolkit (`provocation`, `random-stimulus`, `concept-fan`, `scamper`, `reverse-brainstorming`, routed from `lateral-thinking`) was added after reviewing [danium/lateral-thinking](https://github.com/danium/lateral-thinking) (MIT) and went through the full v1.0 gate; `critical-thinking` absorbed a "price the verdict" step (base rate → range → falsifier) after reviewing [Johna2an/critical-thinking](https://github.com/Johna2an/critical-thinking) (MIT). Reviewing [bevibing/socrates-skill](https://github.com/bevibing/socrates-skill) exposed a same-name misfire, so `socratic-questioning` (elenchus: stress-testing a claim) now explicitly routes "teach me Socratically" requests to `zpd` / `self-explanation`, and notes that a "never give the answer" rule conflicts with worked-example evidence for novices; reviewing [Jekudy/grillme-skill](https://github.com/Jekudy/grillme-skill) added a value-of-information stopping rule and a negative-space check to `thinking-partner`. Neither repository's content was copied.**
 
 Useful fields from an earlier “9-field card” draft (author, misuse, memory hook, …) may be absorbed into executable `SKILL.md` sections; cards are **not** the primary deliverable. Plan: [`ROADMAP.md`](ROADMAP.md). Repository-level history: [`CHANGELOG.md`](CHANGELOG.md).
 
@@ -18,7 +18,7 @@ Category snapshot (full per-skill blurbs: [Skill catalog](#skill-catalog)):
 
 | Category | Total | `v1.0` | `v0.x-draft` | Index |
 | --- | ---: | ---: | ---: | --- |
-| [Business / Org Intel](skills/business/README.md) | 6 | 6 | 0 | [index](#business-/-org-intel1) |
+| [Business / Org Intel](skills/business/README.md) | 6 | 6 | 0 | [index](#business-/-org-intel6) |
 | [Thinking Models](skills/thinking-models/README.md) | 32 | 25 | 7 | [index](#thinking-models32) |
 | [Cognitive Thinking Tools](skills/cognitive-thinking-tools/README.md) | 43 | 38 | 5 | [index](#cognitive-thinking-tools43) |
 | [Decision & Probability](skills/decision-probability/README.md) | 39 | 24 | 15 | [index](#decision--probability39) |
@@ -85,13 +85,18 @@ Have a thinking framework worth distilling? Open a PR that adds a new `skills/<c
 
 ## Skill catalog
 
-Per-skill blurbs for all **350** Skills. Category READMEs remain the per-domain index.
+Per-skill blurbs for all **441** Skills. Category READMEs remain the per-domain index.
 
-### Business / Org Intel（1）
+### Business / Org Intel（6）
 
 Org / IT intelligence and business research.
 
 - **[org-it-intel-report](skills/business/org-it-intel-report/SKILL.md)** — Org / IT intelligence report: McKinsey-style org overview plus IT investment & procurement (vendor-neutral).
+- **[huawei-customer-insight](skills/business/huawei-customer-insight/SKILL.md)** — Huawei-style customer insight: analyze a specific customer on the MCR framework across three dimensions (business landscape / decision chain / competitive landscape) plus two extensions (customer value / needs discovery).
+- **[dste-framework](skills/business/dste-framework/SKILL.md)** — Huawei DSTE (Develop Strategy To Execute): SP mid/long-term strategy planning, BP annual business plan and budget, BEM strategy decoding into KPIs/PBCs.
+- **[ltc-framework](skills/business/ltc-framework/SKILL.md)** — Huawei LTC (Lead to Cash): lead management (ML), opportunity management (MO), contract execution and collection (MCE), and the AR/SR/FR "iron triangle".
+- **[ipd-framework](skills/business/ipd-framework/SKILL.md)** — Huawei IPD (Integrated Product Development): treat R&D as managed business investment, with PDT cross-functional teams, six stages, and dual DCP (business) / TR (technical) reviews.
+- **[itr-framework](skills/business/itr-framework/SKILL.md)** — Huawei ITR (Issue to Resolution): unified service entry, three-tier technical support (L1/L2/L3), RCA, and a feedback loop into IPD/LTC.
 
 ### Thinking Models（32）
 
@@ -124,10 +129,10 @@ General reasoning, leadership, communication (domain-specific items moved out).
 - **[process-replication](skills/thinking-models/process-replication/SKILL.md)** — Process replication: distill success into transferable steps, adapt to local constraints, then scale.
 - **[redundancy](skills/thinking-models/redundancy/SKILL.md)** — Redundancy: design spare capacity, paths, or copies against single points of failure.
 - **[situational-leadership](skills/thinking-models/situational-leadership/SKILL.md)** — Situational leadership: match style to a follower’s readiness (ability×willingness) on a specific task.
-- **[socratic-questioning](skills/thinking-models/socratic-questioning/SKILL.md)** — Socratic questioning: test a claim by elenchus—questions that surface contradictions—not by assertion.
+- **[socratic-questioning](skills/thinking-models/socratic-questioning/SKILL.md)** — Socratic questioning: test a claim by elenchus—questions that surface contradictions—not by assertion. Not a tutoring method: "teach me Socratically" requests route to `zpd` / `self-explanation`.
 - **[spiral-of-silence](skills/thinking-models/spiral-of-silence/SKILL.md)** — Spiral of silence: fear of isolation → misread climate → minority silence → louder majority.
 - **[ten-ten-ten](skills/thinking-models/ten-ten-ten/SKILL.md)** — 10/10/10: pull decisions out of hot emotion by checking ~10 minutes / 10 months / 10 years.
-- **[thinking-partner](skills/thinking-models/thinking-partner/SKILL.md)** — Thinking partner (entry point): clarify, read the user's thinking state, route to 2-3 models and apply them one question at a time. (`v0.1-draft`)
+- **[thinking-partner](skills/thinking-models/thinking-partner/SKILL.md)** — Thinking partner (entry point): clarify, read the user's thinking state, route to 2-3 models and apply them one question at a time; stops when no remaining question could change the judgment, and checks for decision-critical omissions. (`v0.1-draft`)
 - **[via-negativa](skills/thinking-models/via-negativa/SKILL.md)** — Via negativa: ask what to remove before adding; guard load-bearing controls with a Chesterton's-fence check. (`v0.1-draft`, adapted import)
 
 ### Cognitive Thinking Tools（43）

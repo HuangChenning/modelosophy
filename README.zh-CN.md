@@ -10,7 +10,7 @@ SWOT、第一性原理、MECE、复利思维、第二序思维……每一个思
 
 这个仓库还处于早期阶段。`skills/<category>/` 下合计 **441** 个可执行 Skill（各分类 README 仍是分域索引；`_templates` 不是 Skill）。每个 Skill 的 `metadata.model_type` 标注其性质（`正式模型` / `实证发现` / `启发法`），避免把经验口诀当成普遍定律。
 
-**全库 441 个 Skill 中，389 个已完成苏格拉底自检、测试集建设（>=10 条用例/Skill，包含 4 种类型与 2+ 条正确性陷阱）、`quick_validate.py` 结构校验及独立盲测，为 `version: v1.0`。另 52 个为 `v0.1-draft`，尚未盲测：10 个改编自 [tjboudreaux/cc-thinking-skills](https://github.com/tjboudreaux/cc-thinking-skills)（MIT），13 个是参考 [mattnowdev/thinking-partner](https://github.com/mattnowdev/thinking-partner)（MIT）后新增的（12 个模型 + `thinking-partner` 入口路由），29 个是对照 [kcchien/model-thinking](https://github.com/kcchien/model-thinking)（MIT）盘点缺口后新增的，均按学科原始文献重写，各有 7 到 12 条评估用例。水平思考工具箱（`provocation`、`random-stimulus`、`concept-fan`、`scamper`、`reverse-brainstorming`，由 `lateral-thinking` 路由）是参考 [danium/lateral-thinking](https://github.com/danium/lateral-thinking)（MIT）后新增的，已走完 v1.0 全部关卡；`critical-thinking` 参考 [Johna2an/critical-thinking](https://github.com/Johna2an/critical-thinking)（MIT）补入“给判决定价”一步（基础概率 → 区间 → 推翻条件）。**
+**全库 441 个 Skill 中，389 个已完成苏格拉底自检、测试集建设（>=10 条用例/Skill，包含 4 种类型与 2+ 条正确性陷阱）、`quick_validate.py` 结构校验及独立盲测，为 `version: v1.0`。另 52 个为 `v0.1-draft`，尚未盲测：10 个改编自 [tjboudreaux/cc-thinking-skills](https://github.com/tjboudreaux/cc-thinking-skills)（MIT），13 个是参考 [mattnowdev/thinking-partner](https://github.com/mattnowdev/thinking-partner)（MIT）后新增的（12 个模型 + `thinking-partner` 入口路由），29 个是对照 [kcchien/model-thinking](https://github.com/kcchien/model-thinking)（MIT）盘点缺口后新增的，均按学科原始文献重写，各有 7 到 14 条评估用例。水平思考工具箱（`provocation`、`random-stimulus`、`concept-fan`、`scamper`、`reverse-brainstorming`，由 `lateral-thinking` 路由）是参考 [danium/lateral-thinking](https://github.com/danium/lateral-thinking)（MIT）后新增的，已走完 v1.0 全部关卡；`critical-thinking` 参考 [Johna2an/critical-thinking](https://github.com/Johna2an/critical-thinking)（MIT）补入“给判决定价”一步（基础概率 → 区间 → 推翻条件）。审阅 [bevibing/socrates-skill](https://github.com/bevibing/socrates-skill) 时暴露出同名误触发，因此 `socratic-questioning`（elenchus：检验主张）现已明确把“用苏格拉底式方法教我”分流到 `zpd` / `self-explanation`，并写明“永远不给答案”对新手与工作样例效应的证据相冲突；审阅 [Jekudy/grillme-skill](https://github.com/Jekudy/grillme-skill) 后，`thinking-partner` 补入信息价值停止判据与负空间检查。两个仓库的内容均未复制。**
 
 早期「9 字段知识卡」方案已废弃为主交付；其中有用字段（提出者、常见误用、记忆钩子等）可吸收进可执行 `SKILL.md`。计划见 [`ROADMAP.md`](ROADMAP.md)；仓库级变更历史见 [`CHANGELOG.md`](CHANGELOG.md)。
 
@@ -18,7 +18,7 @@ SWOT、第一性原理、MECE、复利思维、第二序思维……每一个思
 
 | 分类 | 合计 | `v1.0` | `v0.x-draft` | 目录 |
 | --- | ---: | ---: | ---: | --- |
-| [商业 / 组织情报](skills/business/README.md) | 6 | 6 | 0 | [目录](#商业--组织情报1) |
+| [商业 / 组织情报](skills/business/README.md) | 6 | 6 | 0 | [目录](#商业--组织情报6) |
 | [通用思维模型](skills/thinking-models/README.md) | 32 | 25 | 7 | [目录](#通用思维模型32) |
 | [认知与思维工具](skills/cognitive-thinking-tools/README.md) | 43 | 38 | 5 | [目录](#认知与思维工具43) |
 | [决策与概率](skills/decision-probability/README.md) | 39 | 24 | 15 | [目录](#决策与概率39) |
@@ -85,9 +85,9 @@ skills/<category>/<name>/assets/       该 Skill 渲染时使用的模板
 
 ## Skill 目录
 
-全部 **350** 个 Skill 的逐条简介。各分类 README 仍是分域索引。
+全部 **441** 个 Skill 的逐条简介。各分类 README 仍是分域索引。
 
-### 商业 / 组织情报（1）
+### 商业 / 组织情报（6）
 
 组织 / IT 情报与商业调研。
 
@@ -129,10 +129,10 @@ skills/<category>/<name>/assets/       该 Skill 渲染时使用的模板
 - **[process-replication](skills/thinking-models/process-replication/SKILL.md)** — 可复制化：把成功经验蒸馏为可迁移步骤，按本地约束适配后再规模化。
 - **[redundancy](skills/thinking-models/redundancy/SKILL.md)** — 冗余备份：为故障与单点失效有意保留多余容量、路径或副本。
 - **[situational-leadership](skills/thinking-models/situational-leadership/SKILL.md)** — 情境领导：按下属在具体任务上的准备度（能力×意愿）切换督导风格。
-- **[socratic-questioning](skills/thinking-models/socratic-questioning/SKILL.md)** — 苏格拉底式质疑：用诘问检验主张是否站得住——追问到矛盾显现，而非直接反驳。
+- **[socratic-questioning](skills/thinking-models/socratic-questioning/SKILL.md)** — 苏格拉底式质疑：用诘问检验主张是否站得住——追问到矛盾显现，而非直接反驳。不是教学法：“用苏格拉底式方法教我”分流到 `zpd` / `self-explanation`。
 - **[spiral-of-silence](skills/thinking-models/spiral-of-silence/SKILL.md)** — 沉默的螺旋：诊断「怕被孤立→误判意见气候→少数派沉默→优势意见更响」的舆论动力。
 - **[ten-ten-ten](skills/thinking-models/ten-ten-ten/SKILL.md)** — 10/10/10：从当下强烈情绪拉开时间距离，分别写出约 10 分钟/10 个月/10 年的后果。
-- **[thinking-partner](skills/thinking-models/thinking-partner/SKILL.md)** — 思考搭档（入口）：澄清情境、观察思考状态、路由到 2 到 3 个模型并逐步应用（`v0.1-draft`）
+- **[thinking-partner](skills/thinking-models/thinking-partner/SKILL.md)** — 思考搭档（入口）：澄清情境、观察思考状态、路由到 2 到 3 个模型并逐步应用；再也问不出能改变判断的问题就收尾，并检查有无影响决策却被遗漏的一块（`v0.1-draft`）
 - **[via-negativa](skills/thinking-models/via-negativa/SKILL.md)** — 否定法/做减法：先问去掉什么能达到目的，再考虑添加（`v0.1-draft`，改编导入）
 
 ### 认知与思维工具（43）
