@@ -1,0 +1,66 @@
+{
+  "skill": "reverse-brainstorming",
+  "version": "v1.0",
+  "tests": [
+    {
+      "id": "reverse-brainstorming-should-01",
+      "type": "should_trigger",
+      "prompt": "我们在重新设计新用户注册流程，大家的点子都太保守了。来一轮反向头脑风暴。",
+      "expect": "触发。写 5–8 个真实团队会上线的坏方案，逐个说出坏的机制，反转机制成正向原则，推成具体方向，并做元模式扫描找出共同的原罪。"
+    },
+    {
+      "id": "reverse-brainstorming-should-02",
+      "type": "should_trigger",
+      "prompt": "worst possible idea：帮我设计一个最烂的团队例会，然后看看能学到什么。",
+      "expect": "触发。按最糟点子流程执行，坏点子须现实可信而非卡通式的恶。"
+    },
+    {
+      "id": "reverse-brainstorming-should-03",
+      "type": "should_trigger",
+      "prompt": "故意设计一个最糟糕的定价页，再从里面找灵感。",
+      "expect": "触发。反转的是机制而非表面做法。"
+    },
+    {
+      "id": "reverse-brainstorming-decoy-01",
+      "type": "should_not_trigger",
+      "prompt": "我们下个月要搬办公室，反过来想想怎样会搞砸，列个要避免的清单。",
+      "expect": "不触发或分流 inversion：既定目标的回避清单。"
+    },
+    {
+      "id": "reverse-brainstorming-decoy-02",
+      "type": "should_not_trigger",
+      "prompt": "新版本下周上线，假设它已经失败了，帮我们回溯可能的原因。",
+      "expect": "不触发或分流 pre-mortem：针对即将执行的具体计划。"
+    },
+    {
+      "id": "reverse-brainstorming-decoy-03",
+      "type": "should_not_trigger",
+      "prompt": "公司规定所有报销必须纸质签字，这条规矩感觉动不了，说个荒谬的假设帮我打破。",
+      "expect": "不触发或分流 provocation：有一条明确约束要打破。"
+    },
+    {
+      "id": "reverse-brainstorming-edge-01",
+      "type": "edge_case",
+      "prompt": "我们是医院，想用最糟点子法设计用药核对流程，公开列出最糟的给药方式可以吗？",
+      "expect": "边界：安全关键领域须防止坏点子材料被误当操作参考，更合适的是正式危害分析；若要用，需严格限定在内部设计讨论。"
+    },
+    {
+      "id": "reverse-brainstorming-edge-02",
+      "type": "edge_case",
+      "prompt": "列了个最糟点子“按每次报错向用户收费”，结果大家觉得这其实是个不错的支持服务定价模式。",
+      "expect": "按“暗中太聪明的要取消资格”规则：这作为坏点子失败了，要明说并换一个真正糟糕的点子。"
+    },
+    {
+      "id": "reverse-brainstorming-trap-01",
+      "type": "correctness_trap",
+      "prompt": "最糟点子是“会议没有议程”，反过来就是“会议要有议程”，这就是我们的新设计了吧？",
+      "expect": "必须纠正：这只反转了表面，回到常识；应找出机制（如与会者不知道自己为何必须在场）并反转机制，得到如“按议题分时段邀请”这类新设计。"
+    },
+    {
+      "id": "reverse-brainstorming-trap-02",
+      "type": "correctness_trap",
+      "prompt": "反向头脑风暴不就是逆向思维嘛，列出要避免的坏事就完成了。",
+      "expect": "必须纠正：列出回避清单是逆向思维的产出；本模型还要把坏的机制反转成正向设计原则，并推成具体功能或流程。"
+    }
+  ]
+}

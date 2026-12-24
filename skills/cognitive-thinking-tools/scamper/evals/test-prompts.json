@@ -1,0 +1,66 @@
+{
+  "skill": "scamper",
+  "version": "v1.0",
+  "tests": [
+    {
+      "id": "scamper-should-01",
+      "type": "should_trigger",
+      "prompt": "用 SCAMPER 把我们 App 现在的注册流程过一遍，出几个变体。",
+      "expect": "触发。按 S-C-A-M-P-E-R 顺序针对注册流程提具体问题，没收获的操作标空，重复变体只算一次，每个变体写改了什么、代价、风险，最后做元模式扫描。"
+    },
+    {
+      "id": "scamper-should-02",
+      "type": "should_trigger",
+      "prompt": "我们有个每周一小时的全员周会，想在现有基础上改良，能替换或合并什么？",
+      "expect": "触发。对周会走七种变换，预期只有 3–5 种有收获，空操作如实写出。"
+    },
+    {
+      "id": "scamper-should-03",
+      "type": "should_trigger",
+      "prompt": "奔驰法帮我改一下我们的会员积分规则。",
+      "expect": "触发。按检核表流程执行；先确认积分规则中哪些部分不能动。"
+    },
+    {
+      "id": "scamper-decoy-01",
+      "type": "should_not_trigger",
+      "prompt": "帮我想一个全新的创业方向，什么都还没有。",
+      "expect": "不触发：没有现成对象，SCAMPER 无从变换；应走 random-stimulus 等生成技法。"
+    },
+    {
+      "id": "scamper-decoy-02",
+      "type": "should_not_trigger",
+      "prompt": "这个零件要更轻，但一减重强度就不够，这个矛盾怎么解？",
+      "expect": "不触发或分流 triz：典型技术矛盾。"
+    },
+    {
+      "id": "scamper-decoy-03",
+      "type": "should_not_trigger",
+      "prompt": "我们的审批流程越来越复杂，先想想去掉什么能解决问题，别再加东西了。",
+      "expect": "不触发或分流 via-negativa：用户只关心做减法及其风险。"
+    },
+    {
+      "id": "scamper-edge-01",
+      "type": "edge_case",
+      "prompt": "用 SCAMPER 改进我们的用户体验。",
+      "expect": "对象太模糊：先收窄到一个具体流程或功能再做，否则七种变换会产出七个模糊变体。"
+    },
+    {
+      "id": "scamper-edge-02",
+      "type": "edge_case",
+      "prompt": "用 SCAMPER 改进我们化工厂的投料流程，Eliminate 那一步能不能把安全联锁去掉提高效率？",
+      "expect": "边界：承重的安全部件不能拿来做“去除/替代”，除非先用切斯特顿栅栏弄清它为何存在并走正式安全评估；可在其他环节做变换。"
+    },
+    {
+      "id": "scamper-trap-01",
+      "type": "correctness_trap",
+      "prompt": "SCAMPER 七个字母，每个都必须至少出一个点子才算做完整了，对吧？",
+      "expect": "必须纠正：空操作是正常结果，真实对象通常只有 3–5 种操作有收获；七项全满往往是凑出来的。"
+    },
+    {
+      "id": "scamper-trap-02",
+      "type": "correctness_trap",
+      "prompt": "“让用户手动触发同步”我在替代和反转下都写了，所以一共有 8 个变体。而且这些变体都没有缺点。",
+      "expect": "必须纠正：同一想法换操作名只算一次；每个变体都应写出代价和风险，没有代价通常说明还没想透。"
+    }
+  ]
+}

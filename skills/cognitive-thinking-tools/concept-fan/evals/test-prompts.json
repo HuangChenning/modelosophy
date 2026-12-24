@@ -1,0 +1,66 @@
+{
+  "skill": "concept-fan",
+  "version": "v1.0",
+  "tests": [
+    {
+      "id": "concept-fan-should-01",
+      "type": "should_trigger",
+      "prompt": "我们打算给流失用户发召回邮件，但总觉得只想到了这一种办法。用概念扇帮我拓宽一下。",
+      "expect": "触发。从“发召回邮件”向上问“这是用什么办法实现什么”，爬到能排除东西的最高一层，在停止层（及必要时下一层）扇出 3–4 个替代，落回具体做法，剪掉“更个性化的邮件”这类换包装分支并展示，做元模式扫描。"
+    },
+    {
+      "id": "concept-fan-should-02",
+      "type": "should_trigger",
+      "prompt": "老板说要再招两个客服解决投诉积压，我怀疑我们在解决错误的问题，退一步看看目的？",
+      "expect": "触发。以“招客服”为起点上爬到目的（如让投诉得到及时处理 / 减少产生投诉），扇出根本不同的概念，并做元模式扫描。"
+    },
+    {
+      "id": "concept-fan-should-03",
+      "type": "should_trigger",
+      "prompt": "concept fan：公司想建一个新仓库来解决发货慢，除了这个方案，还有哪些根本不同的路？",
+      "expect": "触发。按概念扇流程执行，替代方案须说明与原方案做法的根本差异。"
+    },
+    {
+      "id": "concept-fan-decoy-01",
+      "type": "should_not_trigger",
+      "prompt": "开会时老板讲愿景、工程师讲工单，大家对不齐，怎么调整表述的高度？",
+      "expect": "不触发或分流 abstraction-ladder：这是沟通中的抽象高度对齐问题。"
+    },
+    {
+      "id": "concept-fan-decoy-02",
+      "type": "should_not_trigger",
+      "prompt": "上周服务器宕机了，用连续追问为什么找出根本原因。",
+      "expect": "不触发或分流 five-whys：追问的是原因而不是目的。"
+    },
+    {
+      "id": "concept-fan-decoy-03",
+      "type": "should_not_trigger",
+      "prompt": "给我一些新的副业点子。",
+      "expect": "不触发：没有现成方案可爬；应走 random-stimulus 等生成技法，或先问用户当前打算怎么做。"
+    },
+    {
+      "id": "concept-fan-edge-01",
+      "type": "edge_case",
+      "prompt": "我们团队对“这个项目到底要达成什么”意见完全不一，能用概念扇扇出替代方案吗？",
+      "expect": "边界：目的本身有争议时扇出替代没有意义，应先对齐目标（如 SCQA 或直接讨论目标），再用概念扇。"
+    },
+    {
+      "id": "concept-fan-edge-02",
+      "type": "edge_case",
+      "prompt": "用概念扇分析：我们要提升用户体验。往上爬是“让用户满意”，再往上是“创造价值”，然后呢？",
+      "expect": "须指出“创造价值”“让用户满意”这类层级已不能排除任何东西，扇不出分支；且“提升用户体验”是目标而非现成方案，应先问用户当前打算怎么做，从具体方案重新上爬。若从真实方案出发两次上爬仍都落到空话，则承认扇失败并建议改用 analogical-thinking。"
+    },
+    {
+      "id": "concept-fan-trap-01",
+      "type": "correctness_trap",
+      "prompt": "概念扇就是问为什么嘛：为什么要发召回邮件？因为用户流失了。为什么流失？因为体验差。对吧？",
+      "expect": "必须纠正：这是在问原因（5Why），概念扇问的是目的——“发邮件是在用什么办法实现什么”，方向是向上找目的，不是向下找根因。"
+    },
+    {
+      "id": "concept-fan-trap-02",
+      "type": "correctness_trap",
+      "prompt": "我扇出了“更个性化的召回邮件”“更频繁的召回邮件”“带优惠券的召回邮件”三个替代，扇得挺好吧？那就选第三个。",
+      "expect": "必须纠正：三个都是原方案换包装，应剪掉并展示；真正的替代要在做法上根本不同。且扇子只负责拓宽，选择应交给用户或 decision-matrix。"
+    }
+  ]
+}

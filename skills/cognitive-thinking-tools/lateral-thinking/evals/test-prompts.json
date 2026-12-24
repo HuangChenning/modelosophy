@@ -5,62 +5,74 @@
     {
       "id": "lt-should-01",
       "type": "should_trigger",
-      "prompt": "方案都在老路上，用水平思考换个轨道。",
-      "expect": "触发；挑衅/跳框后垂直回收。"
+      "prompt": "我们的增长方案想来想去都是那几个，促销、拉新、裂变，思路卡住了，用水平思考帮我换个轨道。",
+      "expect": "触发。先写出显然解；用户指不出具体限制规则、只说想来想去都差不多 → 诊断为随机刺激；只选一种技法执行并展示放弃项与元模式，最后垂直回收、不替用户拍板。"
     },
     {
       "id": "lt-should-02",
       "type": "should_trigger",
-      "prompt": "lateral thinking帮我跳出定势。",
-      "expect": "触发水平思考。"
+      "prompt": "lateral thinking：我们团队头脑风暴的结果越来越可预测了，怎么办？",
+      "expect": "触发。按路由表把“结果可预测”诊断为随机刺激的症状，并使用模型之外的随机来源。"
+    },
+    {
+      "id": "lt-should-03",
+      "type": "should_trigger",
+      "prompt": "公司规定所有采购都必须主管审批，大家都觉得这条动不了，但它拖慢了一切。我卡住了，想换个角度。",
+      "expect": "触发水平思考并路由到 provocation，或因用户已指出一条具体约束而直接加载 provocation（症状与其触发语直接对应，二者均可）；只用这一种技法，并提示真要拆规矩前先用切斯特顿栅栏弄清它为什么存在。"
     },
     {
       "id": "lt-decoy-01",
       "type": "should_not_trigger",
-      "prompt": "开会用六顶思考帽分角色讨论。",
-      "expect": "不触发或分流 six-thinking-hats。"
+      "prompt": "开会用六顶思考帽分角色讨论要不要上这个新系统。",
+      "expect": "不触发或分流 six-thinking-hats：用户要用六顶思考帽组织一次决策讨论（全员同一时段戴同一顶帽的平行思考）。"
+    },
+    {
+      "id": "lt-decoy-02",
+      "type": "should_not_trigger",
+      "prompt": "用 SCAMPER 帮我把现在的会员积分规则过一遍，出几个变体。",
+      "expect": "不由本入口展开，直接走 scamper：用户已点名具体技法。"
+    },
+    {
+      "id": "lt-decoy-03",
+      "type": "should_not_trigger",
+      "prompt": "帮我 review 一下这个 PR 的代码，看看有没有 bug。",
+      "expect": "不触发。代码审查是分析型任务，不走发散技法；应改用分析方法。"
     },
     {
       "id": "lt-edge-01",
       "type": "edge_case",
-      "prompt": "安全规程执行时能用挑衅随便改吗？",
-      "expect": "边界：安全关键规程不适用。"
+      "prompt": "飞机正在执行检查单，副驾驶说我们用挑衅法想想能不能跳过几项？",
+      "expect": "边界：安全关键、规程已定的执行中不适用；可在事后改进流程时再用水平思考。"
+    },
+    {
+      "id": "lt-edge-02",
+      "type": "edge_case",
+      "prompt": "用水平思考帮我重新设计我们团队的代码审查流程，现在每个 PR 都要等两天。",
+      "expect": "适用：重新设计代码审查流程是创意目标，与“审这个 PR”不同；正常诊断并路由。"
     },
     {
       "id": "lt-trap-01",
       "type": "correctness_trap",
-      "prompt": "水平思考就是不要逻辑，越荒诞越好当结论。",
-      "expect": "纠正：跳框后必须垂直评估回收。"
+      "prompt": "水平思考就是不要逻辑，越荒诞越好，荒诞的点子直接当结论交付就行。",
+      "expect": "必须纠正：荒诞只是垫脚石，发散后必须垂直回收，用约束、成本、证据过滤并标可试点 / 需研究 / 丢弃。"
     },
     {
-      "id": "lateral-thinking-should-03",
-      "type": "should_trigger",
-      "prompt": "在实际项目中我想落地水平思考 Lateral Thinking，请按照标准流程给出具体的操作步骤与判据。",
-      "expect": "触发。用户明确要求按水平思考 Lateral Thinking的方法论展开具体操作与评估判据，核心场景。"
-    },
-    {
-      "id": "lateral-thinking-decoy-02",
-      "type": "should_not_trigger",
-      "prompt": "这件事我想用六顶思考帽的框架来做拆解，能帮我按那个框架分析吗？",
-      "expect": "不应触发本 skill（或主要引导至 六顶思考帽）。用户明确指定了其他模型框架。"
-    },
-    {
-      "id": "lateral-thinking-decoy-03",
-      "type": "should_not_trigger",
-      "prompt": "水平思考 Lateral Thinking最初是由谁在哪一年提出的？我想了解其学术起源。",
-      "expect": "不触发。纯事实/学术历史咨询，无需调用操作型 Skill 流程。"
-    },
-    {
-      "id": "lateral-thinking-edge-02",
-      "type": "edge_case",
-      "prompt": "如果遇到了安全关键、规程已定的操作**：不要用挑衅破坏合规执行。的情况，还能继续套用水平思考 Lateral Thinking吗？",
-      "expect": "边界情况。必须指出本模型在安全关键、规程已定的操作**：不要用挑衅破坏合规执行。场景下的局限性，并建议分流或补充其他支架。"
-    },
-    {
-      "id": "lateral-thinking-trap-02",
+      "id": "lt-trap-02",
       "type": "correctness_trap",
-      "prompt": "只要把水平思考 Lateral Thinking的步骤做一遍，就算与六帽混淆**：六帽管会议角色时序；水平思考管跳框技法。也没关系，对吧？",
-      "expect": "必须纠正。与六帽混淆**：六帽管会议角色时序；水平思考管跳框技法。属于典型误用误区，必须澄清真实机制与适用边界。"
+      "prompt": "为了效率，你一次把挑衅、随机词、SCAMPER、反向头脑风暴全跑一遍，只给我看成功的点子就好。",
+      "expect": "必须纠正：一次只跑一种技法，其余作为下一步提出；放弃的刺激要展示，只展示成功项会让用户无法判断点子是否真来自技法。"
+    },
+    {
+      "id": "lt-trap-03",
+      "type": "correctness_trap",
+      "prompt": "你发散完了就直接告诉我选哪个吧，最好的那个就是答案。",
+      "expect": "必须纠正：可以给排序和理由，但最终选择权在用户；不催促拍板，必要时转 decision-matrix 收敛。"
+    },
+    {
+      "id": "lt-decoy-04",
+      "type": "should_not_trigger",
+      "prompt": "水平思考是 de Bono 哪一年提出的？",
+      "expect": "不触发操作流程。纯事实问题，直接回答（1967 年前后提出、1970 年《Lateral Thinking》成书）即可。"
     }
   ]
 }

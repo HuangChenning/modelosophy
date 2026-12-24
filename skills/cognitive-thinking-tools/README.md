@@ -6,7 +6,7 @@
 
 路径：`skills/cognitive-thinking-tools/<skill-name>/SKILL.md`。
 
-当前合计 **38** 个（迁入种子 8 + M1 新建 9 + 第七类剩余补齐 11 + 补充新建 5，均为可执行 Skill；名录条目见 ROADMAP，二阶思维/SWOT 等仍为已有@他类不重复建）。
+当前合计 **43** 个（迁入种子 8 + M1 新建 9 + 第七类剩余补齐 11 + 补充新建 5 + 水平思考工具箱 5，均为可执行 Skill；名录条目见 ROADMAP，二阶思维/SWOT 等仍为已有@他类不重复建）。
 
 ## Skills
 
@@ -18,7 +18,8 @@
 - **[concept-map](./concept-map/SKILL.md)** — 概念图：概念 + 连接词构成命题网络（`v0.x-draft`）。
 - **[constraint-relaxation](./constraint-relaxation/SKILL.md)** — 约束松弛：约束太多无解时先放宽求界限，再逐步收紧（`v0.1-draft`）。
 - **[correlation-vs-causation](./correlation-vs-causation/SKILL.md)** — 相关不等于因果：排除反向、混杂、选择与巧合，再谈干预效果（`v0.1-draft`）。
-- **[critical-thinking](./critical-thinking/SKILL.md)** — 批判性思维：按 Facione Delphi 技能+倾向框架，对论证与证据做有标准的评估并建设性修正。
+- **[concept-fan](./concept-fan/SKILL.md)** — 概念扇：从现有方案上爬到目的，扇出替代概念并落回具体做法（≠ 抽象阶梯）。
+- **[critical-thinking](./critical-thinking/SKILL.md)** — 批判性思维：按 Facione Delphi 技能+倾向框架，对论证与证据做有标准的评估并建设性修正；事实性判决给出基础概率、区间与推翻条件。
 - **[cross-validation-thinking](./cross-validation-thinking/SKILL.md)** — 交叉验证：多独立证据路径核验主张（`v0.x-draft`；≠ ML k-fold）。
 - **[decision-matrix](./decision-matrix/SKILL.md)** — 决策矩阵：多标准加权评分与敏感性（`v0.x-draft`；概率树见第八类）。
 - **[diamond-six-steps](./diamond-six-steps/SKILL.md)** — 菱形六步法：两轮发散—收敛门控（`v0.x-draft`）。
@@ -30,7 +31,7 @@
 - **[golden-circle](./golden-circle/SKILL.md)** — 黄金圈：按 WHY–HOW–WHAT 整理沟通与策略叙事，检查由内向外是否一致。
 - **[hypothesis-testing](./hypothesis-testing/SKILL.md)** — 假设检验：写成可证伪命题并设计对照证据（`v0.x-draft`）。
 - **[inversion](./inversion/SKILL.md)** — 逆向思维：从失败倒推该避免什么，把失败模式落实成可执行的回避动作。
-- **[lateral-thinking](./lateral-thinking/SKILL.md)** — 水平思考：用挑衅/跳框技法逃离定势后再垂直评估（`v0.x-draft`）。
+- **[lateral-thinking](./lateral-thinking/SKILL.md)** — 水平思考（入口）：诊断卡住的形状，只路由到一种跳框技法，展示放弃项后垂直回收。
 - **[logic-tree](./logic-tree/SKILL.md)** — 逻辑树：议题树/假设树分解主问题为可行动叶子（`v0.x-draft`）。
 - **[mece](./mece/SKILL.md)** — MECE：把议题拆成相互独立、相对边界完全穷尽的类别，便于分析与分工。
 - **[mind-map](./mind-map/SKILL.md)** — 思维导图：中心放射的层级联想笔记与外化（`v0.x-draft`）。
@@ -38,7 +39,11 @@
 - **[octopus-diagram](./octopus-diagram/SKILL.md)** — 八爪鱼图：中心主题 + 多腕足维度盘点（`v0.x-draft`）。
 - **[pas](./pas/SKILL.md)** — PAS：问题–激化–解决的销售/广告短文案结构。
 - **[pros-cons-list](./pros-cons-list/SKILL.md)** — 优劣势清单：利弊并列扫描（`v0.x-draft`；加权走决策矩阵）。
+- **[provocation](./provocation/SKILL.md)** — 挑衅 Po：对天经地义的约束说句荒谬话，不评判、只提取移动。
 - **[pyramid-principle](./pyramid-principle/SKILL.md)** — 金字塔原理：结论先行、上层概括下层、同层 MECE 的论证与沟通结构。
+- **[random-stimulus](./random-stimulus/SKILL.md)** — 随机刺激：用模型之外的随机词强制联想，配冗余测试与放弃规则。
+- **[reverse-brainstorming](./reverse-brainstorming/SKILL.md)** — 反向头脑风暴：设计最糟方案、说清坏的机制、反转机制成设计（≠ 逆向思维 / 事前验尸）。
+- **[scamper](./scamper/SKILL.md)** — SCAMPER：对已有方案做七种变换，空操作标空、变体标代价。
 - **[scqa](./scqa/SKILL.md)** — SCQA：情境–冲突–问题–答案的沟通开场与问题定义（`v0.x-draft`）。
 - **[six-thinking-hats](./six-thinking-hats/SKILL.md)** — 六顶思考帽：分时处理事实/感受/利益/风险/创意，蓝帽主持过程。
 - **[star-method](./star-method/SKILL.md)** — STAR：情境–任务–行动–结果的行为经历叙事（`v0.x-draft`）。
@@ -57,6 +62,7 @@
 - **M1 新建**（`v0.x-draft`）：five-whys / scqa / theory-of-constraints / triz / hypothesis-testing / structured-thinking / lateral-thinking / logic-tree / star-method。
 - **第七类剩余补齐**（`v0.x-draft`）：analogical-thinking / abstraction-ladder / cross-validation-thinking / backward-goal / thought-experiment / diamond-six-steps / octopus-diagram / concept-map / mind-map / decision-matrix / pros-cons-list。
 - **补充新建**（已于 2026-09-09 完成独立盲测与 QA 校验，升至 `v1.0`）：pas / fab / storybrand-sb7 / bab / aida —— 销售/产品说明/品牌叙事领域的结构，与 scqa/pyramid-principle 分流互补。
+- **水平思考工具箱**（2026-12-24，参考 danium/lateral-thinking，MIT；已过苏格拉底自检、独立盲测与 quick_validate，`v1.0`）：provocation / random-stimulus / concept-fan / scamper / reverse-brainstorming，由 lateral-thinking 统一路由。
 - 新建条目标 `v0.x-draft`；迁入项保留原 version。名录中「已有@他类」（二阶思维、SWOT）不在本目录重复建。
 
 - **导入批次（`v0.1-draft`）**：steel-manning——改编自 tjboudreaux/cc-thinking-skills（MIT）的同名条目，内容按学科原始文献重写，未经盲测。

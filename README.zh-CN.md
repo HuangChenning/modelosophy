@@ -8,9 +8,9 @@ SWOT、第一性原理、MECE、复利思维、第二序思维……每一个思
 
 ## 项目简介与现状
 
-这个仓库还处于早期阶段。`skills/<category>/` 下合计 **436** 个可执行 Skill（各分类 README 仍是分域索引；`_templates` 不是 Skill）。每个 Skill 的 `metadata.model_type` 标注其性质（`正式模型` / `实证发现` / `启发法`），避免把经验口诀当成普遍定律。
+这个仓库还处于早期阶段。`skills/<category>/` 下合计 **441** 个可执行 Skill（各分类 README 仍是分域索引；`_templates` 不是 Skill）。每个 Skill 的 `metadata.model_type` 标注其性质（`正式模型` / `实证发现` / `启发法`），避免把经验口诀当成普遍定律。
 
-**全库 436 个 Skill 中，384 个已完成苏格拉底自检、测试集建设（>=10 条用例/Skill，包含 4 种类型与 2+ 条正确性陷阱）、`quick_validate.py` 结构校验及独立盲测，为 `version: v1.0`。另 52 个为 `v0.1-draft`，尚未盲测：10 个改编自 [tjboudreaux/cc-thinking-skills](https://github.com/tjboudreaux/cc-thinking-skills)（MIT），13 个是参考 [mattnowdev/thinking-partner](https://github.com/mattnowdev/thinking-partner)（MIT）后新增的（12 个模型 + `thinking-partner` 入口路由），29 个是对照 [kcchien/model-thinking](https://github.com/kcchien/model-thinking)（MIT）盘点缺口后新增的，均按学科原始文献重写，各有 7 到 12 条评估用例。**
+**全库 441 个 Skill 中，389 个已完成苏格拉底自检、测试集建设（>=10 条用例/Skill，包含 4 种类型与 2+ 条正确性陷阱）、`quick_validate.py` 结构校验及独立盲测，为 `version: v1.0`。另 52 个为 `v0.1-draft`，尚未盲测：10 个改编自 [tjboudreaux/cc-thinking-skills](https://github.com/tjboudreaux/cc-thinking-skills)（MIT），13 个是参考 [mattnowdev/thinking-partner](https://github.com/mattnowdev/thinking-partner)（MIT）后新增的（12 个模型 + `thinking-partner` 入口路由），29 个是对照 [kcchien/model-thinking](https://github.com/kcchien/model-thinking)（MIT）盘点缺口后新增的，均按学科原始文献重写，各有 7 到 12 条评估用例。水平思考工具箱（`provocation`、`random-stimulus`、`concept-fan`、`scamper`、`reverse-brainstorming`，由 `lateral-thinking` 路由）是参考 [danium/lateral-thinking](https://github.com/danium/lateral-thinking)（MIT）后新增的，已走完 v1.0 全部关卡；`critical-thinking` 参考 [Johna2an/critical-thinking](https://github.com/Johna2an/critical-thinking)（MIT）补入“给判决定价”一步（基础概率 → 区间 → 推翻条件）。**
 
 早期「9 字段知识卡」方案已废弃为主交付；其中有用字段（提出者、常见误用、记忆钩子等）可吸收进可执行 `SKILL.md`。计划见 [`ROADMAP.md`](ROADMAP.md)；仓库级变更历史见 [`CHANGELOG.md`](CHANGELOG.md)。
 
@@ -20,7 +20,7 @@ SWOT、第一性原理、MECE、复利思维、第二序思维……每一个思
 | --- | ---: | ---: | ---: | --- |
 | [商业 / 组织情报](skills/business/README.md) | 6 | 6 | 0 | [目录](#商业--组织情报1) |
 | [通用思维模型](skills/thinking-models/README.md) | 32 | 25 | 7 | [目录](#通用思维模型32) |
-| [认知与思维工具](skills/cognitive-thinking-tools/README.md) | 38 | 33 | 5 | [目录](#认知与思维工具38) |
+| [认知与思维工具](skills/cognitive-thinking-tools/README.md) | 43 | 38 | 5 | [目录](#认知与思维工具43) |
 | [决策与概率](skills/decision-probability/README.md) | 39 | 24 | 15 | [目录](#决策与概率39) |
 | [学习与成长](skills/learning-growth/README.md) | 31 | 30 | 1 | [目录](#学习与成长31) |
 | [战略与竞争](skills/strategy-competition/README.md) | 35 | 31 | 4 | [目录](#战略与竞争35) |
@@ -32,7 +32,7 @@ SWOT、第一性原理、MECE、复利思维、第二序思维……每一个思
 | [行为经济学与偏误](skills/behavioral-biases/README.md) | 35 | 30 | 5 | [目录](#行为经济学与偏误35) |
 | [金融与投资](skills/finance-investing-models/README.md) | 30 | 30 | 0 | [目录](#金融与投资30) |
 | [系统与经典效应](skills/systems-classic-effects/README.md) | 32 | 30 | 2 | [目录](#系统与经典效应32) |
-| **合计** | **436** | **384** | **52** | |
+| **合计** | **441** | **389** | **52** | |
 
 另有原属通用思维模型库的 Skill 已分批迁入学科分类（含本轮 **25** 条迁入认知/决策/学习/战略/效率/复杂系统），只在新分类下列出。
 
@@ -71,10 +71,10 @@ skills/<category>/<name>/assets/       该 Skill 渲染时使用的模板
 
 ## 局限性
 
-库仍处于早期：跨分类合计 **436** 个可执行模型（`business/` 6 + `thinking-models/` 32 + 其余 12 个分类合计 398）。已知的欠缺，如实列出：
+库仍处于早期：跨分类合计 **441** 个可执行模型（`business/` 6 + `thinking-models/` 32 + 其余 12 个分类合计 403）。已知的欠缺，如实列出：
 
-- **436 个中 384 个为 `v1.0`，52 个为 `v0.1-draft`。** 384 个 `v1.0` Skill 均已完成盲测用例拓展（每项 $\ge 10$ 条测试用例，涵盖应触发/不应触发/边界/2条以上正确性陷阱）、苏格拉底自检与结构校验。
-- **所有 384 个 `v1.0` Skill 的评估集均已配齐 $\ge 10$ 条用例。** 覆盖应触发、不应触发、边界情况及 2+ 条正确性陷阱，全库 3,737 条用例（早于最近一批 7 个 Skill 的加入，尚未重跑）经过 Batch Benchmark 自动化评测（综合通过率 99.65%）。须注意：evals 验证的是触发与分流准确性，而非事实核查。
+- **441 个中 389 个为 `v1.0`，52 个为 `v0.1-draft`。** 389 个 `v1.0` Skill 均已完成盲测用例拓展（每项 $\ge 10$ 条测试用例，涵盖应触发/不应触发/边界/2条以上正确性陷阱）、苏格拉底自检与结构校验。
+- **所有 389 个 `v1.0` Skill 的评估集均已配齐 $\ge 10$ 条用例。** 覆盖应触发、不应触发、边界情况及 2+ 条正确性陷阱，全库 3,737 条用例（早于之后新增的 Skill，尚未重跑）经过 Batch Benchmark 自动化评测（综合通过率 99.65%）。须注意：evals 验证的是触发与分流准确性，而非事实核查。
 - **`v1.0` 不等于内容已核实。** 2026-08-19 的内容审计（三轮）读完了当时存在的全部 **350 个** `SKILL.md`——覆盖当时的全量，不是抽样——在版本号两侧都找出了实质问题并修复共 50 处：公式下标被形近的非拉丁字符顶替、经典实验/引用细节记错、两个同名但不同的公式撞名未做区分、正文步骤与自己声明的边界互相矛盾、两个战略类 skill 之间未点破的理论冲突——其中 `v1.0` 那批还专门查出一个路由类 skill（`munger-misjudgment`）的查找表指向了 5 个错误或已过时的目标。背后的教训不变：盲测查的是触发，不是事实；草稿和 `v1.0` 都不该被当成"已核实"。完整审计轨迹见 [`ROADMAP.md`](ROADMAP.md)。
 
 编写规范仍可能随库扩张调整。
@@ -135,7 +135,7 @@ skills/<category>/<name>/assets/       该 Skill 渲染时使用的模板
 - **[thinking-partner](skills/thinking-models/thinking-partner/SKILL.md)** — 思考搭档（入口）：澄清情境、观察思考状态、路由到 2 到 3 个模型并逐步应用（`v0.1-draft`）
 - **[via-negativa](skills/thinking-models/via-negativa/SKILL.md)** — 否定法/做减法：先问去掉什么能达到目的，再考虑添加（`v0.1-draft`，改编导入）
 
-### 认知与思维工具（38）
+### 认知与思维工具（43）
 
 第一性原理、结构化拆解、批判性思维等认知工具。
 
@@ -144,10 +144,11 @@ skills/<category>/<name>/assets/       该 Skill 渲染时使用的模板
 - **[analogical-thinking](skills/cognitive-thinking-tools/analogical-thinking/SKILL.md)** — 类比思维：结构映射迁移并检验失效边界。
 - **[bab](skills/cognitive-thinking-tools/bab/SKILL.md)** — BAB：现状–愿景–桥梁的正向愿景型销售文案结构。
 - **[backward-goal](skills/cognitive-thinking-tools/backward-goal/SKILL.md)** — 反向目标：从可验收终态倒推到今日动作。
+- **[concept-fan](skills/cognitive-thinking-tools/concept-fan/SKILL.md)** — 概念扇：从现有方案上爬到它服务的目的，扇出替代概念，剪掉换包装的分支。
 - **[concept-map](skills/cognitive-thinking-tools/concept-map/SKILL.md)** — 概念图：概念+连接词构成命题网络。
 - **[constraint-relaxation](skills/cognitive-thinking-tools/constraint-relaxation/SKILL.md)** — 约束松弛：约束太多无解时先放宽求界限，再逐步收紧（`v0.1-draft`）
 - **[correlation-vs-causation](skills/cognitive-thinking-tools/correlation-vs-causation/SKILL.md)** — 相关不等于因果：排除反向、混杂、选择与巧合，再谈干预效果（`v0.1-draft`）
-- **[critical-thinking](skills/cognitive-thinking-tools/critical-thinking/SKILL.md)** — 批判性思维：按 Facione Delphi 框架练诠释、分析、评估、推理、说明与自我校准。
+- **[critical-thinking](skills/cognitive-thinking-tools/critical-thinking/SKILL.md)** — 批判性思维：按 Facione Delphi 框架练诠释、分析、评估、推理、说明与自我校准，并为事实性判决给出基础概率、区间与推翻条件。
 - **[cross-validation-thinking](skills/cognitive-thinking-tools/cross-validation-thinking/SKILL.md)** — 交叉验证：多独立证据路径核验主张（≠ ML k-fold）。
 - **[decision-matrix](skills/cognitive-thinking-tools/decision-matrix/SKILL.md)** — 决策矩阵：多标准加权评分与敏感性（概率树见决策与概率）。
 - **[diamond-six-steps](skills/cognitive-thinking-tools/diamond-six-steps/SKILL.md)** — 菱形六步法：两轮发散—收敛门控。
@@ -159,7 +160,7 @@ skills/<category>/<name>/assets/       该 Skill 渲染时使用的模板
 - **[golden-circle](skills/cognitive-thinking-tools/golden-circle/SKILL.md)** — 黄金圈：按 WHY–HOW–WHAT 整理沟通与策略叙事，先目的再方法再产品。
 - **[hypothesis-testing](skills/cognitive-thinking-tools/hypothesis-testing/SKILL.md)** — 假设检验：写成可证伪命题并设计对照证据。
 - **[inversion](skills/cognitive-thinking-tools/inversion/SKILL.md)** — 逆向思维：从失败倒推——先问「怎样保证搞砸」，再把每条失败路径变成规避项。
-- **[lateral-thinking](skills/cognitive-thinking-tools/lateral-thinking/SKILL.md)** — 水平思考：用挑衅/跳框逃离定势后再垂直评估。
+- **[lateral-thinking](skills/cognitive-thinking-tools/lateral-thinking/SKILL.md)** — 水平思考（入口）：诊断卡在哪种形状，只跑一种技法并展示放弃项，再垂直回收。
 - **[logic-tree](skills/cognitive-thinking-tools/logic-tree/SKILL.md)** — 逻辑树：把主问题拆成可行动的议题/假设叶子。
 - **[mece](skills/cognitive-thinking-tools/mece/SKILL.md)** — MECE：把议题拆成相互独立、完全穷尽的类别，便于分析与分工。
 - **[mind-map](skills/cognitive-thinking-tools/mind-map/SKILL.md)** — 思维导图：中心放射的层级联想笔记与外化。
@@ -167,7 +168,11 @@ skills/<category>/<name>/assets/       该 Skill 渲染时使用的模板
 - **[octopus-diagram](skills/cognitive-thinking-tools/octopus-diagram/SKILL.md)** — 八爪鱼图：中心主题+多腕足维度盘点。
 - **[pas](skills/cognitive-thinking-tools/pas/SKILL.md)** — PAS：问题–激化–解决的销售/广告短文案结构。
 - **[pros-cons-list](skills/cognitive-thinking-tools/pros-cons-list/SKILL.md)** — 优劣势清单：利弊并列扫描（加权走决策矩阵）。
+- **[provocation](skills/cognitive-thinking-tools/provocation/SKILL.md)** — 挑衅 Po：对一条被当成天经地义的约束说句荒谬话，不评判，只提取移动。
 - **[pyramid-principle](skills/cognitive-thinking-tools/pyramid-principle/SKILL.md)** — 金字塔原理：结论先行，上层概括下层，同层 MECE 组织论证与沟通。
+- **[random-stimulus](skills/cognitive-thinking-tools/random-stimulus/SKILL.md)** — 随机刺激：用模型之外的随机词强制联想，丢弃刺激没起作用的点子。
+- **[reverse-brainstorming](skills/cognitive-thinking-tools/reverse-brainstorming/SKILL.md)** — 反向头脑风暴：设计真有人会做的最糟方案，说清坏在哪个机制，反转机制成设计原则。
+- **[scamper](skills/cognitive-thinking-tools/scamper/SKILL.md)** — SCAMPER：对已有方案做七种变换，空操作如实标空，每个变体标代价。
 - **[scqa](skills/cognitive-thinking-tools/scqa/SKILL.md)** — SCQA：情境–冲突–问题–答案的开场与问题定义。
 - **[six-thinking-hats](skills/cognitive-thinking-tools/six-thinking-hats/SKILL.md)** — 六顶思考帽：把会议中的事实、感受、利益、风险与创意分时并行处理。
 - **[star-method](skills/cognitive-thinking-tools/star-method/SKILL.md)** — STAR：情境–任务–行动–结果的经历叙事。

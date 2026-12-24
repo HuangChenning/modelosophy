@@ -111,3 +111,66 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
 
+## danium/lateral-thinking
+
+<https://github.com/danium/lateral-thinking> — MIT License.
+
+本库参考该仓库重构了 `cognitive-thinking-tools/lateral-thinking`（改为症状 → 技法的入口路由），并新建 `provocation`、`random-stimulus`、`concept-fan`、`scamper`、`reverse-brainstorming` 五个技法 Skill。借鉴的是其结构与诚实机制（放弃规则、冗余测试、元模式扫描、整批失败时的交接、“反转机制而非表面”等）；正文按 de Bono、Osborn、Eberle 等原始来源用简体中文独立重写，未翻译其英文原文。未导入其 `post` 技能，`six-hats` / `inversion` / `analogy` 与本库已有 Skill 重叠也未导入。
+
+按 MIT 许可证要求保留其版权声明与许可文本：
+
+```
+MIT License
+
+Copyright (c) 2026 danium
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
+
+## Johna2an/critical-thinking
+
+<https://github.com/Johna2an/critical-thinking> — MIT License.
+
+本库参考该仓库为 `cognitive-thinking-tools/critical-thinking` 补入“给判决定价”一步（参照类先验 → 区间 → 推翻条件）、描述性 / 规范性分流和若干边界与误用，并在 `lateral-thinking` 中引用了其 Round 2 创意评测的结论（结构化框架抬高下限、也可能压低上限）。未复制其 `SKILL.md`、参考库或书籍教学文件的原文。
+
+按 MIT 许可证要求保留其版权声明与许可文本：
+
+```
+MIT License
+
+Copyright (c) 2026 critical-thinking contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
