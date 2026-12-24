@@ -2,6 +2,18 @@
 
 记录项目当前进展：哪些工作已经完整交付，哪些还在待办队列。按主题分组，而不是按时间顺序。
 
+## 已完成：水平思考工具箱 + 批判性思维“给判决定价”（2026-12-24）
+
+来源：[danium/lateral-thinking](https://github.com/danium/lateral-thinking)、[Johna2an/critical-thinking](https://github.com/Johna2an/critical-thinking)（均 MIT；见 `THIRD_PARTY_NOTICES.md`）。全库 **436 → 441**，`v1.0` **384 → 389**，`v0.1-draft` 仍为 **52**。
+
+- **新建 5 个技法 Skill（`cognitive-thinking-tools`，均 `v1.0`）**：`provocation`（de Bono 挑衅 Po）、`random-stimulus`（随机刺激，含 60 词外部随机词池）、`concept-fan`（概念扇）、`scamper`（Osborn / Eberle 检核表）、`reverse-brainstorming`（反向头脑风暴 / 最糟点子）。各 10 条四类 evals。
+- **重构 `lateral-thinking`**：改为入口 + 症状路由表（一次只跑一种技法），共享放弃规则、冗余测试、元模式扫描与整批失败交接；evals 重写为 12 条。
+- **补强 `critical-thinking`**：新增第 5 步“给判决定价”（参照类先验、区间、推翻条件；规范性主张只给经验前提定价；多层主张分层定价），补描述性 / 规范性分流、低风险可逆判断与发散阶段两条边界、三条误用；evals 10 → 12。
+- **兄弟 Skill 分流判据**：`inversion` ↔ `reverse-brainstorming`、`abstraction-ladder` ↔ `concept-fan`；`inversion`、`six-thinking-hats` 中指向 `lateral-thinking` 的占位句改为真实判据。
+- **验证**：苏格拉底式自检（代表性修正：路由表初稿把“没人质疑过的假设”导到芒格式 `inversion`，属于概念偷换，改由 `provocation` 承接；de Bono“选中不许换词”与“两次失败就放弃”的表面冲突按“尝试前 / 尝试后”拆开）；两轮独立 sub-agent 盲测（第 1 轮 74 条 70 通过；修正正文后受影响的 3 个 Skill 全量重测 34 条 33 通过，唯一失败判为 expect 过窄并修订）；`quick_validate.py` 与全库结构审计 0 问题。完整记录见本机 `docs/books/lateral-thinking-toolkit/AUDIT.md`。
+- **刻意未做**：danium 的 `post`；Johna2an 的 51 本书参考库（其自身评测显示 21 → 51 本书平均分无提升）；`thinking-partner` 路由表未改，新技法经 `lateral-thinking` 路由。
+- **仍未做**：`inversion`、`six-thinking-hats`、`critical-thinking` 等文件里还有其他形如“用 X …。本模型与其形成场景或方法层面的互补/分流。”的占位式相关模型条目（本次只改了指向 `lateral-thinking` 的两处），需要一次全库清理。
+
 ## 已完成（草稿阶段）：对照 `kcchien/model-thinking` 补齐 29 个缺口模型 + 吸收查核纪律（2026-12-24）—— 待盲测
 
 来源：[kcchien/model-thinking](https://github.com/kcchien/model-thinking)（MIT；见 `THIRD_PARTY_NOTICES.md`）。对照其 10 个领域参考档（253 个旧条目合并后的 ~90 张卡片）做逐项去重后，补齐本库缺失的 **29** 个高/中优先级模型（正文全部按学科原始文献用简体中文独立重写，未翻译或复制其卡片原文），同时吸收其认识论三分法与入口对话纪律。全库 **407 → 436**，`v1.0` 仍为 **384**，**`v0.1-draft` 共 52 个**（含前两批 23 个）。

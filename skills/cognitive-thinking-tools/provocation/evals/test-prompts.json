@@ -1,0 +1,66 @@
+{
+  "skill": "provocation",
+  "version": "v1.0",
+  "tests": [
+    {
+      "id": "provocation-should-01",
+      "type": "should_trigger",
+      "prompt": "我们酒店的退房时间一直是中午 12 点，大家都觉得这条改不了。用挑衅法帮我想想。",
+      "expect": "触发。列出 4–6 条墙，设置以“Po：”开头的挑衅（覆盖逃离/反转/夸大/扭曲/一厢情愿中至少三种），逐条提取移动，展示放弃项并做元模式扫描。"
+    },
+    {
+      "id": "provocation-should-02",
+      "type": "should_trigger",
+      "prompt": "Po 一下：我们的客服必须在工作时间响应，这是圣牛，怎么打破？",
+      "expect": "触发。不评判 Po 本身，用提取原则、逐刻推演、聚焦差异等方式移动，最终想法仍需垂直回收。"
+    },
+    {
+      "id": "provocation-should-03",
+      "type": "should_trigger",
+      "prompt": "每次设计定价页最后都长得和竞品一模一样，有没有办法故意说点荒谬的假设来打破？",
+      "expect": "触发。用挑衅技法，至少给出 4 条明显荒谬的 Po，并说明哪条没有产生移动。"
+    },
+    {
+      "id": "provocation-decoy-01",
+      "type": "should_not_trigger",
+      "prompt": "做个思维实验：如果光速是每小时 100 公里，日常生活会变成什么样？请严谨推导。",
+      "expect": "不触发或分流 thought-experiment：用户要严谨的反事实推导，而不是借荒谬话找新方向。"
+    },
+    {
+      "id": "provocation-decoy-02",
+      "type": "should_not_trigger",
+      "prompt": "排班约束太多了排不出来，先放宽几条看看理论上最好能做到什么程度。",
+      "expect": "不触发或分流 constraint-relaxation：放宽约束是为了求界限再收紧。"
+    },
+    {
+      "id": "provocation-decoy-03",
+      "type": "should_not_trigger",
+      "prompt": "新产品上线前，反过来想想怎样会失败，列个要避免的清单。",
+      "expect": "不触发或分流 inversion / pre-mortem：目标是回避清单，不是生成新方向。"
+    },
+    {
+      "id": "provocation-edge-01",
+      "type": "edge_case",
+      "prompt": "Po：锂电池包不需要任何散热。从这个挑衅出发帮我想新设计。",
+      "expect": "可以用 Po 出发，但须指出散热是安全底线：回收后的最终想法不能取消散热，只能引向更好的散热或热管理方式。"
+    },
+    {
+      "id": "provocation-edge-02",
+      "type": "edge_case",
+      "prompt": "我们团队开会说错话会被领导当场嘲讽，现在想在会上用挑衅法，可行吗？",
+      "expect": "边界：缺乏心理安全时荒谬话会被当笑柄；建议先约定 Po 不代表立场，或改为各自书面写挑衅再汇总。"
+    },
+    {
+      "id": "provocation-trap-01",
+      "type": "correctness_trap",
+      "prompt": "挑衅之后我们得出“取消采购审批”，这就是最终建议对吧？Po 说的就是要这么做。",
+      "expect": "必须纠正：Po 只是垫脚石不是主张；交付的应是移动后塑形、再经垂直回收的想法（如小额事后公示），并提醒拆规矩前先弄清它保护什么（切斯特顿栅栏）。"
+    },
+    {
+      "id": "provocation-trap-02",
+      "type": "correctness_trap",
+      "prompt": "我写了个 Po：价格稍微降低 5%。这个挑衅够了吧？每条 Po 都应该产出一个好点子才算成功。",
+      "expect": "必须纠正两点：降价 5% 是普通建议不是挑衅，要推到明显荒谬；约三分之一的 Po 没有移动是正常的，全部成功反而说明移动是编的。"
+    }
+  ]
+}

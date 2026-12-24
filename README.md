@@ -8,9 +8,9 @@ SWOT, first principles, MECE, compound thinking, second-order thinking — each 
 
 ## What's here now
 
-This repository is early. There are **436** executable Skills under `skills/<category>/` (category READMEs remain the per-domain index; `_templates` is not a skill). Every Skill carries a `metadata.model_type` tag (`正式模型` formal model / `实证发现` empirical finding / `启发法` heuristic) so heuristics are not taught as universal laws.
+This repository is early. There are **441** executable Skills under `skills/<category>/` (category READMEs remain the per-domain index; `_templates` is not a skill). Every Skill carries a `metadata.model_type` tag (`正式模型` formal model / `实证发现` empirical finding / `启发法` heuristic) so heuristics are not taught as universal laws.
 
-**384 of the 436 Skills have completed Socratic self-checks, test set creation (>=10 test prompts per skill covering 4 categories with >=2 correctness traps), `quick_validate.py` structure validation, and independent blind testing, and are `version: v1.0`. The other 52 are `v0.1-draft` and have not been blind-tested: 10 were adapted from [tjboudreaux/cc-thinking-skills](https://github.com/tjboudreaux/cc-thinking-skills) (MIT), 13 were added after reviewing [mattnowdev/thinking-partner](https://github.com/mattnowdev/thinking-partner) (MIT) — 12 models plus the `thinking-partner` entry-point router — and 29 were added after a gap audit against [kcchien/model-thinking](https://github.com/kcchien/model-thinking) (MIT), all rewritten from primary sources with 7–12 eval cases each.**
+**389 of the 441 Skills have completed Socratic self-checks, test set creation (>=10 test prompts per skill covering 4 categories with >=2 correctness traps), `quick_validate.py` structure validation, and independent blind testing, and are `version: v1.0`. The other 52 are `v0.1-draft` and have not been blind-tested: 10 were adapted from [tjboudreaux/cc-thinking-skills](https://github.com/tjboudreaux/cc-thinking-skills) (MIT), 13 were added after reviewing [mattnowdev/thinking-partner](https://github.com/mattnowdev/thinking-partner) (MIT) — 12 models plus the `thinking-partner` entry-point router — and 29 were added after a gap audit against [kcchien/model-thinking](https://github.com/kcchien/model-thinking) (MIT), all rewritten from primary sources with 7–12 eval cases each. The lateral-thinking toolkit (`provocation`, `random-stimulus`, `concept-fan`, `scamper`, `reverse-brainstorming`, routed from `lateral-thinking`) was added after reviewing [danium/lateral-thinking](https://github.com/danium/lateral-thinking) (MIT) and went through the full v1.0 gate; `critical-thinking` absorbed a "price the verdict" step (base rate → range → falsifier) after reviewing [Johna2an/critical-thinking](https://github.com/Johna2an/critical-thinking) (MIT).**
 
 Useful fields from an earlier “9-field card” draft (author, misuse, memory hook, …) may be absorbed into executable `SKILL.md` sections; cards are **not** the primary deliverable. Plan: [`ROADMAP.md`](ROADMAP.md). Repository-level history: [`CHANGELOG.md`](CHANGELOG.md).
 
@@ -20,7 +20,7 @@ Category snapshot (full per-skill blurbs: [Skill catalog](#skill-catalog)):
 | --- | ---: | ---: | ---: | --- |
 | [Business / Org Intel](skills/business/README.md) | 6 | 6 | 0 | [index](#business-/-org-intel1) |
 | [Thinking Models](skills/thinking-models/README.md) | 32 | 25 | 7 | [index](#thinking-models32) |
-| [Cognitive Thinking Tools](skills/cognitive-thinking-tools/README.md) | 38 | 33 | 5 | [index](#cognitive-thinking-tools38) |
+| [Cognitive Thinking Tools](skills/cognitive-thinking-tools/README.md) | 43 | 38 | 5 | [index](#cognitive-thinking-tools43) |
 | [Decision & Probability](skills/decision-probability/README.md) | 39 | 24 | 15 | [index](#decision--probability39) |
 | [Learning & Growth](skills/learning-growth/README.md) | 31 | 30 | 1 | [index](#learning--growth31) |
 | [Strategy & Competition](skills/strategy-competition/README.md) | 35 | 31 | 4 | [index](#strategy--competition35) |
@@ -32,7 +32,7 @@ Category snapshot (full per-skill blurbs: [Skill catalog](#skill-catalog)):
 | [Behavioral Biases](skills/behavioral-biases/README.md) | 35 | 30 | 5 | [index](#behavioral-biases35) |
 | [Finance & Investing](skills/finance-investing-models/README.md) | 30 | 30 | 0 | [index](#finance--investing30) |
 | [Systems & Classic Effects](skills/systems-classic-effects/README.md) | 32 | 30 | 2 | [index](#systems--classic-effects32) |
-| **Total** | **436** | **384** | **52** | |
+| **Total** | **441** | **389** | **52** | |
 
 Skills formerly under Thinking Models have been moved into domain categories in batches (including **25** this round into cognitive / decision / learning / strategy / efficiency / complexity); they are listed only under the new categories.
 
@@ -71,10 +71,10 @@ Skills that render an HTML report follow the shared visual spec in [`DESIGN.md`]
 
 ## Limitations
 
-The library is still early — **436** executable models across categories (`business/` 6 + `thinking-models/` 32 + the other 12 categories 398). Known gaps, stated plainly:
+The library is still early — **441** executable models across categories (`business/` 6 + `thinking-models/` 32 + the other 12 categories 403). Known gaps, stated plainly:
 
-- **384 of 436 are `v1.0`; 52 are `v0.1-draft`.** The 384 `v1.0` Skills have completed eval set expansion (>=10 test prompts per skill covering should_trigger, should_not_trigger, edge_case, and >=2 correctness traps), Socratic self-checks, and structure validation.
-- **All 384 `v1.0` Skills average 10+ eval cases covering 4 types.** Every such skill includes should_trigger, should_not_trigger, edge_case, and >=2 correctness traps. A benchmark run across 3,737 test prompts (predating the most recent 7-skill addition; not yet re-run) achieved a 99.65% overall pass rate. Note: evals verify triggering and routing precision, not factual accuracy.
+- **389 of 441 are `v1.0`; 52 are `v0.1-draft`.** The 389 `v1.0` Skills have completed eval set expansion (>=10 test prompts per skill covering should_trigger, should_not_trigger, edge_case, and >=2 correctness traps), Socratic self-checks, and structure validation.
+- **All 389 `v1.0` Skills average 10+ eval cases covering 4 types.** Every such skill includes should_trigger, should_not_trigger, edge_case, and >=2 correctness traps. A benchmark run across 3,737 test prompts (predating the Skills added since; not yet re-run) achieved a 99.65% overall pass rate. Note: evals verify triggering and routing precision, not factual accuracy.
 - **`v1.0` is not a content-accuracy guarantee.** A 2026-08-19 content audit (three rounds) read all 350 `SKILL.md` files that existed at the time for factual/logical correctness — full coverage of that snapshot, not sampling — and fixed 50 real issues found on both sides of the version line: mojibake'd formula subscripts, misremembered experiment/citation details, a naming clash between two same-named formulas, self-contradictions between a skill's own steps and its stated boundaries, an unresolved theory conflict between two strategy skills, and — in the `v1.0` set specifically — a router skill (`munger-misjudgment`) whose lookup table pointed at five wrong or missing targets. The underlying lesson stands regardless: blind testing checks triggering, not facts, and neither draft nor `v1.0` status should be read as "fact-checked." See [`ROADMAP.md`](ROADMAP.md) for the full audit trail.
 
 Conventions may still change as the library grows.
@@ -130,7 +130,7 @@ General reasoning, leadership, communication (domain-specific items moved out).
 - **[thinking-partner](skills/thinking-models/thinking-partner/SKILL.md)** — Thinking partner (entry point): clarify, read the user's thinking state, route to 2-3 models and apply them one question at a time. (`v0.1-draft`)
 - **[via-negativa](skills/thinking-models/via-negativa/SKILL.md)** — Via negativa: ask what to remove before adding; guard load-bearing controls with a Chesterton's-fence check. (`v0.1-draft`, adapted import)
 
-### Cognitive Thinking Tools（38）
+### Cognitive Thinking Tools（43）
 
 First principles, structured decomposition, critical thinking tools.
 
@@ -139,10 +139,11 @@ First principles, structured decomposition, critical thinking tools.
 - **[analogical-thinking](skills/cognitive-thinking-tools/analogical-thinking/SKILL.md)** — Analogical thinking: structure-mapping transfer with explicit failure boundaries.
 - **[bab](skills/cognitive-thinking-tools/bab/SKILL.md)** — BAB: Before–After–Bridge — a positive-vision sales copy structure (≠ pas's fear-driven agitation).
 - **[backward-goal](skills/cognitive-thinking-tools/backward-goal/SKILL.md)** — Backward goal: define a verifiable end state, then plan prerequisites back to today.
+- **[concept-fan](skills/cognitive-thinking-tools/concept-fan/SKILL.md)** — Concept fan: climb from the current solution to the purpose it serves, fan out alternative concepts, prune cosmetic variants.
 - **[concept-map](skills/cognitive-thinking-tools/concept-map/SKILL.md)** — Concept map: proposition networks with linking words.
 - **[constraint-relaxation](skills/cognitive-thinking-tools/constraint-relaxation/SKILL.md)** — Constraint relaxation: when over-constrained, relax to find bounds, then tighten back. (`v0.1-draft`)
 - **[correlation-vs-causation](skills/cognitive-thinking-tools/correlation-vs-causation/SKILL.md)** — Correlation vs causation: rule out reverse causality, confounding, selection and chance before claiming an effect. (`v0.1-draft`)
-- **[critical-thinking](skills/cognitive-thinking-tools/critical-thinking/SKILL.md)** — Critical thinking: Facione Delphi skills (interpretation, analysis, evaluation, inference, explanation, self-regulation).
+- **[critical-thinking](skills/cognitive-thinking-tools/critical-thinking/SKILL.md)** — Critical thinking: Facione Delphi skills (interpretation, analysis, evaluation, inference, explanation, self-regulation), plus pricing each factual verdict with a base rate, a range, and a falsifier.
 - **[cross-validation-thinking](skills/cognitive-thinking-tools/cross-validation-thinking/SKILL.md)** — Cross-validation thinking: corroborate claims via independent evidence paths (≠ ML k-fold).
 - **[decision-matrix](skills/cognitive-thinking-tools/decision-matrix/SKILL.md)** — Decision matrix: multi-criteria weighted scoring with sensitivity (probability trees → decision-probability).
 - **[diamond-six-steps](skills/cognitive-thinking-tools/diamond-six-steps/SKILL.md)** — Diamond six steps: two diverge–converge cycles with stage gates.
@@ -154,7 +155,7 @@ First principles, structured decomposition, critical thinking tools.
 - **[golden-circle](skills/cognitive-thinking-tools/golden-circle/SKILL.md)** — Golden Circle: structure narrative as WHY→HOW→WHAT (purpose before product).
 - **[hypothesis-testing](skills/cognitive-thinking-tools/hypothesis-testing/SKILL.md)** — Hypothesis testing: state falsifiable claims and design contrasting evidence.
 - **[inversion](skills/cognitive-thinking-tools/inversion/SKILL.md)** — Inversion: work backward from failure—“how could this go wrong?”—then avoid those paths.
-- **[lateral-thinking](skills/cognitive-thinking-tools/lateral-thinking/SKILL.md)** — Lateral thinking: provoke jumps out of set patterns, then vertically evaluate.
+- **[lateral-thinking](skills/cognitive-thinking-tools/lateral-thinking/SKILL.md)** — Lateral thinking (entry point): diagnose how you are stuck, run exactly one technique with visible abandonments, then vertically evaluate.
 - **[logic-tree](skills/cognitive-thinking-tools/logic-tree/SKILL.md)** — Logic tree: decompose a master question into actionable issue/hypothesis leaves.
 - **[mece](skills/cognitive-thinking-tools/mece/SKILL.md)** — MECE: split issues into mutually exclusive, collectively exhaustive categories.
 - **[mind-map](skills/cognitive-thinking-tools/mind-map/SKILL.md)** — Mind map: radial hierarchical association for notes and brainstorming.
@@ -162,7 +163,11 @@ First principles, structured decomposition, critical thinking tools.
 - **[octopus-diagram](skills/cognitive-thinking-tools/octopus-diagram/SKILL.md)** — Octopus diagram: center topic with multi-arm dimension coverage.
 - **[pas](skills/cognitive-thinking-tools/pas/SKILL.md)** — PAS: Problem–Agitate–Solve short copy structure for sales/ads (≠ scqa's neutral opening).
 - **[pros-cons-list](skills/cognitive-thinking-tools/pros-cons-list/SKILL.md)** — Pros and cons list: explicit benefit/cost scan (weighted scoring → decision-matrix).
+- **[provocation](skills/cognitive-thinking-tools/provocation/SKILL.md)** — Provocation (Po): state something deliberately absurd about a fixed constraint, then extract movement instead of judging it.
 - **[pyramid-principle](skills/cognitive-thinking-tools/pyramid-principle/SKILL.md)** — Pyramid principle: lead with the answer; group supporting arguments MECE under it.
+- **[random-stimulus](skills/cognitive-thinking-tools/random-stimulus/SKILL.md)** — Random stimulus: force a connection from an externally random word; drop anything the stimulus did not cause.
+- **[reverse-brainstorming](skills/cognitive-thinking-tools/reverse-brainstorming/SKILL.md)** — Reverse brainstorming: design plausible worst ideas, name why each fails, invert the mechanism into a feature.
+- **[scamper](skills/cognitive-thinking-tools/scamper/SKILL.md)** — SCAMPER: seven transformations of an existing idea; empty operations shown empty, each variant priced.
 - **[scqa](skills/cognitive-thinking-tools/scqa/SKILL.md)** — SCQA: Situation–Complication–Question–Answer for openings and problem definition.
 - **[six-thinking-hats](skills/cognitive-thinking-tools/six-thinking-hats/SKILL.md)** — Six Thinking Hats: separate facts, feelings, benefits, risks, and ideas in parallel meeting modes.
 - **[star-method](skills/cognitive-thinking-tools/star-method/SKILL.md)** — STAR: Situation–Task–Action–Result stories for interviews and reviews.

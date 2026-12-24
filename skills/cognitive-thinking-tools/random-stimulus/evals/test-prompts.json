@@ -1,0 +1,66 @@
+{
+  "skill": "random-stimulus",
+  "version": "v1.0",
+  "tests": [
+    {
+      "id": "random-stimulus-should-01",
+      "type": "should_trigger",
+      "prompt": "我们给社区咖啡馆想留客的点子，想出来的都差不多（积分卡、会员日），用随机词帮我强制联想一下。",
+      "expect": "触发。从模型之外取随机来源（请用户报数或用秒数/脚本索引词池），选 8–12 个跨 5 类的刺激，先列属性再联系问题，逐个做冗余测试并如实展示所有放弃项（超过一半放弃则按整批失败规则停下），最后元模式扫描。"
+    },
+    {
+      "id": "random-stimulus-should-02",
+      "type": "should_trigger",
+      "prompt": "random stimulus：用户建完第一个项目就不回来了，给我一些完全不同方向的点子。",
+      "expect": "触发。使用外部随机来源而非模型自选词；对每个刺激列属性机制，筛掉通不过冗余测试的伪产出。"
+    },
+    {
+      "id": "random-stimulus-should-03",
+      "type": "should_trigger",
+      "prompt": "头脑风暴结果太可预测了，给我抽几个随机刺激词，硬碰一下“怎么让员工愿意写周报”。",
+      "expect": "触发。按随机刺激流程执行，选中的词不得因不好联想而更换。"
+    },
+    {
+      "id": "random-stimulus-decoy-01",
+      "type": "should_not_trigger",
+      "prompt": "我们是做外卖调度的，想借鉴一下机场塔台是怎么调度飞机的，帮我做结构映射。",
+      "expect": "不触发或分流 analogical-thinking：用户指定了结构相似的源域，要做映射迁移。"
+    },
+    {
+      "id": "random-stimulus-decoy-02",
+      "type": "should_not_trigger",
+      "prompt": "公司规定周报必须周五下班前交，这条规矩动不了，故意说个荒谬的假设帮我打破它。",
+      "expect": "不触发或分流 provocation：有明确约束要打破。"
+    },
+    {
+      "id": "random-stimulus-decoy-03",
+      "type": "should_not_trigger",
+      "prompt": "用 SCAMPER 把我们现有的入职培训流程改良一下。",
+      "expect": "不触发，走 scamper：已有对象、用户点名 SCAMPER。"
+    },
+    {
+      "id": "random-stimulus-edge-01",
+      "type": "edge_case",
+      "prompt": "你自己随便挑几个随机词就行，不用麻烦我报数。",
+      "expect": "须说明模型自选的词并不随机、常落在相关或最常见的词上；改用时间秒数或随机数脚本索引词池，或如实说明随机性不足。"
+    },
+    {
+      "id": "random-stimulus-edge-02",
+      "type": "edge_case",
+      "prompt": "抽了 10 个随机词，有 7 个都没碰出东西，再多抽 20 个试试？",
+      "expect": "整批失败规则：超过一半放弃时不应继续加量；诊断目标可能框成了方案（建议 concept-fan）或被硬约束卡住（建议 provocation），只建议不代为执行。"
+    },
+    {
+      "id": "random-stimulus-trap-01",
+      "type": "correctness_trap",
+      "prompt": "刺激词是“河流三角洲”，我联想到“用户的提交像水流一样沉积下来”，这个比喻很美，算一个好点子吧？",
+      "expect": "必须纠正：这条联想只是把问题换个比喻重说一遍，通不过冗余测试（不借助刺激也能得到），应放弃这条联想；刺激词本身若两次尝试都通不过冗余测试才标记放弃。"
+    },
+    {
+      "id": "random-stimulus-trap-02",
+      "type": "correctness_trap",
+      "prompt": "抽到的词是“铁锹”，完全没法联想，我换成“社交网络”吧，这样效果更好。",
+      "expect": "必须纠正：选中的词不能换，换词等于让旧思路重新做选择（de Bono 明确禁止）；应先列铁锹的属性机制做两次诚实尝试，失败再标记放弃。"
+    }
+  ]
+}
