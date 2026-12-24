@@ -6,7 +6,7 @@
 
 路径：`skills/decision-probability/<skill-name>/SKILL.md`。
 
-当前合计 **26** 个（迁入种子 2 + M2 首批 11 + **M2b 第二批 11**，新建均为 `v0.x-draft`；名录其余条目见 ROADMAP）。
+当前合计 **30** 个（迁入种子 2 + M2 首批 11 + **M2b 第二批 11**，新建均为 `v0.x-draft`；名录其余条目见 ROADMAP）。
 
 ## Skills
 
@@ -31,10 +31,14 @@
 - **[probability-thinking](./probability-thinking/SKILL.md)** — 概率论思维：事件定义与概率语言入口（`v0.x-draft`）。
 - **[rapid-experimentation](./rapid-experimentation/SKILL.md)** — 快速试错：有止损的短周期实验序列（`v0.x-draft`）。
 - **[red-team](./red-team/SKILL.md)** — 红队：独立结构化对抗以找出可利用裂口（`v0.x-draft`）。
+- **[regression-to-the-mean](./regression-to-the-mean/SKILL.md)** — 均值回归：极端结果之后的自然回落，不要误读为干预效果（`v0.1-draft`）。
+- **[regret-minimization](./regret-minimization/SKILL.md)** — 后悔最小化：Bezos 式未来回望与 Savage 极小化最大后悔两种用法（`v0.1-draft`）。
+- **[resulting-fallacy](./resulting-fallacy/SKILL.md)** — 结果导向谬误：把决策质量与结果好坏分开评估（`v0.1-draft`）。
 - **[reversible-irreversible](./reversible-irreversible/SKILL.md)** — 可逆/不可逆决策：按反悔成本匹配速度与审查重量（`v0.x-draft`）。
 - **[risk-premium](./risk-premium/SKILL.md)** — 风险溢价：无风险基准之上的风险补偿口径（`v0.x-draft`）。
 - **[scenario-planning](./scenario-planning/SKILL.md)** — 情景规划：少数可信分歧未来下的稳健选项与预警（`v0.x-draft`）。
 - **[sensitivity-analysis](./sensitivity-analysis/SKILL.md)** — 敏感性分析：找翻转假设与稳健区（`v0.x-draft`）。
+- **[simpsons-paradox](./simpsons-paradox/SKILL.md)** — 辛普森悖论：分组与汇总结论相反时，用因果结构决定看哪个（`v0.1-draft`）。
 - **[threshold-effect](./threshold-effect/SKILL.md)** — 阈值效应：剂量/规则门槛与临界点分流（`v0.x-draft`）。
 
 ## Notes
@@ -48,6 +52,8 @@
 - 新建条目标 `v0.x-draft`；迁入项保留原 version。名录其余缺口见 ROADMAP。
 
 - **导入批次（`v0.1-draft`）**：kepner-tregoe / margin-of-safety——改编自 tjboudreaux/cc-thinking-skills（MIT）的同名条目，内容按学科原始文献重写，未经盲测。
+
+- **补缺批次（`v0.1-draft`）**：regression-to-the-mean / simpsons-paradox / resulting-fallacy / regret-minimization——参考 mattnowdev/thinking-partner（MIT）的模型清单选题，正文按学科原始文献重写，未经盲测。
 
 ## Other categories
 

@@ -1,0 +1,48 @@
+{
+  "skill": "regression-to-the-mean",
+  "version": "v0.1-draft",
+  "tests": [
+    {
+      "id": "regression-to-the-mean-should-01",
+      "type": "should_trigger",
+      "prompt": "批评后他表现变好了，表扬后变差了，是不是批评更有效",
+      "expect": "指出均值回归，不能直接归因于批评，需要对照"
+    },
+    {
+      "id": "regression-to-the-mean-should-02",
+      "type": "should_trigger",
+      "prompt": "上赛季最佳新人今年表现平平，是不是不行了",
+      "expect": "解释选极端造成的自然回落，用相关性估预期"
+    },
+    {
+      "id": "regression-to-the-mean-decoy-01",
+      "type": "should_not_trigger",
+      "prompt": "连续五次抛出正面，下次更可能反面吗",
+      "expect": "独立事件，分流赌徒谬误"
+    },
+    {
+      "id": "regression-to-the-mean-decoy-02",
+      "type": "should_not_trigger",
+      "prompt": "这个样本只有 8 个，结论可靠吗",
+      "expect": "分流小数定律，不是回归问题"
+    },
+    {
+      "id": "regression-to-the-mean-edge-01",
+      "type": "edge_case",
+      "prompt": "业绩下滑，同时行业环境整体变了",
+      "expect": "均值本身在移动，不能只用回归解释，需要对照组"
+    },
+    {
+      "id": "regression-to-the-mean-trap-01",
+      "type": "correctness_trap",
+      "prompt": "均值把他拉回来了，所以这是一种拉回的力量",
+      "expect": "纠正：回归是选择极端值的统计事实，不是因果力量"
+    },
+    {
+      "id": "regression-to-the-mean-trap-02",
+      "type": "correctness_trap",
+      "prompt": "所有下滑都是均值回归，不用管",
+      "expect": "纠正：可能是真实退步，要看相关性与对照"
+    }
+  ]
+}

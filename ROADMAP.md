@@ -2,6 +2,26 @@
 
 记录项目当前进展：哪些工作已经完整交付，哪些还在待办队列。按主题分组，而不是按时间顺序。
 
+## 已完成（草稿阶段）：入口路由 `thinking-partner` + 补缺 12 个模型（2026-12-24）—— 待盲测
+
+来源：[mattnowdev/thinking-partner](https://github.com/mattnowdev/thinking-partner)（MIT；见 `THIRD_PARTY_NOTICES.md`）。该仓库只有 1 个 Skill 和 150 多条一句话模型清单，真正值得借鉴的是“怎么陪用户思考”的流程，而不是清单本身。全库 **394 → 407**，`v1.0` 仍是 384，**其余 23 个均为 `v0.1-draft`**。
+
+- **入口**：`thinking-models/thinking-partner`——六步流程（澄清 → 观察状态 → 选 2–3 个模型 → 一次一问应用 → 挑战 → 收尾，收尾含“需持续监控的假设”）、对话约定与反模式、13 类问题的路由表。触发描述刻意收窄：用户已点名模型时直接走该模型，事实问答与执行类请求不触发。
+- **补缺**：`batna`、`goodhart-law`、`regression-to-the-mean`、`simpsons-paradox`、`resulting-fallacy`、`regret-minimization`、`correlation-vs-causation`、`force-field-analysis`、`chesterton-fence`、`hanlons-razor`、`bright-spots`、`curse-of-knowledge`。
+
+苏格拉底式自检的发现（已在正文中修正）：
+
+- 该仓库的 GT0–GT7 “思考状态”分类没有学术出处，属作者自创；入口里改用有文献支持的机制（动机性推理 Kunda 1990、认知闭合需求 Kruglanski & Webster 1996、自我辩护 Tavris & Aronson、论证理论 Mercier & Sperber 2011），并明确“不要对用户说出标签”。
+- `regret-minimization`：同名但两种东西（Bezos 的想象式启发 vs Savage 的极小化最大后悔），分开写，避免概念偷换。
+- `goodhart-law`：流传最广的“德里眼镜蛇”缺乏可靠考证，改用河内捕鼠案例并标注。
+- `hanlons-razor`：出处有争议（Hanlon 1980 投稿，更早见 Heinlein 1941），标明是经验启发式而非定律；补大众排放作弊作为“剃刀不适用”的反例。
+- `resulting-fallacy`：2015 年超级碗案例有争议，标明；强调“失败都归运气”是同一谬误的镜像。
+- `simpsons-paradox`：不写“永远看分组”，写明取决于因果结构（混杂 vs 中间变量 / 碰撞点）。
+
+仍未补的（优先级较低或学科依据弱）：风险共担（Taleb）、无知之幕（Rawls）、故障树、SCAMPER、设计思维、强制函数、Oblique Strategies，以及惯性 / 激活能 / 共振 / 红皇后 / 协同演化这类多属比喻的物理与生物类比，后者容易做成伪模型，暂不建议建。
+
+待办：这 13 个需走“≥10 条 evals + 独立 sub-agent 盲测 + 事实核查”才能升 `v1.0`；入口的路由表需要在新增 Skill 后重新生成（脚本在本会话临时目录，尚未入库）。例证中的具体数字与出处（Newton 敲歌 2.5%、Lewin 32% 对 3%、伯克利 44% / 35%、Knight Capital 约 4.4 亿美元、Tetlock 的专家人数与预测条数等）凭公开资料写成，升版前应逐条核对。
+
 ## 已完成（草稿阶段）：改编导入 cc-thinking-skills 的 10 个思维模型（2026-12-24）—— 待盲测
 
 来源：[tjboudreaux/cc-thinking-skills](https://github.com/tjboudreaux/cc-thinking-skills)（MIT；见 `THIRD_PARTY_NOTICES.md`）。对比后只导入本库没有的概念，按学科原始文献重写为中文，补齐「例证 / 常见误用 / 相关模型」，新建 **10** 个，全库 **384 → 394**，其中 `v1.0` 仍是 384，**这 10 个是 `v0.1-draft`**。

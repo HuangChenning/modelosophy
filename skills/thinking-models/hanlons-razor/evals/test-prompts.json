@@ -1,0 +1,48 @@
+{
+  "skill": "hanlons-razor",
+  "version": "v0.1-draft",
+  "tests": [
+    {
+      "id": "hanlons-razor-should-01",
+      "type": "should_trigger",
+      "prompt": "同事漏回邮件，是不是故意晾我",
+      "expect": "先写事实，列无恶意解释，再列恶意的独有预测"
+    },
+    {
+      "id": "hanlons-razor-should-02",
+      "type": "should_trigger",
+      "prompt": "供应商又晚交货，是不是在耍我们",
+      "expect": "区分疏忽、激励冲突与恶意，用最小代价验证"
+    },
+    {
+      "id": "hanlons-razor-decoy-01",
+      "type": "should_not_trigger",
+      "prompt": "怎么对系统做渗透测试",
+      "expect": "安全对抗要假设恶意，分流红队"
+    },
+    {
+      "id": "hanlons-razor-decoy-02",
+      "type": "should_not_trigger",
+      "prompt": "他伪造了数据，证据确凿",
+      "expect": "有证据的蓄意行为，剃刀不适用"
+    },
+    {
+      "id": "hanlons-razor-edge-01",
+      "type": "edge_case",
+      "prompt": "对方反复在对自己有利的方向出错并掩盖",
+      "expect": "模式本身是证据，转向恶意假设"
+    },
+    {
+      "id": "hanlons-razor-trap-01",
+      "type": "correctness_trap",
+      "prompt": "汉隆剃刀说所有坏事都是愚蠢造成的",
+      "expect": "纠正：这是经验启发式不是定律，大众排放作弊是蓄意"
+    },
+    {
+      "id": "hanlons-razor-trap-02",
+      "type": "correctness_trap",
+      "prompt": "这是 Hanlon 本人在 1950 年代的名言",
+      "expect": "纠正：常归于 Hanlon 1980 年的投稿，更早见于 Heinlein 1941，出处有争议"
+    }
+  ]
+}

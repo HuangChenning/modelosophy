@@ -6,7 +6,7 @@
 
 路径：`skills/cognitive-thinking-tools/<skill-name>/SKILL.md`。
 
-当前合计 **34** 个（迁入种子 8 + M1 新建 9 + 第七类剩余补齐 11 + 补充新建 5，均为可执行 Skill；名录条目见 ROADMAP，二阶思维/SWOT 等仍为已有@他类不重复建）。
+当前合计 **36** 个（迁入种子 8 + M1 新建 9 + 第七类剩余补齐 11 + 补充新建 5，均为可执行 Skill；名录条目见 ROADMAP，二阶思维/SWOT 等仍为已有@他类不重复建）。
 
 ## Skills
 
@@ -16,6 +16,7 @@
 - **[bab](./bab/SKILL.md)** — BAB：现状–愿景–桥梁的正向愿景型销售文案结构。
 - **[backward-goal](./backward-goal/SKILL.md)** — 反向目标：从可验收终态倒推状态链与今日动作（`v0.x-draft`）。
 - **[concept-map](./concept-map/SKILL.md)** — 概念图：概念 + 连接词构成命题网络（`v0.x-draft`）。
+- **[correlation-vs-causation](./correlation-vs-causation/SKILL.md)** — 相关不等于因果：排除反向、混杂、选择与巧合，再谈干预效果（`v0.1-draft`）。
 - **[critical-thinking](./critical-thinking/SKILL.md)** — 批判性思维：按 Facione Delphi 技能+倾向框架，对论证与证据做有标准的评估并建设性修正。
 - **[cross-validation-thinking](./cross-validation-thinking/SKILL.md)** — 交叉验证：多独立证据路径核验主张（`v0.x-draft`；≠ ML k-fold）。
 - **[decision-matrix](./decision-matrix/SKILL.md)** — 决策矩阵：多标准加权评分与敏感性（`v0.x-draft`；概率树见第八类）。
@@ -23,6 +24,7 @@
 - **[fab](./fab/SKILL.md)** — FAB：特性–优势–利益的产品/功能说明结构。
 - **[first-principles](./first-principles/SKILL.md)** — 第一性原理：拆到硬事实/物理约束后重新往上推，而非沿惯例或类比做增量优化。
 - **[five-whys](./five-whys/SKILL.md)** — 5Why：沿因果链追问至可行动根因（`v0.x-draft`）。
+- **[force-field-analysis](./force-field-analysis/SKILL.md)** — 力场分析：列推力与阻力，优先削弱可影响的制约力（`v0.1-draft`）。
 - **[golden-circle](./golden-circle/SKILL.md)** — 黄金圈：按 WHY–HOW–WHAT 整理沟通与策略叙事，检查由内向外是否一致。
 - **[hypothesis-testing](./hypothesis-testing/SKILL.md)** — 假设检验：写成可证伪命题并设计对照证据（`v0.x-draft`）。
 - **[inversion](./inversion/SKILL.md)** — 逆向思维：从失败倒推该避免什么，把失败模式落实成可执行的回避动作。
@@ -56,6 +58,8 @@
 - 新建条目标 `v0.x-draft`；迁入项保留原 version。名录中「已有@他类」（二阶思维、SWOT）不在本目录重复建。
 
 - **导入批次（`v0.1-draft`）**：steel-manning——改编自 tjboudreaux/cc-thinking-skills（MIT）的同名条目，内容按学科原始文献重写，未经盲测。
+
+- **补缺批次（`v0.1-draft`）**：correlation-vs-causation / force-field-analysis——参考 mattnowdev/thinking-partner（MIT）的模型清单选题，正文按学科原始文献重写，未经盲测。
 
 ## Other categories
 

@@ -15,6 +15,8 @@
 ### Added
 
 - 改编导入 10 个思维模型 Skill（均 `v0.1-draft`，各 7 条 evals，**未盲测**；仓库规模 **384 → 394**，其中 `v1.0` 仍为 384）：`cynefin`（systems-complexity）、`circle-of-competence` / `map-territory` / `via-negativa`（thinking-models）、`effectuation` / `jobs-to-be-done`（strategy-competition）、`kepner-tregoe` / `margin-of-safety`（decision-probability）、`lindy-effect`（systems-classic-effects）、`steel-manning`（cognitive-thinking-tools）。选题来自 [tjboudreaux/cc-thinking-skills](https://github.com/tjboudreaux/cc-thinking-skills)（MIT，见 [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md)），正文按学科原始文献重写为中文；该仓库的 `model-router` / `model-combination` / `scientific-method` 及 15 个与本库重叠的条目未导入。
+- 新增入口 Skill `thinking-models/thinking-partner`（`v0.1-draft`）：先澄清、再观察思考状态、按问题类型路由到 2 到 3 个模型并一次一问地应用；路由表覆盖 13 类问题、85 个条目，链接由脚本按真实目录生成并校验。参考 [mattnowdev/thinking-partner](https://github.com/mattnowdev/thinking-partner)（MIT）的对话流程与反模式，未采用其自创的 GT0–GT7 状态分类。
+- 补缺 12 个思维模型（均 `v0.1-draft`，未盲测）：`batna`（game-theory-models）、`goodhart-law`（systems-classic-effects）、`regression-to-the-mean` / `simpsons-paradox` / `resulting-fallacy` / `regret-minimization`（decision-probability）、`correlation-vs-causation` / `force-field-analysis`（cognitive-thinking-tools）、`chesterton-fence` / `hanlons-razor` / `bright-spots`（thinking-models）、`curse-of-knowledge`（behavioral-biases）。仓库规模 **394 → 407**，`v1.0` 仍为 384。
 
 ### Fixed
 

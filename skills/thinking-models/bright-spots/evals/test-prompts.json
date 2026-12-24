@@ -1,0 +1,48 @@
+{
+  "skill": "bright-spots",
+  "version": "v0.1-draft",
+  "tests": [
+    {
+      "id": "bright-spots-should-01",
+      "type": "should_trigger",
+      "prompt": "同样的团队和预算，为什么 A 组远好于 B 组，怎么学",
+      "expect": "找同约束下的更好者，观察行为，区分可复制部分"
+    },
+    {
+      "id": "bright-spots-should-02",
+      "type": "should_trigger",
+      "prompt": "这个顽固问题外部方案总落不了地",
+      "expect": "正向偏差：先找内部已经解决的人"
+    },
+    {
+      "id": "bright-spots-decoy-01",
+      "type": "should_not_trigger",
+      "prompt": "为什么只有这批货出问题",
+      "expect": "分流 Kepner-Tregoe，是找原因不是找做法"
+    },
+    {
+      "id": "bright-spots-decoy-02",
+      "type": "should_not_trigger",
+      "prompt": "没有任何人做得好，怎么设计新方案",
+      "expect": "没有亮点，走第一性原理或实验"
+    },
+    {
+      "id": "bright-spots-edge-01",
+      "type": "edge_case",
+      "prompt": "更好者其实资源比别人多",
+      "expect": "约束不同，不是亮点，需确认同条件"
+    },
+    {
+      "id": "bright-spots-trap-01",
+      "type": "correctness_trap",
+      "prompt": "越南项目已被严格证明降低了营养不良",
+      "expect": "纠正：主要来自项目方叙述，独立严谨评估有限"
+    },
+    {
+      "id": "bright-spots-trap-02",
+      "type": "correctness_trap",
+      "prompt": "高绩效小组一个季度表现好就是亮点",
+      "expect": "纠正：需排除运气与均值回归，检查多期重现"
+    }
+  ]
+}

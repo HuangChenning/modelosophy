@@ -6,12 +6,13 @@
 
 路径：`skills/game-theory-models/<skill-name>/SKILL.md`。
 
-本分类合计 **31** 条（1 入门切片 + 需求清单 30 条 draft）。
+本分类合计 **32** 条（1 入门切片 + 需求清单 30 条 draft）。
 
 ## Skills
 
 - **[auction-theory](./auction-theory/SKILL.md)** — 拍卖理论：规则引导出价策略
 - **[backward-induction](./backward-induction/SKILL.md)** — 逆向归纳法：从最后一步倒推最优决策
+- **[batna](./batna/SKILL.md)** — BATNA：以谈不成时的最佳替代方案定底线，找可协议区间并扩大共同价值（`v0.1-draft`）。
 - **[bayesian-games](./bayesian-games/SKILL.md)** — 贝叶斯博弈：不完全信息下的信念博弈
 - **[bounded-rationality](./bounded-rationality/SKILL.md)** — 有限理性与满意化：不求最优只求够好
 - **[boxed-pigs](./boxed-pigs/SKILL.md)** — 智猪博弈：小猪搭大猪便车
@@ -49,6 +50,8 @@
 - 护城河 / 波特五力 → [`strategy-competition`](../strategy-competition/)；长线思考 → [`thinking-models`](../thinking-models/)。
 - 原「9 字段知识卡」不作主交付；有用字段可吸收进各 `SKILL.md`。
 - **缺口 / 后续**：混策略完整计算教学、完美贝叶斯均衡（PBE）专条、收益等价定理细目、不可转让效用（NTU）合作博弈、策略性误报的匹配机制专论、evals 压力测试与 `skill-creator` 后处理尚未做。
+
+- **补缺批次（`v0.1-draft`）**：batna——参考 mattnowdev/thinking-partner（MIT）的模型清单选题，正文按学科原始文献重写，未经盲测。
 
 ## Other categories
 

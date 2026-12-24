@@ -8,9 +8,9 @@ SWOT、第一性原理、MECE、复利思维、第二序思维……每一个思
 
 ## 项目简介与现状
 
-这个仓库还处于早期阶段。`skills/<category>/` 下合计 **394** 个可执行 Skill（各分类 README 仍是分域索引；`_templates` 不是 Skill）。
+这个仓库还处于早期阶段。`skills/<category>/` 下合计 **407** 个可执行 Skill（各分类 README 仍是分域索引；`_templates` 不是 Skill）。
 
-**全库 394 个 Skill 中，384 个已完成苏格拉底自检、测试集建设（>=10 条用例/Skill，包含 4 种类型与 2+ 条正确性陷阱）、`quick_validate.py` 结构校验及独立盲测，为 `version: v1.0`。另 10 个改编自 [tjboudreaux/cc-thinking-skills](https://github.com/tjboudreaux/cc-thinking-skills)（MIT），已按学科原始文献重写，当前为 `v0.1-draft`，每个 7 条评估用例，尚未盲测。**
+**全库 407 个 Skill 中，384 个已完成苏格拉底自检、测试集建设（>=10 条用例/Skill，包含 4 种类型与 2+ 条正确性陷阱）、`quick_validate.py` 结构校验及独立盲测，为 `version: v1.0`。另 23 个为 `v0.1-draft`，尚未盲测：10 个改编自 [tjboudreaux/cc-thinking-skills](https://github.com/tjboudreaux/cc-thinking-skills)（MIT），13 个是参考 [mattnowdev/thinking-partner](https://github.com/mattnowdev/thinking-partner)（MIT）后新增的（12 个模型 + `thinking-partner` 入口路由），均按学科原始文献重写，各有 7 到 10 条评估用例。**
 
 早期「9 字段知识卡」方案已废弃为主交付；其中有用字段（提出者、常见误用、记忆钩子等）可吸收进可执行 `SKILL.md`。计划见 [`ROADMAP.md`](ROADMAP.md)；仓库级变更历史见 [`CHANGELOG.md`](CHANGELOG.md)。
 
@@ -19,20 +19,20 @@ SWOT、第一性原理、MECE、复利思维、第二序思维……每一个思
 | 分类 | 合计 | `v1.0` | `v0.x-draft` | 目录 |
 | --- | ---: | ---: | ---: | --- |
 | [商业 / 组织情报](skills/business/README.md) | 6 | 6 | 0 | [目录](#商业--组织情报1) |
-| [通用思维模型](skills/thinking-models/README.md) | 28 | 25 | 3 | [目录](#通用思维模型28) |
-| [认知与思维工具](skills/cognitive-thinking-tools/README.md) | 34 | 33 | 1 | [目录](#认知与思维工具34) |
-| [决策与概率](skills/decision-probability/README.md) | 26 | 24 | 2 | [目录](#决策与概率26) |
+| [通用思维模型](skills/thinking-models/README.md) | 32 | 25 | 7 | [目录](#通用思维模型32) |
+| [认知与思维工具](skills/cognitive-thinking-tools/README.md) | 36 | 33 | 3 | [目录](#认知与思维工具36) |
+| [决策与概率](skills/decision-probability/README.md) | 30 | 24 | 6 | [目录](#决策与概率30) |
 | [学习与成长](skills/learning-growth/README.md) | 30 | 30 | 0 | [目录](#学习与成长30) |
 | [战略与竞争](skills/strategy-competition/README.md) | 33 | 31 | 2 | [目录](#战略与竞争33) |
 | [效率与执行](skills/efficiency-execution/README.md) | 31 | 31 | 0 | [目录](#效率与执行31) |
 | [系统与复杂](skills/systems-complexity/README.md) | 24 | 23 | 1 | [目录](#系统与复杂24) |
 | [宏观经济学理论](skills/econ-macro-theories/README.md) | 30 | 30 | 0 | [目录](#宏观经济学理论30) |
 | [微观经济学与市场](skills/econ-micro-markets/README.md) | 30 | 30 | 0 | [目录](#微观经济学与市场30) |
-| [博弈论与策略](skills/game-theory-models/README.md) | 31 | 31 | 0 | [目录](#博弈论与策略31) |
-| [行为经济学与偏误](skills/behavioral-biases/README.md) | 30 | 30 | 0 | [目录](#行为经济学与偏误30) |
+| [博弈论与策略](skills/game-theory-models/README.md) | 32 | 31 | 1 | [目录](#博弈论与策略32) |
+| [行为经济学与偏误](skills/behavioral-biases/README.md) | 31 | 30 | 1 | [目录](#行为经济学与偏误31) |
 | [金融与投资](skills/finance-investing-models/README.md) | 30 | 30 | 0 | [目录](#金融与投资30) |
-| [系统与经典效应](skills/systems-classic-effects/README.md) | 31 | 30 | 1 | [目录](#系统与经典效应31) |
-| **合计** | **394** | **384** | **10** | |
+| [系统与经典效应](skills/systems-classic-effects/README.md) | 32 | 30 | 2 | [目录](#系统与经典效应32) |
+| **合计** | **407** | **384** | **23** | |
 
 另有原属通用思维模型库的 Skill 已分批迁入学科分类（含本轮 **25** 条迁入认知/决策/学习/战略/效率/复杂系统），只在新分类下列出。
 
@@ -71,9 +71,9 @@ skills/<category>/<name>/assets/       该 Skill 渲染时使用的模板
 
 ## 局限性
 
-库仍处于早期：跨分类合计 **394** 个可执行模型（`business/` 6 + `thinking-models/` 28 + 其余 12 个分类合计 360，后者刚达到 ~30/类的名录目标）。已知的欠缺，如实列出：
+库仍处于早期：跨分类合计 **407** 个可执行模型（`business/` 6 + `thinking-models/` 32 + 其余 12 个分类合计 369，后者刚达到 ~30/类的名录目标）。已知的欠缺，如实列出：
 
-- **394 个中 384 个为 `v1.0`，10 个为 `v0.1-draft`。** 384 个 `v1.0` Skill 均已完成盲测用例拓展（每项 $\ge 10$ 条测试用例，涵盖应触发/不应触发/边界/2条以上正确性陷阱）、苏格拉底自检与结构校验。
+- **407 个中 384 个为 `v1.0`，23 个为 `v0.1-draft`。** 384 个 `v1.0` Skill 均已完成盲测用例拓展（每项 $\ge 10$ 条测试用例，涵盖应触发/不应触发/边界/2条以上正确性陷阱）、苏格拉底自检与结构校验。
 - **所有 384 个 `v1.0` Skill 的评估集均已配齐 $\ge 10$ 条用例。** 覆盖应触发、不应触发、边界情况及 2+ 条正确性陷阱，全库 3,737 条用例（早于最近一批 7 个 Skill 的加入，尚未重跑）经过 Batch Benchmark 自动化评测（综合通过率 99.65%）。须注意：evals 验证的是触发与分流准确性，而非事实核查。
 - **`v1.0` 不等于内容已核实。** 2026-08-19 的内容审计（三轮）读完了当时存在的全部 **350 个** `SKILL.md`——覆盖当时的全量，不是抽样——在版本号两侧都找出了实质问题并修复共 50 处：公式下标被形近的非拉丁字符顶替、经典实验/引用细节记错、两个同名但不同的公式撞名未做区分、正文步骤与自己声明的边界互相矛盾、两个战略类 skill 之间未点破的理论冲突——其中 `v1.0` 那批还专门查出一个路由类 skill（`munger-misjudgment`）的查找表指向了 5 个错误或已过时的目标。背后的教训不变：盲测查的是触发，不是事实；草稿和 `v1.0` 都不该被当成"已核实"。完整审计轨迹见 [`ROADMAP.md`](ROADMAP.md)。
 
@@ -98,11 +98,13 @@ skills/<category>/<name>/assets/       该 Skill 渲染时使用的模板
 - **[ipd-framework](skills/business/ipd-framework/SKILL.md)** — 华为 IPD 集成产品开发体系：把研发当作商业投资管理，包含 PDT 跨部门团队、六大阶段与 DCP 商业/TR 技术双轨评审。
 - **[itr-framework](skills/business/itr-framework/SKILL.md)** — 华为 ITR 从问题到解决流程：统一服务入口、三级技术支持响应体系 (L1/L2/L3)、RCA 根因分析与反馈 IPD/LTC 闭环。
 
-### 通用思维模型（28）
+### 通用思维模型（32）
 
 通用推理、领导、沟通等杂项思维模型（学科专条已迁出）。
 
 - **[abductive-reasoning](skills/thinking-models/abductive-reasoning/SKILL.md)** — 溯因推理：从令人惊讶的观察出发，生成并选择当前最佳解释假设（IBE），并标明待验点。
+- **[bright-spots](skills/thinking-models/bright-spots/SKILL.md)** — 亮点分析/正向偏差：研究同条件下已做得更好的案例（`v0.1-draft`）
+- **[chesterton-fence](skills/thinking-models/chesterton-fence/SKILL.md)** — 切斯特顿栅栏：拆除规则或代码前先弄清它为何存在（`v0.1-draft`）
 - **[circle-of-competence](skills/thinking-models/circle-of-competence/SKILL.md)** — 能力圈：划出可判断范围，圈内行动、圈外补课或放弃（`v0.1-draft`，改编导入）
 - **[contrarian-and-right](skills/thinking-models/contrarian-and-right/SKILL.md)** — 正确与非共识：检验非常规判断——超额洞见需既偏离主流，又经得起证据与可证伪预测。
 - **[counterfactual-thinking](skills/thinking-models/counterfactual-thinking/SKILL.md)** — 反事实思维：处理「若非当时……」的心理模拟；区分上行/下行反事实，聚焦可控原因。
@@ -113,6 +115,7 @@ skills/<category>/<name>/assets/       该 Skill 渲染时使用的模板
 - **[five-w-one-h](skills/thinking-models/five-w-one-h/SKILL.md)** — 5W1H：把 Who/What/When/Where/Why/How 信息槽钉全，暴露缺腿事实。
 - **[fogg-behavior-model](skills/thinking-models/fogg-behavior-model/SKILL.md)** — 福格行为模型：用 B=MAP（动机×能力×提示）诊断行为为何发生或未发生。
 - **[gaslighting](skills/thinking-models/gaslighting/SKILL.md)** — 煤气灯效应：识别通过否认对方感知/记忆来夺取「现实定义权」的操纵模式。
+- **[hanlons-razor](skills/thinking-models/hanlons-razor/SKILL.md)** — 汉隆剃刀：先用疏忽与激励冲突解释，再考虑恶意（`v0.1-draft`）
 - **[hook-model](skills/thinking-models/hook-model/SKILL.md)** — HOOK 模型：用 Trigger→Action→Variable Reward→Investment 设计可反复发生的习惯回路。
 - **[implicit-premises](skills/thinking-models/implicit-premises/SKILL.md)** — 隐含前提：补全论证里未写出却托住结论的前提，并分类检验。
 - **[johari-window](skills/thinking-models/johari-window/SKILL.md)** — 周哈里窗：用反馈与自我披露扩大开放区，减少盲目区与隐藏区误解。
@@ -129,9 +132,10 @@ skills/<category>/<name>/assets/       该 Skill 渲染时使用的模板
 - **[socratic-questioning](skills/thinking-models/socratic-questioning/SKILL.md)** — 苏格拉底式质疑：用诘问检验主张是否站得住——追问到矛盾显现，而非直接反驳。
 - **[spiral-of-silence](skills/thinking-models/spiral-of-silence/SKILL.md)** — 沉默的螺旋：诊断「怕被孤立→误判意见气候→少数派沉默→优势意见更响」的舆论动力。
 - **[ten-ten-ten](skills/thinking-models/ten-ten-ten/SKILL.md)** — 10/10/10：从当下强烈情绪拉开时间距离，分别写出约 10 分钟/10 个月/10 年的后果。
+- **[thinking-partner](skills/thinking-models/thinking-partner/SKILL.md)** — 思考搭档（入口）：澄清情境、观察思考状态、路由到 2 到 3 个模型并逐步应用（`v0.1-draft`）
 - **[via-negativa](skills/thinking-models/via-negativa/SKILL.md)** — 否定法/做减法：先问去掉什么能达到目的，再考虑添加（`v0.1-draft`，改编导入）
 
-### 认知与思维工具（34）
+### 认知与思维工具（36）
 
 第一性原理、结构化拆解、批判性思维等认知工具。
 
@@ -141,6 +145,7 @@ skills/<category>/<name>/assets/       该 Skill 渲染时使用的模板
 - **[bab](skills/cognitive-thinking-tools/bab/SKILL.md)** — BAB：现状–愿景–桥梁的正向愿景型销售文案结构。
 - **[backward-goal](skills/cognitive-thinking-tools/backward-goal/SKILL.md)** — 反向目标：从可验收终态倒推到今日动作。
 - **[concept-map](skills/cognitive-thinking-tools/concept-map/SKILL.md)** — 概念图：概念+连接词构成命题网络。
+- **[correlation-vs-causation](skills/cognitive-thinking-tools/correlation-vs-causation/SKILL.md)** — 相关不等于因果：排除反向、混杂、选择与巧合，再谈干预效果（`v0.1-draft`）
 - **[critical-thinking](skills/cognitive-thinking-tools/critical-thinking/SKILL.md)** — 批判性思维：按 Facione Delphi 框架练诠释、分析、评估、推理、说明与自我校准。
 - **[cross-validation-thinking](skills/cognitive-thinking-tools/cross-validation-thinking/SKILL.md)** — 交叉验证：多独立证据路径核验主张（≠ ML k-fold）。
 - **[decision-matrix](skills/cognitive-thinking-tools/decision-matrix/SKILL.md)** — 决策矩阵：多标准加权评分与敏感性（概率树见决策与概率）。
@@ -148,6 +153,7 @@ skills/<category>/<name>/assets/       该 Skill 渲染时使用的模板
 - **[fab](skills/cognitive-thinking-tools/fab/SKILL.md)** — FAB：特性–优势–利益的产品/功能说明结构。
 - **[first-principles](skills/cognitive-thinking-tools/first-principles/SKILL.md)** — 第一性原理：把判断拆到硬事实/物理约束，再从约束重新往上构建，少靠类比。
 - **[five-whys](skills/cognitive-thinking-tools/five-whys/SKILL.md)** — 5Why：沿因果链追问至可行动根因。
+- **[force-field-analysis](skills/cognitive-thinking-tools/force-field-analysis/SKILL.md)** — 力场分析：列推力与阻力，优先削弱可影响的制约力（`v0.1-draft`）
 - **[golden-circle](skills/cognitive-thinking-tools/golden-circle/SKILL.md)** — 黄金圈：按 WHY–HOW–WHAT 整理沟通与策略叙事，先目的再方法再产品。
 - **[hypothesis-testing](skills/cognitive-thinking-tools/hypothesis-testing/SKILL.md)** — 假设检验：写成可证伪命题并设计对照证据。
 - **[inversion](skills/cognitive-thinking-tools/inversion/SKILL.md)** — 逆向思维：从失败倒推——先问「怎样保证搞砸」，再把每条失败路径变成规避项。
@@ -170,7 +176,7 @@ skills/<category>/<name>/assets/       该 Skill 渲染时使用的模板
 - **[thought-experiment](skills/cognitive-thinking-tools/thought-experiment/SKILL.md)** — 思维实验：反事实设定中澄清原则并声明限度。
 - **[triz](skills/cognitive-thinking-tools/triz/SKILL.md)** — TRIZ：把设计矛盾结构化并用分离/发明原理启发非折中解。
 
-### 决策与概率（26）
+### 决策与概率（30）
 
 期望值、决策树、贝叶斯、蒙特卡洛、决策日志/复盘等不确定性决策工具（含 M2 + M2b 批次）。
 
@@ -195,10 +201,14 @@ skills/<category>/<name>/assets/       该 Skill 渲染时使用的模板
 - **[probability-thinking](skills/decision-probability/probability-thinking/SKILL.md)** — 概率论思维：事件定义与概率语言入口。
 - **[rapid-experimentation](skills/decision-probability/rapid-experimentation/SKILL.md)** — 快速试错：有止损的短周期实验序列。
 - **[red-team](skills/decision-probability/red-team/SKILL.md)** — 红队：独立结构化对抗以找出可利用裂口。
+- **[regression-to-the-mean](skills/decision-probability/regression-to-the-mean/SKILL.md)** — 均值回归：极端结果之后的自然回落，不要误读为干预效果（`v0.1-draft`）
+- **[regret-minimization](skills/decision-probability/regret-minimization/SKILL.md)** — 后悔最小化：Bezos 式未来回望与 Savage 极小化最大后悔两种用法（`v0.1-draft`）
+- **[resulting-fallacy](skills/decision-probability/resulting-fallacy/SKILL.md)** — 结果导向谬误：把决策质量与结果好坏分开评估（`v0.1-draft`）
 - **[reversible-irreversible](skills/decision-probability/reversible-irreversible/SKILL.md)** — 可逆/不可逆决策：按反悔成本匹配速度与审查。
 - **[risk-premium](skills/decision-probability/risk-premium/SKILL.md)** — 风险溢价：无风险基准之上的风险补偿口径。
 - **[scenario-planning](skills/decision-probability/scenario-planning/SKILL.md)** — 情景规划：少数分歧未来下的稳健选项与预警。
 - **[sensitivity-analysis](skills/decision-probability/sensitivity-analysis/SKILL.md)** — 敏感性分析：找翻转假设与稳健区。
+- **[simpsons-paradox](skills/decision-probability/simpsons-paradox/SKILL.md)** — 辛普森悖论：分组与汇总结论相反时，用因果结构决定看哪个（`v0.1-draft`）
 - **[threshold-effect](skills/decision-probability/threshold-effect/SKILL.md)** — 阈值效应：剂量/规则门槛（≠临界点相变）。
 
 ### 学习与成长（30）
@@ -406,12 +416,13 @@ skills/<category>/<name>/assets/       该 Skill 渲染时使用的模板
 - **[transaction-costs-coase](skills/econ-micro-markets/transaction-costs-coase/SKILL.md)** — 交易成本与科斯定理：产权清晰且交易成本足够低时，当事人可谈判解决外部性；否则制度与企业边界成关键。
 - **[veblen-effect](skills/econ-micro-markets/veblen-effect/SKILL.md)** — 凡勃伦效应：价格越高越有人买——因炫耀与地位信号。
 
-### 博弈论与策略（31）
+### 博弈论与策略（32）
 
 博弈论与策略模型。
 
 - **[auction-theory](skills/game-theory-models/auction-theory/SKILL.md)** — 拍卖理论：规则引导出价策略。
 - **[backward-induction](skills/game-theory-models/backward-induction/SKILL.md)** — 逆向归纳法：从最后一步倒推最优决策。
+- **[batna](skills/game-theory-models/batna/SKILL.md)** — BATNA：以谈不成时的最佳替代方案定底线，找可协议区间并扩大共同价值（`v0.1-draft`）
 - **[bayesian-games](skills/game-theory-models/bayesian-games/SKILL.md)** — 贝叶斯博弈：不完全信息下的信念博弈。
 - **[bounded-rationality](skills/game-theory-models/bounded-rationality/SKILL.md)** — 有限理性与满意化：不求最优只求够好。
 - **[boxed-pigs](skills/game-theory-models/boxed-pigs/SKILL.md)** — 智猪博弈：小猪搭大猪便车。
@@ -442,7 +453,7 @@ skills/<category>/<name>/assets/       该 Skill 渲染时使用的模板
 - **[ultimatum-game](skills/game-theory-models/ultimatum-game/SKILL.md)** — 最后通牒博弈：宁可两败俱伤也要惩罚不公。
 - **[zero-sum-game](skills/game-theory-models/zero-sum-game/SKILL.md)** — 零和博弈：一方所得必为另一方所失。
 
-### 行为经济学与偏误（30）
+### 行为经济学与偏误（31）
 
 前景理论、启发式与系统偏差。
 
@@ -453,6 +464,7 @@ skills/<category>/<name>/assets/       该 Skill 渲染时使用的模板
 - **[availability-heuristic](skills/behavioral-biases/availability-heuristic/SKILL.md)** — 易得性启发：把容易想起、最近看到或生动极端的案例误当成更常见、更可能。
 - **[commitment-consistency](skills/behavioral-biases/commitment-consistency/SKILL.md)** — 承诺与一致：小承诺如何升级为大顺从，或用公开承诺对抗现时偏差。
 - **[confirmation-bias](skills/behavioral-biases/confirmation-bias/SKILL.md)** — 确认性偏差：按已有信念筛选、记忆与解读证据，低估矛盾信息。
+- **[curse-of-knowledge](skills/behavioral-biases/curse-of-knowledge/SKILL.md)** — 知识的诅咒：知道之后难以想象不知道，导致讲解与文档失败（`v0.1-draft`）
 - **[decoy-effect](skills/behavioral-biases/decoy-effect/SKILL.md)** — 诱饵效应：不对称劣势的第三选项被加入，以操纵两选项间的份额。
 - **[default-effect](skills/behavioral-biases/default-effect/SKILL.md)** — 默认效应：预设选项（如器官捐赠、养老金、隐私勾选）左右大多数人的选择。
 - **[dunning-kruger](skills/behavioral-biases/dunning-kruger/SKILL.md)** — 邓宁-克鲁格效应：表现较差者常高估相对水平；用于校准能力自评。
@@ -512,7 +524,7 @@ skills/<category>/<name>/assets/       该 Skill 渲染时使用的模板
 - **[value-premium](skills/finance-investing-models/value-premium/SKILL.md)** — 价值溢价：低估值组合长期平均超额（含长回撤）。
 - **[yield-curve](skills/finance-investing-models/yield-curve/SKILL.md)** — 收益率曲线：用期限结构读预期、期限溢价与宏观含义。
 
-### 系统与经典效应（31）
+### 系统与经典效应（32）
 
 系统动力学与经典效应。
 
@@ -526,6 +538,7 @@ skills/<category>/<name>/assets/       该 Skill 渲染时使用的模板
 - **[entropy-increase](skills/systems-classic-effects/entropy-increase/SKILL.md)** — 熵增定律：孤立系统趋向无序；组织隐喻需划清边界。
 - **[feedback-loops](skills/systems-classic-effects/feedback-loops/SKILL.md)** — 反馈回路：增强回路与调节回路的极性与干预。
 - **[free-rider-effect](skills/systems-classic-effects/free-rider-effect/SKILL.md)** — 搭便车效应：享受集体收益却少付成本，公共品供给不足。
+- **[goodhart-law](skills/systems-classic-effects/goodhart-law/SKILL.md)** — 古德哈特定律：指标一旦成为目标并挂钩激励，就会被针对性优化而失真（`v0.1-draft`）
 - **[gray-rhino](skills/systems-classic-effects/gray-rhino/SKILL.md)** — 灰犀牛：高概率大冲击且已在视野内却仍被拖延。
 - **[halo-effect](skills/systems-classic-effects/halo-effect/SKILL.md)** — 光环效应：单一突出特质不当外推到整体评价。
 - **[hawthorne-effect](skills/systems-classic-effects/hawthorne-effect/SKILL.md)** — 霍桑效应：被观察本身改变行为，污染因果解释。

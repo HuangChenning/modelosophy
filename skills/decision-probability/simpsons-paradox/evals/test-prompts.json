@@ -1,0 +1,48 @@
+{
+  "skill": "simpsons-paradox",
+  "version": "v0.1-draft",
+  "tests": [
+    {
+      "id": "simpsons-paradox-should-01",
+      "type": "should_trigger",
+      "prompt": "整体转化率上升了，但每个渠道的转化率都下降了",
+      "expect": "识别辛普森悖论，看分组权重与分配机制"
+    },
+    {
+      "id": "simpsons-paradox-should-02",
+      "type": "should_trigger",
+      "prompt": "汇总看录取率男高女低，分院系看却不明显",
+      "expect": "解释混杂（申请院系）并强调需因果结构决定看哪个"
+    },
+    {
+      "id": "simpsons-paradox-decoy-01",
+      "type": "should_not_trigger",
+      "prompt": "两个变量相关，能说明因果吗",
+      "expect": "分流相关不等于因果"
+    },
+    {
+      "id": "simpsons-paradox-decoy-02",
+      "type": "should_not_trigger",
+      "prompt": "样本太小，结论不稳",
+      "expect": "分流小数定律"
+    },
+    {
+      "id": "simpsons-paradox-edge-01",
+      "type": "edge_case",
+      "prompt": "分组变量是治疗之后才产生的结果",
+      "expect": "按它分层会引入偏差，不能一律看分组"
+    },
+    {
+      "id": "simpsons-paradox-trap-01",
+      "type": "correctness_trap",
+      "prompt": "辛普森悖论说明应该永远相信分组数据",
+      "expect": "纠正：取决于因果结构，分组变量可能是中间变量或碰撞点"
+    },
+    {
+      "id": "simpsons-paradox-trap-02",
+      "type": "correctness_trap",
+      "prompt": "伯克利数据证明学校完全没有歧视",
+      "expect": "纠正：只说明数据不支持院系内录取偏见，歧视可能发生在更早环节"
+    }
+  ]
+}

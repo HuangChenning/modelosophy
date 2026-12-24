@@ -8,9 +8,9 @@ SWOT, first principles, MECE, compound thinking, second-order thinking — each 
 
 ## What's here now
 
-This repository is early. There are **394** executable Skills under `skills/<category>/` (category READMEs remain the per-domain index; `_templates` is not a skill).
+This repository is early. There are **407** executable Skills under `skills/<category>/` (category READMEs remain the per-domain index; `_templates` is not a skill).
 
-**384 of the 394 Skills have completed Socratic self-checks, test set creation (>=10 test prompts per skill covering 4 categories with >=2 correctness traps), `quick_validate.py` structure validation, and independent blind testing, and are `version: v1.0`. The other 10 were imported from [tjboudreaux/cc-thinking-skills](https://github.com/tjboudreaux/cc-thinking-skills) (MIT) and rewritten from primary sources; they are `v0.1-draft` with 7 eval cases each and have not been blind-tested.**
+**384 of the 407 Skills have completed Socratic self-checks, test set creation (>=10 test prompts per skill covering 4 categories with >=2 correctness traps), `quick_validate.py` structure validation, and independent blind testing, and are `version: v1.0`. The other 23 are `v0.1-draft` and have not been blind-tested: 10 were adapted from [tjboudreaux/cc-thinking-skills](https://github.com/tjboudreaux/cc-thinking-skills) (MIT), 13 were added after reviewing [mattnowdev/thinking-partner](https://github.com/mattnowdev/thinking-partner) (MIT) — 12 models plus the `thinking-partner` entry-point router — all rewritten from primary sources with 7–10 eval cases each.**
 
 Useful fields from an earlier “9-field card” draft (author, misuse, memory hook, …) may be absorbed into executable `SKILL.md` sections; cards are **not** the primary deliverable. Plan: [`ROADMAP.md`](ROADMAP.md). Repository-level history: [`CHANGELOG.md`](CHANGELOG.md).
 
@@ -19,20 +19,20 @@ Category snapshot (full per-skill blurbs: [Skill catalog](#skill-catalog)):
 | Category | Total | `v1.0` | `v0.x-draft` | Index |
 | --- | ---: | ---: | ---: | --- |
 | [Business / Org Intel](skills/business/README.md) | 6 | 6 | 0 | [index](#business-/-org-intel1) |
-| [Thinking Models](skills/thinking-models/README.md) | 28 | 25 | 3 | [index](#thinking-models28) |
-| [Cognitive Thinking Tools](skills/cognitive-thinking-tools/README.md) | 34 | 33 | 1 | [index](#cognitive-thinking-tools34) |
-| [Decision & Probability](skills/decision-probability/README.md) | 26 | 24 | 2 | [index](#decision--probability26) |
+| [Thinking Models](skills/thinking-models/README.md) | 32 | 25 | 7 | [index](#thinking-models32) |
+| [Cognitive Thinking Tools](skills/cognitive-thinking-tools/README.md) | 36 | 33 | 3 | [index](#cognitive-thinking-tools36) |
+| [Decision & Probability](skills/decision-probability/README.md) | 30 | 24 | 6 | [index](#decision--probability30) |
 | [Learning & Growth](skills/learning-growth/README.md) | 30 | 30 | 0 | [index](#learning--growth30) |
 | [Strategy & Competition](skills/strategy-competition/README.md) | 33 | 31 | 2 | [index](#strategy--competition33) |
 | [Efficiency & Execution](skills/efficiency-execution/README.md) | 31 | 31 | 0 | [index](#efficiency--execution31) |
 | [Systems & Complexity](skills/systems-complexity/README.md) | 24 | 23 | 1 | [index](#systems--complexity24) |
 | [Macroeconomic Theories](skills/econ-macro-theories/README.md) | 30 | 30 | 0 | [index](#macroeconomic-theories30) |
 | [Microeconomics & Markets](skills/econ-micro-markets/README.md) | 30 | 30 | 0 | [index](#microeconomics--markets30) |
-| [Game Theory & Strategy](skills/game-theory-models/README.md) | 31 | 31 | 0 | [index](#game-theory--strategy31) |
-| [Behavioral Biases](skills/behavioral-biases/README.md) | 30 | 30 | 0 | [index](#behavioral-biases30) |
+| [Game Theory & Strategy](skills/game-theory-models/README.md) | 32 | 31 | 1 | [index](#game-theory--strategy32) |
+| [Behavioral Biases](skills/behavioral-biases/README.md) | 31 | 30 | 1 | [index](#behavioral-biases31) |
 | [Finance & Investing](skills/finance-investing-models/README.md) | 30 | 30 | 0 | [index](#finance--investing30) |
-| [Systems & Classic Effects](skills/systems-classic-effects/README.md) | 31 | 30 | 1 | [index](#systems--classic-effects31) |
-| **Total** | **394** | **384** | **10** | |
+| [Systems & Classic Effects](skills/systems-classic-effects/README.md) | 32 | 30 | 2 | [index](#systems--classic-effects32) |
+| **Total** | **407** | **384** | **23** | |
 
 Skills formerly under Thinking Models have been moved into domain categories in batches (including **25** this round into cognitive / decision / learning / strategy / efficiency / complexity); they are listed only under the new categories.
 
@@ -71,9 +71,9 @@ Skills that render an HTML report follow the shared visual spec in [`DESIGN.md`]
 
 ## Limitations
 
-The library is still early — **394** executable models across categories (`business/` 6 + `thinking-models/` 28 + the other 12 categories 360, the last of which just reached its ~30/category roster target). Known gaps, stated plainly:
+The library is still early — **407** executable models across categories (`business/` 6 + `thinking-models/` 32 + the other 12 categories 369, the last of which just reached its ~30/category roster target). Known gaps, stated plainly:
 
-- **384 of 394 are `v1.0`; 10 are `v0.1-draft`.** The 384 `v1.0` Skills have completed eval set expansion (>=10 test prompts per skill covering should_trigger, should_not_trigger, edge_case, and >=2 correctness traps), Socratic self-checks, and structure validation.
+- **384 of 407 are `v1.0`; 23 are `v0.1-draft`.** The 384 `v1.0` Skills have completed eval set expansion (>=10 test prompts per skill covering should_trigger, should_not_trigger, edge_case, and >=2 correctness traps), Socratic self-checks, and structure validation.
 - **All 384 `v1.0` Skills average 10+ eval cases covering 4 types.** Every such skill includes should_trigger, should_not_trigger, edge_case, and >=2 correctness traps. A benchmark run across 3,737 test prompts (predating the most recent 7-skill addition; not yet re-run) achieved a 99.65% overall pass rate. Note: evals verify triggering and routing precision, not factual accuracy.
 - **`v1.0` is not a content-accuracy guarantee.** A 2026-08-19 content audit (three rounds) read all 350 `SKILL.md` files that existed at the time for factual/logical correctness — full coverage of that snapshot, not sampling — and fixed 50 real issues found on both sides of the version line: mojibake'd formula subscripts, misremembered experiment/citation details, a naming clash between two same-named formulas, self-contradictions between a skill's own steps and its stated boundaries, an unresolved theory conflict between two strategy skills, and — in the `v1.0` set specifically — a router skill (`munger-misjudgment`) whose lookup table pointed at five wrong or missing targets. The underlying lesson stands regardless: blind testing checks triggering, not facts, and neither draft nor `v1.0` status should be read as "fact-checked." See [`ROADMAP.md`](ROADMAP.md) for the full audit trail.
 
@@ -93,11 +93,13 @@ Org / IT intelligence and business research.
 
 - **[org-it-intel-report](skills/business/org-it-intel-report/SKILL.md)** — Org / IT intelligence report: McKinsey-style org overview plus IT investment & procurement (vendor-neutral).
 
-### Thinking Models（28）
+### Thinking Models（32）
 
 General reasoning, leadership, communication (domain-specific items moved out).
 
 - **[abductive-reasoning](skills/thinking-models/abductive-reasoning/SKILL.md)** — Abductive reasoning: from a surprising observation, generate and pick the best current explanation (IBE), marking what still needs testing.
+- **[bright-spots](skills/thinking-models/bright-spots/SKILL.md)** — Bright spots / positive deviance: study cases already doing better under the same constraints. (`v0.1-draft`)
+- **[chesterton-fence](skills/thinking-models/chesterton-fence/SKILL.md)** — Chesterton's fence: understand why something exists before removing it. (`v0.1-draft`)
 - **[circle-of-competence](skills/thinking-models/circle-of-competence/SKILL.md)** — Circle of competence: know the boundary of what you can judge; act inside, learn or abstain outside. (`v0.1-draft`, adapted import)
 - **[contrarian-and-right](skills/thinking-models/contrarian-and-right/SKILL.md)** — Contrarian and right: test unconventional views—outsized insight needs both divergence from consensus and falsifiable correctness.
 - **[counterfactual-thinking](skills/thinking-models/counterfactual-thinking/SKILL.md)** — Counterfactual thinking: handle “if only…” mental simulations; separate upward/downward counterfactuals and controllable causes.
@@ -108,6 +110,7 @@ General reasoning, leadership, communication (domain-specific items moved out).
 - **[five-w-one-h](skills/thinking-models/five-w-one-h/SKILL.md)** — 5W1H: nail Who/What/When/Where/Why/How slots for an event, need, or task.
 - **[fogg-behavior-model](skills/thinking-models/fogg-behavior-model/SKILL.md)** — Fogg behavior model (B=MAP): diagnose why a behavior happens or fails via Motivation×Ability×Prompt.
 - **[gaslighting](skills/thinking-models/gaslighting/SKILL.md)** — Gaslighting: spot manipulation that denies someone’s perception/memory to seize definition of reality.
+- **[hanlons-razor](skills/thinking-models/hanlons-razor/SKILL.md)** — Hanlon's razor: prefer error and incentives over malice, until evidence says otherwise. (`v0.1-draft`)
 - **[hook-model](skills/thinking-models/hook-model/SKILL.md)** — Hook Model: design habit loops as Trigger→Action→Variable Reward→Investment.
 - **[implicit-premises](skills/thinking-models/implicit-premises/SKILL.md)** — Implicit premises: surface unstated premises that carry an argument, then classify and test them.
 - **[johari-window](skills/thinking-models/johari-window/SKILL.md)** — Johari window: expand the open quadrant via feedback and disclosure to reduce blind spots.
@@ -124,9 +127,10 @@ General reasoning, leadership, communication (domain-specific items moved out).
 - **[socratic-questioning](skills/thinking-models/socratic-questioning/SKILL.md)** — Socratic questioning: test a claim by elenchus—questions that surface contradictions—not by assertion.
 - **[spiral-of-silence](skills/thinking-models/spiral-of-silence/SKILL.md)** — Spiral of silence: fear of isolation → misread climate → minority silence → louder majority.
 - **[ten-ten-ten](skills/thinking-models/ten-ten-ten/SKILL.md)** — 10/10/10: pull decisions out of hot emotion by checking ~10 minutes / 10 months / 10 years.
+- **[thinking-partner](skills/thinking-models/thinking-partner/SKILL.md)** — Thinking partner (entry point): clarify, read the user's thinking state, route to 2-3 models and apply them one question at a time. (`v0.1-draft`)
 - **[via-negativa](skills/thinking-models/via-negativa/SKILL.md)** — Via negativa: ask what to remove before adding; guard load-bearing controls with a Chesterton's-fence check. (`v0.1-draft`, adapted import)
 
-### Cognitive Thinking Tools（34）
+### Cognitive Thinking Tools（36）
 
 First principles, structured decomposition, critical thinking tools.
 
@@ -136,6 +140,7 @@ First principles, structured decomposition, critical thinking tools.
 - **[bab](skills/cognitive-thinking-tools/bab/SKILL.md)** — BAB: Before–After–Bridge — a positive-vision sales copy structure (≠ pas's fear-driven agitation).
 - **[backward-goal](skills/cognitive-thinking-tools/backward-goal/SKILL.md)** — Backward goal: define a verifiable end state, then plan prerequisites back to today.
 - **[concept-map](skills/cognitive-thinking-tools/concept-map/SKILL.md)** — Concept map: proposition networks with linking words.
+- **[correlation-vs-causation](skills/cognitive-thinking-tools/correlation-vs-causation/SKILL.md)** — Correlation vs causation: rule out reverse causality, confounding, selection and chance before claiming an effect. (`v0.1-draft`)
 - **[critical-thinking](skills/cognitive-thinking-tools/critical-thinking/SKILL.md)** — Critical thinking: Facione Delphi skills (interpretation, analysis, evaluation, inference, explanation, self-regulation).
 - **[cross-validation-thinking](skills/cognitive-thinking-tools/cross-validation-thinking/SKILL.md)** — Cross-validation thinking: corroborate claims via independent evidence paths (≠ ML k-fold).
 - **[decision-matrix](skills/cognitive-thinking-tools/decision-matrix/SKILL.md)** — Decision matrix: multi-criteria weighted scoring with sensitivity (probability trees → decision-probability).
@@ -143,6 +148,7 @@ First principles, structured decomposition, critical thinking tools.
 - **[fab](skills/cognitive-thinking-tools/fab/SKILL.md)** — FAB: Feature–Advantage–Benefit structure for explaining a product/feature's value.
 - **[first-principles](skills/cognitive-thinking-tools/first-principles/SKILL.md)** — First principles: strip a claim to hard facts/constraints, then rebuild upward without analogy crutches.
 - **[five-whys](skills/cognitive-thinking-tools/five-whys/SKILL.md)** — Five Whys: drill a causal chain to an actionable root cause.
+- **[force-field-analysis](skills/cognitive-thinking-tools/force-field-analysis/SKILL.md)** — Force field analysis: list driving and restraining forces; weaken restraints before pushing harder. (`v0.1-draft`)
 - **[golden-circle](skills/cognitive-thinking-tools/golden-circle/SKILL.md)** — Golden Circle: structure narrative as WHY→HOW→WHAT (purpose before product).
 - **[hypothesis-testing](skills/cognitive-thinking-tools/hypothesis-testing/SKILL.md)** — Hypothesis testing: state falsifiable claims and design contrasting evidence.
 - **[inversion](skills/cognitive-thinking-tools/inversion/SKILL.md)** — Inversion: work backward from failure—“how could this go wrong?”—then avoid those paths.
@@ -165,7 +171,7 @@ First principles, structured decomposition, critical thinking tools.
 - **[thought-experiment](skills/cognitive-thinking-tools/thought-experiment/SKILL.md)** — Thought experiment: probe principles in counterfactual setups with explicit limits.
 - **[triz](skills/cognitive-thinking-tools/triz/SKILL.md)** — TRIZ: frame design contradictions and seek non-compromise inventive moves.
 
-### Decision & Probability（26）
+### Decision & Probability（30）
 
 Expected value, decision trees, Bayesian updating, Monte Carlo, journals/AAR, and other decisions under uncertainty (M2 + M2b batches included).
 
@@ -190,10 +196,14 @@ Expected value, decision trees, Bayesian updating, Monte Carlo, journals/AAR, an
 - **[probability-thinking](skills/decision-probability/probability-thinking/SKILL.md)** — Probability thinking: define events and speak in probabilities.
 - **[rapid-experimentation](skills/decision-probability/rapid-experimentation/SKILL.md)** — Rapid experimentation: short falsifiable loops with kill criteria.
 - **[red-team](skills/decision-probability/red-team/SKILL.md)** — Red team: structured independent attack on a plan.
+- **[regression-to-the-mean](skills/decision-probability/regression-to-the-mean/SKILL.md)** — Regression to the mean: extreme outcomes drift back on their own; don't credit the intervention. (`v0.1-draft`)
+- **[regret-minimization](skills/decision-probability/regret-minimization/SKILL.md)** — Regret minimization: the Bezos 'look back at 80' heuristic versus Savage's minimax regret. (`v0.1-draft`)
+- **[resulting-fallacy](skills/decision-probability/resulting-fallacy/SKILL.md)** — Resulting: judge decision quality separately from outcome luck. (`v0.1-draft`)
 - **[reversible-irreversible](skills/decision-probability/reversible-irreversible/SKILL.md)** — Reversible vs irreversible decisions: match process weight to undo cost.
 - **[risk-premium](skills/decision-probability/risk-premium/SKILL.md)** — Risk premium: extra required return above a risk-free baseline.
 - **[scenario-planning](skills/decision-probability/scenario-planning/SKILL.md)** — Scenario planning: few divergent futures for robust options and signals.
 - **[sensitivity-analysis](skills/decision-probability/sensitivity-analysis/SKILL.md)** — Sensitivity analysis: find flip assumptions and robust regions.
+- **[simpsons-paradox](skills/decision-probability/simpsons-paradox/SKILL.md)** — Simpson's paradox: when subgroup and aggregate results flip, use causal structure to pick which to trust. (`v0.1-draft`)
 - **[threshold-effect](skills/decision-probability/threshold-effect/SKILL.md)** — Threshold effect: dose/rule cutoffs (≠ tipping-point phase change).
 
 ### Learning & Growth（30）
@@ -401,12 +411,13 @@ Microeconomics and market mechanisms.
 - **[transaction-costs-coase](skills/econ-micro-markets/transaction-costs-coase/SKILL.md)** — Transaction costs & Coase: with clear rights and low enough costs, parties can bargain externalities; else institutions matter.
 - **[veblen-effect](skills/econ-micro-markets/veblen-effect/SKILL.md)** — Veblen effect: higher price raises demand via status/conspicuous signaling.
 
-### Game Theory & Strategy（31）
+### Game Theory & Strategy（32）
 
 Game theory and strategy models.
 
 - **[auction-theory](skills/game-theory-models/auction-theory/SKILL.md)** — Auction theory: how rules shape bidding strategy and revenue.
 - **[backward-induction](skills/game-theory-models/backward-induction/SKILL.md)** — Backward induction: solve from the last move backward to today’s best action.
+- **[batna](skills/game-theory-models/batna/SKILL.md)** — BATNA: anchor your floor on the best alternative to a deal, find the ZOPA, and expand joint value. (`v0.1-draft`)
 - **[bayesian-games](skills/game-theory-models/bayesian-games/SKILL.md)** — Bayesian games: strategic play under incomplete information and beliefs.
 - **[bounded-rationality](skills/game-theory-models/bounded-rationality/SKILL.md)** — Bounded rationality & satisficing: seek “good enough,” not global optima.
 - **[boxed-pigs](skills/game-theory-models/boxed-pigs/SKILL.md)** — Boxed pigs: the small pig free-rides while the big pig presses the lever.
@@ -437,7 +448,7 @@ Game theory and strategy models.
 - **[ultimatum-game](skills/game-theory-models/ultimatum-game/SKILL.md)** — Ultimatum game: responders may reject unfair splits even at a personal cost.
 - **[zero-sum-game](skills/game-theory-models/zero-sum-game/SKILL.md)** — Zero-sum game: one side’s gain equals the other’s loss.
 
-### Behavioral Biases（30）
+### Behavioral Biases（31）
 
 Prospect theory, heuristics, and systematic biases.
 
@@ -448,6 +459,7 @@ Prospect theory, heuristics, and systematic biases.
 - **[availability-heuristic](skills/behavioral-biases/availability-heuristic/SKILL.md)** — Availability heuristic: vivid/recent/easy-to-recall cases mistaken for higher base rates.
 - **[commitment-consistency](skills/behavioral-biases/commitment-consistency/SKILL.md)** — Commitment & consistency: small pledges escalate into larger compliance—or help lock better habits.
 - **[confirmation-bias](skills/behavioral-biases/confirmation-bias/SKILL.md)** — Confirmation bias: search, remember, and interpret evidence in ways that protect prior beliefs.
+- **[curse-of-knowledge](skills/behavioral-biases/curse-of-knowledge/SKILL.md)** — Curse of knowledge: once you know it, you can't imagine not knowing it; explanations and docs fail. (`v0.1-draft`)
 - **[decoy-effect](skills/behavioral-biases/decoy-effect/SKILL.md)** — Decoy effect: an asymmetrically dominated third option steers share between two real options.
 - **[default-effect](skills/behavioral-biases/default-effect/SKILL.md)** — Default effect: preset options (opt-in/out) heavily shape choices like donations or privacy.
 - **[dunning-kruger](skills/behavioral-biases/dunning-kruger/SKILL.md)** — Dunning–Kruger: low performers often overestimate relative ability; calibrate self-assessment.
@@ -507,7 +519,7 @@ Finance and investing models.
 - **[value-premium](skills/finance-investing-models/value-premium/SKILL.md)** — Value premium: cheaper valuation portfolios’ long-run average excess (with long drawdowns).
 - **[yield-curve](skills/finance-investing-models/yield-curve/SKILL.md)** — Yield curve: term structure as a read on expectations, term premium, and macro regime.
 
-### Systems & Classic Effects（31）
+### Systems & Classic Effects（32）
 
 System dynamics and classic effects.
 
@@ -521,6 +533,7 @@ System dynamics and classic effects.
 - **[entropy-increase](skills/systems-classic-effects/entropy-increase/SKILL.md)** — Entropy increase: isolated systems tend toward disorder; organizational metaphors need clear boundaries.
 - **[feedback-loops](skills/systems-classic-effects/feedback-loops/SKILL.md)** — Feedback loops: reinforcing vs balancing polarity and where to intervene.
 - **[free-rider-effect](skills/systems-classic-effects/free-rider-effect/SKILL.md)** — Free-rider effect: enjoy collective benefits while underpaying—public goods undersupply.
+- **[goodhart-law](skills/systems-classic-effects/goodhart-law/SKILL.md)** — Goodhart's law: a metric that becomes a target gets gamed and stops tracking the goal. (`v0.1-draft`)
 - **[gray-rhino](skills/systems-classic-effects/gray-rhino/SKILL.md)** — Gray rhino: high-probability, high-impact threats already in view but still deferred.
 - **[halo-effect](skills/systems-classic-effects/halo-effect/SKILL.md)** — Halo effect: one salient trait improperly generalizes to overall evaluation.
 - **[hawthorne-effect](skills/systems-classic-effects/hawthorne-effect/SKILL.md)** — Hawthorne effect: being observed itself changes behavior and contaminates causal claims.

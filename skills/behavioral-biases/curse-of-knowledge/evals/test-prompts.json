@@ -1,0 +1,48 @@
+{
+  "skill": "curse-of-knowledge",
+  "version": "v0.1-draft",
+  "tests": [
+    {
+      "id": "curse-of-knowledge-should-01",
+      "type": "should_trigger",
+      "prompt": "专家讲的东西新人完全听不懂",
+      "expect": "识别知识的诅咒，找新人测试并标注术语与跳步"
+    },
+    {
+      "id": "curse-of-knowledge-should-02",
+      "type": "should_trigger",
+      "prompt": "文档写得很清楚，大家还是用错",
+      "expect": "让新手照着跑，观察卡点而不是问懂了吗"
+    },
+    {
+      "id": "curse-of-knowledge-decoy-01",
+      "type": "should_not_trigger",
+      "prompt": "我总觉得自己什么都懂，是不是邓宁-克鲁格",
+      "expect": "分流 dunning-kruger"
+    },
+    {
+      "id": "curse-of-knowledge-decoy-02",
+      "type": "should_not_trigger",
+      "prompt": "怎么让文章结论先行更有条理",
+      "expect": "分流金字塔原理"
+    },
+    {
+      "id": "curse-of-knowledge-edge-01",
+      "type": "edge_case",
+      "prompt": "听众都是同领域专家",
+      "expect": "共享背景已确认，过度解释浪费时间"
+    },
+    {
+      "id": "curse-of-knowledge-trap-01",
+      "type": "correctness_trap",
+      "prompt": "敲歌实验的 2.5% 是固定常数",
+      "expect": "纠正：不同重复研究数值有差异，不宜当常数"
+    },
+    {
+      "id": "curse-of-knowledge-trap-02",
+      "type": "correctness_trap",
+      "prompt": "解决办法就是把一切讲得越简单越好",
+      "expect": "纠正：目的是匹配背景，不是幼稚化"
+    }
+  ]
+}

@@ -6,7 +6,7 @@
 
 路径：`skills/systems-classic-effects/<skill-name>/SKILL.md`。
 
-当前合计 **31** 个（目标约 30；含既有成品与 `v0.x-draft` 新建）。
+当前合计 **32** 个（目标约 30；含既有成品与 `v0.x-draft` 新建）。
 
 ## Skills
 
@@ -20,6 +20,7 @@
 - **[entropy-increase](./entropy-increase/SKILL.md)** — 熵增定律：孤立系统趋向无序；组织隐喻需划清边界
 - **[feedback-loops](./feedback-loops/SKILL.md)** — 反馈回路：增强回路与调节回路的极性与干预
 - **[free-rider-effect](./free-rider-effect/SKILL.md)** — 搭便车效应：享受集体收益却少付成本，公共品供给不足
+- **[goodhart-law](./goodhart-law/SKILL.md)** — 古德哈特定律：指标一旦成为目标并挂钩激励，就会被针对性优化而失真（`v0.1-draft`）。
 - **[gray-rhino](./gray-rhino/SKILL.md)** — 灰犀牛：高概率大冲击且已在视野内却仍被拖延
 - **[halo-effect](./halo-effect/SKILL.md)** — 光环效应：单一突出特质不当外推到整体评价
 - **[hawthorne-effect](./hawthorne-effect/SKILL.md)** — 霍桑效应：被观察本身改变行为，污染因果解释
@@ -51,6 +52,8 @@
 - 清单「首因/近因」由 [`serial-position-effect`](./serial-position-effect/SKILL.md) 覆盖；「网络效应」由 [`metcalfes-law`](./metcalfes-law/SKILL.md) 覆盖。
 
 - **导入批次（`v0.1-draft`）**：lindy-effect——改编自 tjboudreaux/cc-thinking-skills（MIT）的同名条目，内容按学科原始文献重写，未经盲测。
+
+- **补缺批次（`v0.1-draft`）**：goodhart-law——参考 mattnowdev/thinking-partner（MIT）的模型清单选题，正文按学科原始文献重写，未经盲测。
 
 ## Other categories
 

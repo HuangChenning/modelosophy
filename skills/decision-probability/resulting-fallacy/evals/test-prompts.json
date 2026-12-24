@@ -1,0 +1,48 @@
+{
+  "skill": "resulting-fallacy",
+  "version": "v0.1-draft",
+  "tests": [
+    {
+      "id": "resulting-fallacy-should-01",
+      "type": "should_trigger",
+      "prompt": "项目失败了，是不是当初决策就错了",
+      "expect": "区分过程与结果，还原当时信息，估运气占比"
+    },
+    {
+      "id": "resulting-fallacy-should-02",
+      "type": "should_trigger",
+      "prompt": "复盘时大家总被结果带着走，怎么办",
+      "expect": "用四象限和决策日志，避免结果导向"
+    },
+    {
+      "id": "resulting-fallacy-decoy-01",
+      "type": "should_not_trigger",
+      "prompt": "同一类决策我们做了 500 次，结果分布怎么用",
+      "expect": "大样本重复决策，结果本身是证据，走贝叶斯更新"
+    },
+    {
+      "id": "resulting-fallacy-decoy-02",
+      "type": "should_not_trigger",
+      "prompt": "帮我做一次行动后复盘",
+      "expect": "分流 after-action-review"
+    },
+    {
+      "id": "resulting-fallacy-edge-01",
+      "type": "edge_case",
+      "prompt": "运气占比很低的技能任务，结果很差",
+      "expect": "结果能较好反映能力，不能一概归因运气"
+    },
+    {
+      "id": "resulting-fallacy-trap-01",
+      "type": "correctness_trap",
+      "prompt": "失败了就说是运气不好，决策没问题",
+      "expect": "纠正：必须有客观过程标准，不能事后自我辩护"
+    },
+    {
+      "id": "resulting-fallacy-trap-02",
+      "type": "correctness_trap",
+      "prompt": "2015 年超级碗那次传球已被证明是错误决策",
+      "expect": "纠正：该案例有争议，输球不等于决策错误，需独立概率分析"
+    }
+  ]
+}
