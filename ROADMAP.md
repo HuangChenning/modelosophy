@@ -2,6 +2,35 @@
 
 记录项目当前进展：哪些工作已经完整交付，哪些还在待办队列。按主题分组，而不是按时间顺序。
 
+## 已完成（草稿阶段）：改编导入 cc-thinking-skills 的 10 个思维模型（2026-12-24）—— 待盲测
+
+来源：[tjboudreaux/cc-thinking-skills](https://github.com/tjboudreaux/cc-thinking-skills)（MIT；见 `THIRD_PARTY_NOTICES.md`）。对比后只导入本库没有的概念，按学科原始文献重写为中文，补齐「例证 / 常见误用 / 相关模型」，新建 **10** 个，全库 **384 → 394**，其中 `v1.0` 仍是 384，**这 10 个是 `v0.1-draft`**。
+
+| Skill | 分类 | 主要来源 |
+| --- | --- | --- |
+| `cynefin` | systems-complexity | Snowden & Kurtz 2003；Snowden & Boone 2007 |
+| `circle-of-competence` | thinking-models | Buffett 1996 致股东信；Munger |
+| `map-territory` | thinking-models | Korzybski 1931/1933 |
+| `via-negativa` | thinking-models | Taleb 2012；Adams 等 2021 Nature |
+| `effectuation` | strategy-competition | Sarasvathy 2001 / 2008 |
+| `jobs-to-be-done` | strategy-competition | Christensen 等 2016；Ulwick；Moesta |
+| `kepner-tregoe` | decision-probability | Kepner & Tregoe 1965；Mill 求异法 |
+| `margin-of-safety` | decision-probability | Graham 1934/1949；Feynman 附录 F |
+| `lindy-effect` | systems-classic-effects | Goldman 1964；Mandelbrot 1982；Taleb 2012；Daepp 等 2015 |
+| `steel-manning` | cognitive-thinking-tools | Mill 1859；Rapoport 规则（Dennett 2013）；Kahneman & Klein 2009 |
+
+未导入：`model-router`、`model-combination`（面向其自身 Skill 集合的路由元技能，在本库无对象）、`scientific-method`（与已有 `hypothesis-testing` 重叠），以及 15 个与本库已有 Skill 同概念的条目。
+
+苏格拉底式自检的发现（已在正文中修正）：
+
+- `circle-of-competence`：该外部条目把概念改写成了“AI 回答的事实依据检查”，偏离 Buffett/Munger 的原意；本库回归原始含义，把 AI 用法降为“延伸应用”并标注。
+- `margin-of-safety`：外部条目的“1.2×–3×”缓冲带没有可靠来源，未采用，改为用同类历史误差分布定缓冲，并补上 Feynman 对“把观察到的偏离当作余量”的批评。
+- `lindy-effect`：补上 Daepp 等 2015 的反例（公司死亡率与年龄近似无关），并明确“锁定而非质量”会让存活失去信息量。
+- `steel-manning`：补上“重建的最强版本可能并非对方主张”的局限，要求让对方确认。
+- `jobs-to-be-done`：说明不同流派对 “job” 的定义不一致，且奶昔案例属说明性叙述而非已验证实验。
+
+待办：这 10 个需走“≥10 条 evals + 独立 sub-agent 盲测 + 事实核查”才能升 `v1.0`；目前各只有 7 条自写用例，**从未被独立盲测**。例证中的具体数字（Greenland / Africa 面积比、Wells Fargo 账户数、奶昔 40%、Choosing Wisely 起始年份等）凭公开资料写成，升版前应逐条核对出处。
+
 ## 已完成：蒸馏 2 个高价值 Skill (ITR / SCQA) 补齐华为三大主流程与叙事开场（2026-08-23）—— 事后发现并修正 1 处重复
 
 通过 `search_web` 检索权威资料，蒸馏并交付 2 个高价值 Skill：

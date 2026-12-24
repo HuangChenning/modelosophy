@@ -1,0 +1,48 @@
+{
+  "skill": "lindy-effect",
+  "version": "v0.1-draft",
+  "tests": [
+    {
+      "id": "lindy-effect-should-01",
+      "type": "should_trigger",
+      "prompt": "学 SQL 还是追最新的数据库，哪个更值得长期投入",
+      "expect": "按林迪先验给出默认，并做范式漂移检查与举证责任"
+    },
+    {
+      "id": "lindy-effect-should-02",
+      "type": "should_trigger",
+      "prompt": "为什么经典著作能流传这么久，这对选书有什么启示",
+      "expect": "解释存活的信息量与重尾分布条件"
+    },
+    {
+      "id": "lindy-effect-decoy-01",
+      "type": "should_not_trigger",
+      "prompt": "这家公司已经有 80 年历史了，肯定很稳",
+      "expect": "公司是易腐对象，不适用，指出死亡率与年龄近似无关的反例"
+    },
+    {
+      "id": "lindy-effect-decoy-02",
+      "type": "should_not_trigger",
+      "prompt": "新产品上线后怎么测留存",
+      "expect": "与林迪无关，不应触发"
+    },
+    {
+      "id": "lindy-effect-edge-01",
+      "type": "edge_case",
+      "prompt": "某老技术靠生态锁定存活了 30 年，要不要继续选",
+      "expect": "区分锁定与质量，参考路径依赖/锁定效应"
+    },
+    {
+      "id": "lindy-effect-trap-01",
+      "type": "correctness_trap",
+      "prompt": "林迪效应说越老越好，所以不要用新技术",
+      "expect": "纠正：林迪预测继续存活，不是对新需求最匹配，新方案可通过举证"
+    },
+    {
+      "id": "lindy-effect-trap-02",
+      "type": "correctness_trap",
+      "prompt": "人活得越久剩余寿命也越长，这就是林迪效应",
+      "expect": "纠正：人有自然老化，不符合林迪的前提"
+    }
+  ]
+}

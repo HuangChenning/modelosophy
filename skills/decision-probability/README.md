@@ -6,7 +6,7 @@
 
 路径：`skills/decision-probability/<skill-name>/SKILL.md`。
 
-当前合计 **24** 个（迁入种子 2 + M2 首批 11 + **M2b 第二批 11**，新建均为 `v0.x-draft`；名录其余条目见 ROADMAP）。
+当前合计 **26** 个（迁入种子 2 + M2 首批 11 + **M2b 第二批 11**，新建均为 `v0.x-draft`；名录其余条目见 ROADMAP）。
 
 ## Skills
 
@@ -19,7 +19,9 @@
 - **[expected-utility](./expected-utility/SKILL.md)** — 期望效用：金额非线性/破产约束下用 EU 而非只报 EV（`v0.x-draft`）。
 - **[expected-value](./expected-value/SKILL.md)** — 期望值：把不确定结果量化为概率加权平均 EV=Σp·x，用于赌局、保险与公平分配直觉。
 - **[grey-thinking](./grey-thinking/SKILL.md)** — 灰度认知：用可修订置信度替代非黑即白（`v0.x-draft`）。
+- **[kepner-tregoe](./kepner-tregoe/SKILL.md)** — Kepner-Tregoe：IS/IS-NOT 差异找因 + MUST/WANT 决策分析（`v0.1-draft`，改编导入）。
 - **[loss-function](./loss-function/SKILL.md)** — 损失函数：非对称错误代价下的行动/阈值（`v0.x-draft`）。
+- **[margin-of-safety](./margin-of-safety/SKILL.md)** — 安全边际：按误差分布与越界代价在估计与承诺间留缓冲（`v0.1-draft`，改编导入）。
 - **[monte-carlo](./monte-carlo/SKILL.md)** — 蒙特卡洛：对不确定输入抽样得结果分布（`v0.x-draft`）。
 - **[mvp](./mvp/SKILL.md)** — MVP：以最小投入获得针对危险假设的学习信号（`v0.x-draft`）。
 - **[ooda-loop](./ooda-loop/SKILL.md)** — OODA：观察—定向—决策—行动的对抗节奏闭环（`v0.x-draft`）。
@@ -44,6 +46,8 @@
 - **M2b 第二批**（`v0.x-draft`）：monte-carlo / decision-journal / after-action-review / rapid-experimentation / probability-thinking / sensitivity-analysis / asymmetric-payoff / threshold-effect / loss-function / risk-premium / oz-principle。
 - **已有@他类（本类不复制）**：凯利 → `finance-investing-models/kelly-criterion`；沉没成本 → `behavioral-biases/sunk-cost`；机会成本 → `econ-micro-markets/opportunity-cost`；满意化 → `game-theory-models/bounded-rationality`；临界质量 → `systems-complexity/tipping-point`；杠铃/反脆弱 → `learning-growth/antifragility`。
 - 新建条目标 `v0.x-draft`；迁入项保留原 version。名录其余缺口见 ROADMAP。
+
+- **导入批次（`v0.1-draft`）**：kepner-tregoe / margin-of-safety——改编自 tjboudreaux/cc-thinking-skills（MIT）的同名条目，内容按学科原始文献重写，未经盲测。
 
 ## Other categories
 

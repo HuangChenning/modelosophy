@@ -12,6 +12,10 @@
 
 ## [Unreleased]
 
+### Added
+
+- 改编导入 10 个思维模型 Skill（均 `v0.1-draft`，各 7 条 evals，**未盲测**；仓库规模 **384 → 394**，其中 `v1.0` 仍为 384）：`cynefin`（systems-complexity）、`circle-of-competence` / `map-territory` / `via-negativa`（thinking-models）、`effectuation` / `jobs-to-be-done`（strategy-competition）、`kepner-tregoe` / `margin-of-safety`（decision-probability）、`lindy-effect`（systems-classic-effects）、`steel-manning`（cognitive-thinking-tools）。选题来自 [tjboudreaux/cc-thinking-skills](https://github.com/tjboudreaux/cc-thinking-skills)（MIT，见 [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md)），正文按学科原始文献重写为中文；该仓库的 `model-router` / `model-combination` / `scientific-method` 及 15 个与本库重叠的条目未导入。
+
 ### Fixed
 
 - 删除 2026-08-23 误建的重复 Skill `thinking-models/pyramid-principle`、`thinking-models/scqa-framework`（与已有的 `cognitive-thinking-tools/pyramid-principle`、`cognitive-thinking-tools/scqa` 重复，后者更完整），全库 Skill 规模 **379 → 377**。

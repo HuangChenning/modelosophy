@@ -1,0 +1,48 @@
+{
+  "skill": "map-territory",
+  "version": "v0.1-draft",
+  "tests": [
+    {
+      "id": "map-territory-should-01",
+      "type": "should_trigger",
+      "prompt": "报表全绿，但客户一直在流失，怎么回事",
+      "expect": "核对指标省略了什么，设计不依赖同一指标的疆域检验"
+    },
+    {
+      "id": "map-territory-should-02",
+      "type": "should_trigger",
+      "prompt": "我们是不是在优化数字而不是真正的目标",
+      "expect": "指出 Goodhart 式地图/疆域错位并给出检验方法"
+    },
+    {
+      "id": "map-territory-decoy-01",
+      "type": "should_not_trigger",
+      "prompt": "帮我把这份架构文档改得更清晰",
+      "expect": "地图本身就是编辑对象，不应触发"
+    },
+    {
+      "id": "map-territory-decoy-02",
+      "type": "should_not_trigger",
+      "prompt": "从数据到结论我的推理是不是跳得太快",
+      "expect": "分流推理阶梯"
+    },
+    {
+      "id": "map-territory-edge-01",
+      "type": "edge_case",
+      "prompt": "无法直接观察现实，只能看多份报告",
+      "expect": "用多个独立地图交叉验证，不是无视地图"
+    },
+    {
+      "id": "map-territory-trap-01",
+      "type": "correctness_trap",
+      "prompt": "地图不是疆域，所以所有模型都没用",
+      "expect": "纠正：关键是知道模型适用边界，不是否定模型"
+    },
+    {
+      "id": "map-territory-trap-02",
+      "type": "correctness_trap",
+      "prompt": "我亲眼看到的就是疆域本身",
+      "expect": "纠正：个人感知也是表征，需多来源验证"
+    }
+  ]
+}

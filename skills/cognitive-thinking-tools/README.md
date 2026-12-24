@@ -6,7 +6,7 @@
 
 路径：`skills/cognitive-thinking-tools/<skill-name>/SKILL.md`。
 
-当前合计 **33** 个（迁入种子 8 + M1 新建 9 + 第七类剩余补齐 11 + 补充新建 5，均为可执行 Skill；名录条目见 ROADMAP，二阶思维/SWOT 等仍为已有@他类不重复建）。
+当前合计 **34** 个（迁入种子 8 + M1 新建 9 + 第七类剩余补齐 11 + 补充新建 5，均为可执行 Skill；名录条目见 ROADMAP，二阶思维/SWOT 等仍为已有@他类不重复建）。
 
 ## Skills
 
@@ -38,6 +38,7 @@
 - **[scqa](./scqa/SKILL.md)** — SCQA：情境–冲突–问题–答案的沟通开场与问题定义（`v0.x-draft`）。
 - **[six-thinking-hats](./six-thinking-hats/SKILL.md)** — 六顶思考帽：分时处理事实/感受/利益/风险/创意，蓝帽主持过程。
 - **[star-method](./star-method/SKILL.md)** — STAR：情境–任务–行动–结果的行为经历叙事（`v0.x-draft`）。
+- **[steel-manning](./steel-manning/SKILL.md)** — 钢人论证：先重建对方最强版本，再检验并决定是否更新立场（`v0.1-draft`，改编导入）。
 - **[storybrand-sb7](./storybrand-sb7/SKILL.md)** — StoryBrand SB7：客户为主角、品牌为向导的七段品牌叙事骨架。
 - **[structured-thinking](./structured-thinking/SKILL.md)** — 结构化思维：问题定义→拆解→分析→综合的总流程编排（`v0.x-draft`）。
 - **[theory-of-constraints](./theory-of-constraints/SKILL.md)** — TOC 约束理论：识别并聚焦系统吞吐瓶颈的五步法（`v0.x-draft`）。
@@ -53,6 +54,8 @@
 - **第七类剩余补齐**（`v0.x-draft`）：analogical-thinking / abstraction-ladder / cross-validation-thinking / backward-goal / thought-experiment / diamond-six-steps / octopus-diagram / concept-map / mind-map / decision-matrix / pros-cons-list。
 - **补充新建**（已于 2026-09-09 完成独立盲测与 QA 校验，升至 `v1.0`）：pas / fab / storybrand-sb7 / bab / aida —— 销售/产品说明/品牌叙事领域的结构，与 scqa/pyramid-principle 分流互补。
 - 新建条目标 `v0.x-draft`；迁入项保留原 version。名录中「已有@他类」（二阶思维、SWOT）不在本目录重复建。
+
+- **导入批次（`v0.1-draft`）**：steel-manning——改编自 tjboudreaux/cc-thinking-skills（MIT）的同名条目，内容按学科原始文献重写，未经盲测。
 
 ## Other categories
 

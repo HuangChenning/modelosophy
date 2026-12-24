@@ -6,13 +6,14 @@
 
 路径：`skills/systems-complexity/<skill-name>/SKILL.md`。
 
-当前合计 **23** 个（迁入种子 4 + M4 新建 7 + **M4b 新建 12**，新建均为 `v0.x-draft`）。
+当前合计 **24** 个（迁入种子 4 + M4 新建 7 + **M4b 新建 12**，新建均为 `v0.x-draft`）。
 
 ## Skills
 
 - **[causal-loop-diagram](./causal-loop-diagram/SKILL.md)** — 因果回路图：变量+极性连成增强/调节回路并标延迟（`v0.x-draft`）。
 - **[collective-intelligence](./collective-intelligence/SKILL.md)** — 集体智能：多样性、独立与聚合机制（`v0.x-draft`）。
 - **[complex-adaptive-systems](./complex-adaptive-systems/SKILL.md)** — 复杂适应系统：多样适应主体、局部规则与共同演化（`v0.x-draft`）。
+- **[cynefin](./cynefin/SKILL.md)** — Cynefin：先判因果域（清晰/繁杂/复杂/混乱/失序），再选行动顺序（`v0.1-draft`，改编导入）。
 - **[delay-feedback](./delay-feedback/SKILL.md)** — 延迟反馈：时滞如何造成过冲与振荡（`v0.x-draft`）。
 - **[dissipative-structures](./dissipative-structures/SKILL.md)** — 耗散结构：开放系统远离平衡时经涨落放大越过阈值形成新宏观有序，并靠持续耗散维持。
 - **[edge-of-chaos](./edge-of-chaos/SKILL.md)** — 混沌边缘：秩序与混乱之间的可进化工作点（`v0.x-draft`）。
@@ -42,6 +43,8 @@
 - **M4 新建**（`v0.x-draft`）：emergence / system-archetypes / causal-loop-diagram / stock-and-flow / complex-adaptive-systems / small-world-network / scale-free-network。
 - **M4b 新建**（`v0.x-draft`）：self-organization / power-law / normal-distribution / delay-feedback / fitness-landscape / edge-of-chaos / fractals / network-topology / collective-intelligence / multistability / homeostasis / requisite-variety。
 - 名录与第六类重复的路径依赖/锁定/网络效应/熵增/反馈等仍留在 `systems-classic-effects/`，本类只互链。
+
+- **导入批次（`v0.1-draft`）**：cynefin——改编自 tjboudreaux/cc-thinking-skills（MIT）的同名条目，内容按学科原始文献重写，未经盲测。
 
 ## Other categories
 
