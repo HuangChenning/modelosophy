@@ -5,6 +5,7 @@ description: >
 metadata:
   author: modelosophy
   version: v1.0
+  model_type: 正式模型
   source: Tobin；投资 q 理论；研究笔记 docs/books/econ-knowledge-skills/
 ---
 

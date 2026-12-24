@@ -10,6 +10,7 @@ metadata:
   author: modelosophy（蒸馏自 Lewin 1951《Field Theory in Social Science》、Lewin 1947 变革三阶段、
     Lewin 1943 食物习惯研究；对 Lewin 模型的批评参考 Burnes 2004）
   version: v0.1-draft
+  model_type: 启发法
   source: Lewin（1943, 1947, 1951）；Burnes（2004）《Kurt Lewin and the planned approach to change》
 ---
 

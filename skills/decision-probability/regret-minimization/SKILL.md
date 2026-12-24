@@ -12,6 +12,7 @@ metadata:
     Bell 1982 与 Loomes & Sugden 1982 的后悔理论、Gilovich & Medvec 1995《Psychological Review》、
     Gilbert & Wilson 对情感预测偏差的研究）
   version: v0.1-draft
+  model_type: 启发法
   source: Savage（1951）；Bell（1982）；Loomes & Sugden（1982）；Gilovich & Medvec（1995）
 ---
 

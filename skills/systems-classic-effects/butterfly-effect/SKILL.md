@@ -9,6 +9,7 @@ metadata:
   author: modelosophy（蒸馏自 Lorenz 混沌/敏感依赖 SDIC + 非线性动力系统预报视界
     + 《万物皆模型》蝴蝶效应卡片）
   version: v1.0
+  model_type: 正式模型
   source: docs/books/wanwu-jie-moxing/candidates/batch-7-A.md
 ---
 

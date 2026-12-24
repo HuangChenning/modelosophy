@@ -10,6 +10,7 @@ metadata:
   author: modelosophy（蒸馏自 Schrödinger《生命是什么》负熵表述 + Brillouin 信息/负熵
     + 开放系统热力学常识 + 《万物皆模型》反熵增卡片）
   version: v1.0
+  model_type: 启发法
   source: docs/books/wanwu-jie-moxing/candidates/batch-8-remaining-eight.md
 ---
 

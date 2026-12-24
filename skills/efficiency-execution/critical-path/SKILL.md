@@ -7,6 +7,7 @@ description: >
 metadata:
   author: modelosophy（蒸馏自 Critical Path Method 项目管理惯例）
   version: v1.0
+  model_type: 正式模型
   source: CPM / PERT 项目管理
 ---
 

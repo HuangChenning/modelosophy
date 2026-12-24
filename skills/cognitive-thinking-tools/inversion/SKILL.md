@@ -11,6 +11,7 @@ metadata:
   author: modelosophy（蒸馏自 Charlie Munger 对 inversion 的用法 + Carl Jacobi 启发法 + Klein 事前验尸
     + 《万物皆模型》100个思维模型卡片，cangjie-skill 阶段2产出）
   version: v1.0
+  model_type: 启发法
   source: docs/books/wanwu-jie-moxing/candidates/{framework,case,principle,counter-example}.md
 ---
 

@@ -9,6 +9,7 @@ metadata:
   author: modelosophy（蒸馏自论证分析 / 省略三段论 enthymeme + 批判性思维前提补全
     + 《万物皆模型》隐含前提卡片）
   version: v1.0
+  model_type: 启发法
   source: docs/books/wanwu-jie-moxing/candidates/batch-7-A.md
 ---
 

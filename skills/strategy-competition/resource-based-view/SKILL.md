@@ -7,6 +7,7 @@ description: >
 metadata:
   author: modelosophy（蒸馏自 Wernerfelt / Barney 等 RBV 文献，与 VRIO、核心能力分流）
   version: v1.0
+  model_type: 启发法
   source: Wernerfelt (1984); Barney (1991) 等 RBV；docs/books/strategy-competition-batch/
 ---
 

@@ -11,6 +11,7 @@ metadata:
   author: modelosophy（蒸馏自 Fermat–Pascal 点数问题、经典概率与期望值
     + 《万物皆模型》费马帕斯卡卡片）
   version: v1.0
+  model_type: 正式模型
   source: docs/books/wanwu-jie-moxing/candidates/batch-8-remaining-eight.md
 ---
 

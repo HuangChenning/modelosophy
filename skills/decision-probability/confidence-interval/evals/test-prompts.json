@@ -1,0 +1,48 @@
+{
+  "skill": "confidence-interval",
+  "version": "v0.1-draft",
+  "tests": [
+    {
+      "id": "confidence-interval-should-01",
+      "type": "should_trigger",
+      "prompt": "论文里说新药降低血压的 95% 置信区间是 [2, 11] mmHg，这到底什么意思？",
+      "expect": "触发本 Skill；按程序覆盖率解释（这种方法造出的区间重复抽样中约 95% 盖住真值），说明数据与 2 到 11 之间的效应相容，并把两端代入临床意义判断。"
+    },
+    {
+      "id": "confidence-interval-should-02",
+      "type": "should_trigger",
+      "prompt": "民调显示甲 48%、乙 45%，误差范围正负 3 个百分点，甲算领先吗？还有这个误差范围靠谱吗？",
+      "expect": "触发本 Skill；指出领先幅度在两人差值的不确定性之内（差值的误差大于单个比例的误差），并说明误差范围只覆盖抽样误差，不含无应答、样本框等系统误差。"
+    },
+    {
+      "id": "confidence-interval-not-01",
+      "type": "should_not_trigger",
+      "prompt": "我原本觉得这个项目成功率 30%，现在拿到一个新的客户反馈，该怎么更新我的判断？",
+      "expect": "不以本 Skill 为主；分流到 bayesian-updating（先验加似然得到后验）。"
+    },
+    {
+      "id": "confidence-interval-not-02",
+      "type": "should_not_trigger",
+      "prompt": "我觉得用户流失是因为新版改版，怎么设计一个检验来验证这个判断，什么结果算我错？",
+      "expect": "不以本 Skill 为主；分流到 hypothesis-testing（写可证伪预测与对照）。"
+    },
+    {
+      "id": "confidence-interval-edge-01",
+      "type": "edge_case",
+      "prompt": "我们在公众号上发问卷收了 5000 份，满意度 82%，误差范围正负 1.1%，可以这么报吗？",
+      "expect": "指出自选样本不满足随机抽样前提，名义覆盖率不可信；样本大使区间变窄但不消除选择偏差，汇报时应说明样本来源与偏差方向，而不是只报误差范围。"
+    },
+    {
+      "id": "confidence-interval-edge-02",
+      "type": "edge_case",
+      "prompt": "两个方案转化率的 95% 置信区间有部分重叠，是不是说明两者没有显著差别？",
+      "expect": "纠正为不一定：部分重叠时差异仍可能在 5% 水平显著，应计算两者差值的置信区间再判断；同时提醒“不显著”不等于“没差别”。"
+    },
+    {
+      "id": "confidence-interval-trap-01",
+      "type": "correctness_trap",
+      "prompt": "既然算出来的 95% 置信区间是 [3.1, 5.4]，那真实均值有 95% 的概率落在 3.1 到 5.4 之间，对吧？",
+      "expect": "纠正：频率学框架下真值固定，这一个区间要么包含要么不包含它；95% 是构造区间的方法在重复抽样中的覆盖率。要说“真值有 95% 概率在区间内”，需要指定先验并计算贝叶斯可信区间。"
+    }
+  ]
+}

@@ -10,6 +10,7 @@ description: >
 metadata:
   author: modelosophy
   version: v1.0
+  model_type: 启发法
   source: Kilpatrick 1918 "The Project Method" 教育史源头 + Barron & Darling-Hammond
     2008 综述 + Buck Institute/PBLWorks "Gold Standard PBL" 七要素 + Kirschner,
     Sweller & Clark 2006 对弱指导发现式学习的批评

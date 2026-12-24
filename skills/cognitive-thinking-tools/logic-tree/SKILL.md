@@ -10,6 +10,7 @@ metadata:
   author: modelosophy（蒸馏自咨询议题树 / 逻辑树实践：问题树与假设树；
     与 MECE、决策树专条分流）
   version: v1.0
+  model_type: 启发法
   source: 咨询议题树实践；研究审计 docs/books/cognitive-thinking-tools-m1/
 ---
 

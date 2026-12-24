@@ -11,6 +11,7 @@ metadata:
     environment and disease》、Pearl《The Book of Why》2018、Women's Health Initiative 对激素替代疗法
     的随机试验）
   version: v0.1-draft
+  model_type: 正式模型
   source: Hill（1965）；Pearl & Mackenzie（2018）；Rossouw 等（2002）JAMA
 ---
 

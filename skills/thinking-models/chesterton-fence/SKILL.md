@@ -10,6 +10,7 @@ metadata:
   author: modelosophy（蒸馏自 Chesterton 1929《The Thing》“The Drift from Domesticity”一章；
     Knight Capital 案例见 SEC 2013 调查令）
   version: v0.1-draft
+  model_type: 启发法
   source: Chesterton《The Thing》（1929）；SEC Release No. 70694（Knight Capital, 2013）
 ---
 

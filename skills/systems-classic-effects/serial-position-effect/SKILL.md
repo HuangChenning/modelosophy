@@ -9,6 +9,7 @@ metadata:
   author: modelosophy（蒸馏自自由回忆 primacy/recency 文献 + 印象形成延伸的限度
     + 《万物皆模型》系列位置效应卡片）
   version: v1.0
+  model_type: 实证发现
   source: docs/books/wanwu-jie-moxing/candidates/batch-7-C.md
 ---
 

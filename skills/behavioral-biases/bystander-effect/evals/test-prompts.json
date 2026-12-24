@@ -1,0 +1,48 @@
+{
+  "skill": "bystander-effect",
+  "version": "v0.1-draft",
+  "tests": [
+    {
+      "id": "bystander-effect-should-01",
+      "type": "should_trigger",
+      "prompt": "我们 200 人的运维大群里报了线上故障，半小时没人认领，每个人都以为别人在处理，这是什么现象，怎么改？",
+      "expect": "触发；识别为责任分散；按五步模型定位卡点（责任认定），建议点名到具体值班人、写清严重级别，并用首次响应时间验证。"
+    },
+    {
+      "id": "bystander-effect-should-02",
+      "type": "should_trigger",
+      "prompt": "地铁里有人突然晕倒，周围很多人，我该怎么求助才更可能有人帮忙？",
+      "expect": "触发；先自己确认情况并呼叫急救，再点名具体的人分配具体动作（你打 120、你去找 AED），把情境说清楚以消除多元无知。"
+    },
+    {
+      "id": "bystander-effect-not-01",
+      "type": "should_not_trigger",
+      "prompt": "小区共建花园，大家都等着别人出钱出力，自己坐享其成，怎么设计激励？",
+      "expect": "不触发本 Skill；这是公共品的激励结构问题，应走 free-rider-effect（或 public-goods）。"
+    },
+    {
+      "id": "bystander-effect-not-02",
+      "type": "should_not_trigger",
+      "prompt": "为什么看到餐厅门口排长队，我就更想进去吃？",
+      "expect": "不触发本 Skill；这是以他人行为作为质量信号的从众，应走 social-proof。"
+    },
+    {
+      "id": "bystander-effect-edge-01",
+      "type": "edge_case",
+      "prompt": "有研究说街头冲突里人越多越有人出手，这是不是说明旁观者效应是假的？",
+      "expect": "区分个人层面出手概率与群体层面至少一人出手的概率；Philpot 等 2020 的发现与个人概率下降可以同时成立；并说明危险情境下效应减弱（Fischer 等 2011），而非整体否定。"
+    },
+    {
+      "id": "bystander-effect-edge-02",
+      "type": "edge_case",
+      "prompt": "我们组只有 4 个人，每个人都有明确分工，但有个隐患大家都看到了却没人提，是旁观者效应吗？",
+      "expect": "谨慎；小团队、角色明确时责任分散通常较弱；应先排查是否怕被追责、不确定是否算问题、提出代价过高等原因，旁观者效应只是候选之一。"
+    },
+    {
+      "id": "bystander-effect-trap-01",
+      "type": "correctness_trap",
+      "prompt": "Kitty Genovese 案里 38 个邻居眼睁睁看着她被杀都没报警，这充分证明了人多就没人管吧？",
+      "expect": "纠正：38 人目睹并无人报警的叙事已被 Manning、Levine 与 Collins（2007）指出严重失实；旁观者效应的证据来自实验研究，且在危险的真实冲突中会减弱，不能用这个案例证明“人多就没人管”。"
+    }
+  ]
+}

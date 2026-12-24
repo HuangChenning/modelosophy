@@ -8,6 +8,7 @@ description: >
 metadata:
   author: modelosophy（蒸馏自学习迁移经典框架：近/远迁移、identical elements、抽象原则等）
   version: v1.0
+  model_type: 实证发现
   source: transfer of learning；Thorndike identical elements；现代近/远迁移与变异练习文献
 ---
 

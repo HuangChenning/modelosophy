@@ -9,6 +9,7 @@ metadata:
   author: modelosophy（蒸馏自 BJ Fogg Behavior Model / Tiny Habits
     + 《万物皆模型》福格行为卡片）
   version: v1.0
+  model_type: 启发法
   source: docs/books/wanwu-jie-moxing/candidates/batch-6-deferred-five.md
 ---
 

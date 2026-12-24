@@ -10,6 +10,7 @@ metadata:
   author: modelosophy（蒸馏自 Donald Miller《Building a StoryBrand》(2017) 及
     StoryBrand 组织工作坊、顾问机构应用实践）
   version: v1.0
+  model_type: 启发法
   source: Donald Miller《Building a StoryBrand》(2017)；Umbrex "StoryBrand SB7 Framework"；
     研究审计 docs/books/storybrand-sb7-framework/
 ---

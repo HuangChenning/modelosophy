@@ -7,6 +7,7 @@ description: >
 metadata:
   author: modelosophy（蒸馏自 Clayton Christensen 颠覆式创新理论及常见误用澄清）
   version: v1.0
+  model_type: 启发法
   source: Christensen Innovator's Dilemma / Solution；颠覆 vs 维持性创新区分
 ---
 

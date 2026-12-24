@@ -7,6 +7,7 @@ description: >
 metadata:
   author: modelosophy（蒸馏自 Peter Senge《第五项修炼》系统基模 + 系统动力学教学中的经典结构；非照抄卡片）
   version: v1.0
+  model_type: 启发法
   source: Senge system archetypes；系统动力学实践；研究审计 docs/books/systems-complexity-m4/
 ---
 

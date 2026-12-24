@@ -8,6 +8,7 @@ description: >
 metadata:
   author: modelosophy（蒸馏自 Langton / Kauffman / 复杂系统 “edge of chaos” 讨论；组织可操作化）
   version: v1.0
+  model_type: 启发法
   source: edge of chaos；研究审计 docs/books/systems-complexity-batch2/
 ---
 

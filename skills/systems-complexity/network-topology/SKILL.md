@@ -8,6 +8,7 @@ description: >
 metadata:
   author: modelosophy（蒸馏自网络科学基础度量：degree/clustering/path/centrality；作为专模入口）
   version: v1.0
+  model_type: 正式模型
   source: network science basics；研究审计 docs/books/systems-complexity-batch2/
 ---
 

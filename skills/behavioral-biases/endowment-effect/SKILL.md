@@ -7,6 +7,7 @@ description: >
 metadata:
   author: modelosophy（蒸馏自Thaler / Kahneman-Knetsch-Thaler 杯子实验等）
   version: v1.0
+  model_type: 实证发现
   source: docs/books/behavioral-biases/endowment-effect/
 ---
 

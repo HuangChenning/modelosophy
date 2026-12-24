@@ -13,6 +13,7 @@ metadata:
     结构参考 tjboudreaux/cc-thinking-skills（MIT）的 margin-of-safety 条目，但其“1.2×–3×”
     缓冲带没有可靠来源，本条未采用，改为用历史误差分布定缓冲）
   version: v0.1-draft
+  model_type: 启发法
   source: Graham《The Intelligent Investor》ch.20；Feynman, Appendix F to the Rogers Commission Report (1986)；Klarman《Margin of Safety》
 ---
 

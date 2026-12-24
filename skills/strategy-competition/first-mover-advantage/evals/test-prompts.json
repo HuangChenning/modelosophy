@@ -1,0 +1,48 @@
+{
+  "skill": "first-mover-advantage",
+  "version": "v0.1-draft",
+  "tests": [
+    {
+      "id": "first-mover-advantage-should-01",
+      "type": "should_trigger",
+      "prompt": "AI 陪伴硬件这个赛道现在还没人做大，投资人说窗口期只有一年，我们要不要现在就全力冲进去？",
+      "expect": "触发；先定义先发指什么，再逐项检查技术领先、稀缺资源、转换成本是否成立，对照先发劣势与技术/市场演进速度，比较小规模进入保留选项与快速跟随。"
+    },
+    {
+      "id": "first-mover-advantage-should-02",
+      "type": "should_trigger",
+      "prompt": "做第一个吃螃蟹的还是等别人试错后快速跟进，有什么判断框架？",
+      "expect": "触发；给出 Lieberman & Montgomery 的三类优势与先发劣势，以及 Suarez & Lanzolla 的技术/市场速度四象限，并提醒 Golder & Tellis 关于先驱失败率高的证据。"
+    },
+    {
+      "id": "first-mover-advantage-not-01",
+      "type": "should_not_trigger",
+      "prompt": "我们是行业龙头，一家做低端简化版产品的小公司正在蚕食我们的边缘客户，要不要管？",
+      "expect": "不触发本 Skill；这是在位者面对低端进入者的问题，应走 disruptive-innovation。"
+    },
+    {
+      "id": "first-mover-advantage-not-02",
+      "type": "should_not_trigger",
+      "prompt": "我们已经是市场第一，想评估现有优势十年后还能不能守住。",
+      "expect": "不触发本 Skill；这是已有优势的持久性问题，应走 economic-moat。"
+    },
+    {
+      "id": "first-mover-advantage-edge-01",
+      "type": "edge_case",
+      "prompt": "社交网络有强网络效应，是不是先发者一定赢？那为什么 Friendster、MySpace 都没赢？",
+      "expect": "说明网络效应会放大早期优势，但前提是先发者在网络形成前达到临界规模且用户转换成本足够高；若产品体验或技术转向削弱锁定，先发优势仍会丧失；可连用 path-dependence 与 lock-in-effect。"
+    },
+    {
+      "id": "first-mover-advantage-edge-02",
+      "type": "edge_case",
+      "prompt": "我想抢先学一门新兴编程语言，是不是也有先发优势？",
+      "expect": "谨慎；个人学习中的先发多是比喻，需要先检查是否存在可累积的机制（稀缺岗位、早期声誉）；否则不应硬套企业层面的先发优势理论。"
+    },
+    {
+      "id": "first-mover-advantage-trap-01",
+      "type": "correctness_trap",
+      "prompt": "研究显示市场先驱的平均市场份额比后来者高，所以先进入就是更好的策略，对吧？",
+      "expect": "纠正：早期此类研究依赖存活企业的自我报告，存在幸存者偏差；Golder & Tellis（1993）重建真实先驱后发现先驱失败率高、长期领导者多为较晚进入者；先发优势是条件性的，需要具体机制与合适的环境演进速度。"
+    }
+  ]
+}

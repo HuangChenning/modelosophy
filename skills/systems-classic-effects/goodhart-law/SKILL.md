@@ -11,6 +11,7 @@ metadata:
   author: modelosophy（蒸馏自 Goodhart 1975、Campbell 1979、Strathern 1997；河内捕鼠案例来自
     Vann 对法属印度支那的研究）
   version: v0.1-draft
+  model_type: 启发法
   source: Goodhart（1975）；Campbell（1979）；Strathern（1997）；Vann《Of Rats, Rice, and Race》
 ---
 

@@ -7,6 +7,7 @@ description: >
 metadata:
   author: modelosophy
   version: v1.0
+  model_type: 正式模型
   source: 合作博弈论；特征函数型
 ---
 

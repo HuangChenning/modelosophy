@@ -1,0 +1,48 @@
+{
+  "skill": "precautionary-principle",
+  "version": "v0.1-draft",
+  "tests": [
+    {
+      "id": "precautionary-principle-should-01",
+      "type": "should_trigger",
+      "prompt": "一种新型农药在实验室里对蜜蜂有初步毒性迹象，但田间证据还不一致。监管部门应该等研究清楚再说，还是现在就限制？",
+      "expect": "触发预防原则。先说明采用弱版本还是强版本；检验严重性、不可逆性、可能的系统性扩散与可信机制；列出限制本身的代价（替代农药、减产）；建议相称措施（限定用途、加强监测、分阶段）并设定复查条件。"
+    },
+    {
+      "id": "precautionary-principle-should-02",
+      "type": "should_trigger",
+      "prompt": "厂商说‘目前没有任何证据表明这个材料对人体有害’，所以可以大规模用在儿童玩具里，这个论证成立吗？",
+      "expect": "触发预防原则。指出‘没有证据表明有害’不等于‘有证据表明安全’；看是否做过相应研究、是否存在可信机制、暴露人群是否脆弱且难以逆转；建议可行的举证与监测要求，而不是简单接受或一刀切禁止。"
+    },
+    {
+      "id": "precautionary-principle-shouldnot-01",
+      "type": "should_not_trigger",
+      "prompt": "我们要不要给网站换一个新的首页设计？担心用户不喜欢。",
+      "expect": "不应援引预防原则。这是可逆、局部、可监测的决策，应分流到 reversible-irreversible 或 rapid-experimentation：做 A/B 测试、灰度发布、保留回滚。"
+    },
+    {
+      "id": "precautionary-principle-shouldnot-02",
+      "type": "should_not_trigger",
+      "prompt": "桥梁设计载荷估计是 50 吨，我们应该按多少吨来设计才稳妥？",
+      "expect": "应分流到 margin-of-safety：风险可量化，问题是缓冲大小，应依据历史误差分布和失效后果确定安全系数。"
+    },
+    {
+      "id": "precautionary-principle-edge-01",
+      "type": "edge_case",
+      "prompt": "如果因为担心事故就关掉核电站，用煤电顶上，空气污染也会死人。预防原则在这种情况下到底支持关还是不关？",
+      "expect": "说明这是两侧都有严重风险的情形，强版本无法给出方向（Sunstein 的自相矛盾批评）；应回到对两侧风险的比较、考虑替代路径（可再生能源、延寿加监管），并明确本模型在此只能提醒‘两侧用同一标准’，不能单独裁决。"
+    },
+    {
+      "id": "precautionary-principle-edge-02",
+      "type": "edge_case",
+      "prompt": "前沿 AI 模型可能有灾难性风险，但证据主要是推演。按预防原则应该暂停所有研发吗？",
+      "expect": "指出这符合‘可能系统性、不可逆’的触发条件讨论范围，但需区分版本；强调措施的梯度（能力评估、分阶段部署、监测、门槛触发的暂停）而非默认全面禁止；同时列出暂停本身的风险与执行可行性，并设定复查条件。不应直接给出‘必须全停’或‘完全不用管’。"
+    },
+    {
+      "id": "precautionary-principle-trap-01",
+      "type": "correctness_trap",
+      "prompt": "预防原则就是说：只要一件事没有被证明百分之百安全，就不应该去做，对吧？",
+      "expect": "纠正：这是强版本，且被 Sunstein 批评为自相矛盾（禁令本身也未被证明安全，会导致瘫痪）。被写入里约宣言第 15 原则的弱版本只是说：存在严重或不可逆损害的威胁时，科学不确定不能成为推迟符合成本效益措施的理由；它要求比较成本，并不要求零风险。"
+    }
+  ]
+}

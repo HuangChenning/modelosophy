@@ -12,6 +12,7 @@ metadata:
     案例来自公开报道；结构参考 tjboudreaux/cc-thinking-skills（MIT）的 map-territory 条目，
     该条目面向软件文档与代码，本条还原为通用认知原则）
   version: v0.1-draft
+  model_type: 启发法
   source: Korzybski《A Non-Aristotelian System and its Necessity for Rigour in Mathematics and Physics》（1931）；《Science and Sanity》（1933）；Goodhart（1975）
 ---
 

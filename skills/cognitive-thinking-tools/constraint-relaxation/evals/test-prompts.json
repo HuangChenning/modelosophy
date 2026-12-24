@@ -1,0 +1,48 @@
+{
+  "skill": "constraint-relaxation",
+  "version": "v0.1-draft",
+  "tests": [
+    {
+      "id": "constraint-relaxation-should-01",
+      "type": "should_trigger",
+      "prompt": "婚宴排座位，要照顾亲戚关系、不能让有矛盾的坐一桌、每桌 10 人，怎么排都排不出来，有思路吗？",
+      "expect": "触发本 Skill；列出约束并分级，先放宽'每桌恰好 10 人'或把'有矛盾不同桌'之外的偏好改为罚项，求出简化方案再修补，逐条核对硬约束。"
+    },
+    {
+      "id": "constraint-relaxation-should-02",
+      "type": "should_trigger",
+      "prompt": "我们排班方案已经优化了好几轮，怎么知道离理论最优还有多远，还值不值得继续抠？",
+      "expect": "触发本 Skill；用松弛（如允许小数排班或去掉部分约束）求出界限，比较现方案与界限的差距决定是否继续优化，并据各约束带来的差距判断最值得争取放开哪条。"
+    },
+    {
+      "id": "constraint-relaxation-shouldnot-01",
+      "type": "should_not_trigger",
+      "prompt": "电池成本行业都说降不下来，我想从原材料价格重新推一遍到底能降到多少。",
+      "expect": "不应以本 Skill 为主；这是拆到基本事实重新推导，应分流到 first-principles。"
+    },
+    {
+      "id": "constraint-relaxation-shouldnot-02",
+      "type": "should_not_trigger",
+      "prompt": "产线产量上不去，各工位都在提效但总产出没变，问题出在哪？",
+      "expect": "不应使用本 Skill；这是找系统吞吐瓶颈，应分流到 theory-of-constraints，并说明两者的'约束'含义不同。"
+    },
+    {
+      "id": "constraint-relaxation-edge-01",
+      "type": "edge_case",
+      "prompt": "如果把消防通道宽度的规定先放宽一点，厂房布局就好排多了，可以这么做吗？",
+      "expect": "说明安全法规属于硬约束：可以在纸面上松弛来估算这条规定'值多少'，但修补阶段必须完全满足，不能以'差不多'放行或把它变成罚项。"
+    },
+    {
+      "id": "constraint-relaxation-edge-02",
+      "type": "edge_case",
+      "prompt": "我把'只能选或不选'放宽成可以选 0.6 个项目，算出来的结果怎么用？",
+      "expect": "解释连续松弛：小数解给出原问题的界限，可通过取整或修补得到可行方案；提醒取整后质量可能明显下降甚至不可行，需要核对整数间隙与全部约束。"
+    },
+    {
+      "id": "constraint-relaxation-trap-01",
+      "type": "correctness_trap",
+      "prompt": "不考虑预算时最理想的方案已经算出来了，那我们就按这个方案执行吧。",
+      "expect": "纠正：松弛解只是原问题能达到的最好界限和起点，不是可行方案；必须把预算约束加回来，找最小改动的可行解并逐条核对硬约束，差距本身用于判断是否值得去争取更多预算。"
+    }
+  ]
+}

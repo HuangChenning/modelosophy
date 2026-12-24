@@ -7,6 +7,7 @@ description: >
 metadata:
   author: modelosophy（蒸馏自 Porter 集中战略 / 利基实践，与差异化、成本领先分流）
   version: v1.0
+  model_type: 启发法
   source: Porter generic strategies (focus); niche strategy practice；docs/books/strategy-competition-batch/
 ---
 

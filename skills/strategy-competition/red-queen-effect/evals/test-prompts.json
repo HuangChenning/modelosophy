@@ -1,0 +1,48 @@
+{
+  "skill": "red-queen-effect",
+  "version": "v0.1-draft",
+  "tests": [
+    {
+      "id": "red-queen-effect-should-01",
+      "type": "should_trigger",
+      "prompt": "我们连续三年把交付周期缩短了一半、良率也提上去了，可市场份额一直卡在第三，竞争对手也在做同样的事，这是怎么回事？",
+      "expect": "触发；确认存在相互学习，分开看绝对能力与相对位置，评估改进收益是否主要流向客户，并检查能力陷阱风险后再选择对策。"
+    },
+    {
+      "id": "red-queen-effect-should-02",
+      "type": "should_trigger",
+      "prompt": "竞争对手一直逼着我们升级，我们也越做越强，这种竞争是好事吗？有没有隐患？",
+      "expect": "触发；说明红皇后竞争带来真实能力提升（Barnett & Hansen 1996），同时指出竞争逻辑改变时会形成能力陷阱，需要列出使核心能力贬值的情景与观察信号。"
+    },
+    {
+      "id": "red-queen-effect-not-01",
+      "type": "should_not_trigger",
+      "prompt": "这次招标只有一个中标名额，我们赢了对方就输了，怎么算最优报价？",
+      "expect": "不触发本 Skill；这是收益固定的零和结构与报价策略问题，应走 zero-sum-game（或 auction-theory）。"
+    },
+    {
+      "id": "red-queen-effect-not-02",
+      "type": "should_not_trigger",
+      "prompt": "行业太拥挤了，我想找一块没人竞争的新市场，怎么系统地找？",
+      "expect": "不触发本 Skill；这是寻找无竞争市场空间的对策问题，应走 blue-ocean。"
+    },
+    {
+      "id": "red-queen-effect-edge-01",
+      "type": "edge_case",
+      "prompt": "两家外卖平台疯狂补贴抢用户，烧了很多钱，份额还是差不多，这是红皇后效应吗？",
+      "expect": "谨慎；补贴战中企业能力未必提升，更接近双方相互加码的囚徒困境；只有当竞争带来真实的能力改进（效率、履约、算法）时才可部分用红皇后解释，需先做相互学习与绝对能力的检查。"
+    },
+    {
+      "id": "red-queen-effect-edge-02",
+      "type": "edge_case",
+      "prompt": "我和同事一起备考，大家都在拼命刷题，排名一直差不多，我是不是该停下来？",
+      "expect": "说明相对位置不变只在双方都持续投入时成立，单方停下相对位置会下降；同时评估绝对能力的提升本身是否有价值（考试是否有绝对分数线），避免把排名当唯一目标。"
+    },
+    {
+      "id": "red-queen-effect-trap-01",
+      "type": "correctness_trap",
+      "prompt": "红皇后效应说竞争后大家的相对位置不变，所以经历激烈竞争和没经历竞争的企业其实没区别，对吧？",
+      "expect": "纠正：相对位置不变只指相互竞争的双方之间；与没有经历这场竞争的局外者相比，跑过红皇后竞争的组织通常更强（Barnett & Hansen 1996），但也承担竞争逻辑改变时的能力陷阱风险。"
+    }
+  ]
+}

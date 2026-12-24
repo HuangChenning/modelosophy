@@ -9,6 +9,7 @@ metadata:
   author: modelosophy（蒸馏自 Pareto 分布观察 + Juran vital few 质量管理用法
     + 《万物皆模型》二八定律卡片）
   version: v1.0
+  model_type: 启发法
   source: docs/books/wanwu-jie-moxing/candidates/batch-7-A.md
 ---
 

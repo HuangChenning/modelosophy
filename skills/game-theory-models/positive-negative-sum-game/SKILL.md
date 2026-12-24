@@ -7,6 +7,7 @@ description: >
 metadata:
   author: modelosophy
   version: v1.0
+  model_type: 正式模型
   source: 博弈论支付结构分类；商业策略常用表述
 ---
 

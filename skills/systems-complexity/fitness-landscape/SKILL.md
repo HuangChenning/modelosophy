@@ -8,6 +8,7 @@ description: >
 metadata:
   author: modelosophy（蒸馏自 Wright 适应度景观、Kauffman NK；可操作化为搜索与干预）
   version: v1.0
+  model_type: 正式模型
   source: fitness landscape / NK；研究审计 docs/books/systems-complexity-batch2/
 ---
 

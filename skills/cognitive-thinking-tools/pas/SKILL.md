@@ -10,6 +10,7 @@ metadata:
   author: modelosophy（蒸馏自直复式营销 direct-response copywriting 传统，
     经 Dan Kennedy《The Ultimate Sales Letter》系统化、Copyblogger 等文案写作实践广泛传播）
   version: v1.0
+  model_type: 启发法
   source: Dan Kennedy《The Ultimate Sales Letter》(2006)；Copyblogger "Problem-Agitate-Solve"(2014)；
     研究审计 docs/books/pas-framework/
 ---

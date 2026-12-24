@@ -11,6 +11,7 @@ metadata:
   author: modelosophy（蒸馏自临界质量/相变与社会扩散中的 tipping point 概念
     + Gladwell 流行化需批判使用 + 《万物皆模型》断裂点卡片）
   version: v1.0
+  model_type: 启发法
   source: docs/books/wanwu-jie-moxing/candidates/batch-7-B.md
 ---
 

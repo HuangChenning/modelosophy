@@ -8,6 +8,7 @@ description: >
 metadata:
   author: modelosophy（蒸馏自 learning-by-teaching / protégé effect 与同伴教学实践）
   version: v1.0
+  model_type: 实证发现
   source: learning by teaching；protégé effect；peer tutoring 相关证据与实践
 ---
 

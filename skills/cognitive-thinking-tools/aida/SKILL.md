@@ -11,6 +11,7 @@ metadata:
   author: modelosophy（蒸馏自 E. St. Elmo Lewis(1898) 的销售思想萌芽，经 C.P. Russell(1921)
     在《Printers' Ink》正式命名，Edward K. Strong Jr.(1925)系统化传播）
   version: v1.0
+  model_type: 启发法
   source: E. St. Elmo Lewis(1898)；C.P. Russell,《Printers' Ink》(1921)；Edward K. Strong Jr.
     《The Psychology of Selling and Advertising》(1925)；起源归因存在学术争议，见
     Carleton University 论文 "The Origin of AIDA"；研究审计 docs/books/aida-framework/

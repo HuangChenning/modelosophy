@@ -10,8 +10,10 @@ description: >
 metadata:
   author: modelosophy（对话流程与反模式参考 mattnowdev/thinking-partner（MIT）；路由表按本库
     真实 Skill 重建；思考状态部分按动机性推理、认知闭合需求、自我辩护等研究重写，没有沿用该仓库
-    自创的 GT0-GT7 分类）
+    自创的 GT0-GT7 分类；“先给暂定判断”“事实 / 推论 / 假设分开”“不按模型投票”“待查标注”等对话
+    约定参考 kcchien/model-thinking（MIT），按本库语境重写）
   version: v0.1-draft
+  model_type: 启发法
   source: Kunda 1990；Kruglanski & Webster 1996；Mercier & Sperber 2011；Tetlock 2005；Tavris & Aronson 2007
 ---
 
@@ -42,7 +44,7 @@ metadata:
 
 ## 怎么用（执行步骤）
 
-1. **用一个问题澄清情境。** 只问一个，不要连环发问。内容：要决定、解决还是理解什么？赌注多大？多久要决定？能不能回头？已知信息足够就跳过。判据：能用一句话复述“用户要做的判断”。
+1. **先给暂定判断，再问一个能改变它的问题。** 根据已知信息先说出当前最有用的洞察或条件式判断（“如果 A 成立，我倾向于……”），然后只问**最可能推翻这个判断**的那一个缺口，不要先发一串问卷。缺口通常是：要决定、解决还是理解什么？赌注多大？多久要决定？能不能回头？判据：能用一句话复述“用户要做的判断”，并说出哪条信息一变判断就会变。
 2. **默默观察思考状态。** 对照下表的信号，**不要把标签说给用户听**，只用“我注意到……”来描述行为。
 3. **选 2 到 3 个模型并说明理由。** 按下面的路由表选，每个用一句话说明“它能回答什么”，并给出推荐。判据：说得出“为什么是它而不是兄弟模型”。
 4. **一次一个问题地应用。** 点名模型，问它的关键问题，听完回答再追问；追问用用户自己的话。模型不起作用就换，不要硬套。
@@ -81,6 +83,10 @@ metadata:
 | [后悔最小化](../../decision-probability/regret-minimization/SKILL.md) | 重大人生 / 职业选择 |
 | [10/10/10](../ten-ten-ten/SKILL.md) | 情绪上头，要拉开时间尺度 |
 | [Kepner-Tregoe](../../decision-probability/kepner-tregoe/SKILL.md) | 有硬性必须项、要比较方案与不利后果 |
+| [WRAP 决策流程](../../decision-probability/wrap-decision/SKILL.md) | 选项太少、怕被情绪和确认偏误带着走 |
+| [边际思维](../../econ-micro-markets/marginal-thinking/SKILL.md) | 要不要再多投一单位（钱 / 时间 / 产量） |
+| [实物期权](../../decision-probability/real-options/SKILL.md) | 能分阶段、能推迟或能放弃，等信息再定 |
+| [享乐适应](../../behavioral-biases/hedonic-adaptation/SKILL.md) | 预期这个选择会让自己快乐多久 |
 
 **检验一个计划或结论稳不稳**
 
@@ -121,6 +127,22 @@ metadata:
 | [假设检验](../../cognitive-thinking-tools/hypothesis-testing/SKILL.md) | 设计证伪式检验 |
 | [地图不是疆域](../map-territory/SKILL.md) | 指标 / 模型与现实对不上 |
 | [隐含前提](../implicit-premises/SKILL.md) | 论证里没说出口的前提 |
+| [可证伪性](../../cognitive-thinking-tools/falsifiability/SKILL.md) | 这个说法什么证据都能解释 |
+| [过拟合](../../decision-probability/overfitting/SKILL.md) | 模型 / 回测 / 经验在新情况下失灵 |
+| [置信区间](../../decision-probability/confidence-interval/SKILL.md) | 一个估计有多不确定 |
+| [大数定律](../../decision-probability/law-of-large-numbers/SKILL.md) | 样本够不够大、平均值靠不靠得住 |
+| [分母忽视](../../behavioral-biases/denominator-neglect/SKILL.md) | 只看到了分子（人数、案例），没看比率 |
+
+**网络、传播与群体**
+
+| 模型 | 什么时候选它 |
+|---|---|
+| [弱关系](../../systems-complexity/weak-ties/SKILL.md) | 新机会和新信息从哪里来 |
+| [结构洞](../../systems-complexity/structural-holes/SKILL.md) | 谁处在连接不同圈子的位置 |
+| [信息瀑布](../../systems-complexity/information-cascade/SKILL.md) | 大家都在跟，是有信息还是只在跟风 |
+| [回音室](../../systems-complexity/echo-chamber/SKILL.md) | 圈子里只听得到同样的声音 |
+| [复杂传染](../../systems-complexity/complex-contagion/SKILL.md) | 一个行为 / 想法怎样扩散开 |
+| [邓巴数](../../systems-complexity/dunbars-number/SKILL.md) | 团队 / 社群多大会开始失灵 |
 
 **战略与商业**
 
@@ -134,6 +156,8 @@ metadata:
 | [经济护城河](../../strategy-competition/economic-moat/SKILL.md) | 优势能否持久 |
 | [KPI 框架](../../strategy-competition/kpi-framework/SKILL.md) | 设计指标体系 |
 | [古德哈特定律](../../systems-classic-effects/goodhart-law/SKILL.md) | 指标变目标后被刷 |
+| [先发优势与快速跟随](../../strategy-competition/first-mover-advantage/SKILL.md) | 要不要抢先进入市场 |
+| [红皇后效应](../../strategy-competition/red-queen-effect/SKILL.md) | 拼命改进却没拉开差距 |
 
 **系统与复杂情境**
 
@@ -146,6 +170,17 @@ metadata:
 | [杠杆点](../../systems-complexity/leverage/SKILL.md) | 小改动大影响的位置 |
 | [路径依赖](../../systems-classic-effects/path-dependence/SKILL.md) | 能不能回头 |
 | [反脆弱](../../learning-growth/antifragility/SKILL.md) | 从波动中获益的设计 |
+| [韧性](../../systems-complexity/resilience/SKILL.md) | 冲击之后能不能恢复、会不会越过临界点 |
+
+**搜索、排序与时机**
+
+| 模型 | 什么时候选它 |
+|---|---|
+| [最优停止](../../decision-probability/optimal-stopping/SKILL.md) | 看了多少个选项就该拍板 |
+| [探索与利用](../../decision-probability/explore-exploit/SKILL.md) | 继续试新的，还是用已知最好的 |
+| [调度规则](../../efficiency-execution/scheduling-rules/SKILL.md) | 一堆任务按什么顺序做 |
+| [缓存思维](../../efficiency-execution/caching/SKILL.md) | 常用的东西放哪里最省取用成本 |
+| [约束松弛](../../cognitive-thinking-tools/constraint-relaxation/SKILL.md) | 约束太多无解，先放宽再收紧 |
 
 **风险与不确定性**
 
@@ -157,6 +192,9 @@ metadata:
 | [不对称回报](../../decision-probability/asymmetric-payoff/SKILL.md) | 下行有限、上行开放 |
 | [做减法](../via-negativa/SKILL.md) | 先去掉有害或多余的 |
 | [切斯特顿栅栏](../chesterton-fence/SKILL.md) | 拆除前先弄清它为何存在 |
+| [遍历性](../../decision-probability/ergodicity/SKILL.md) | 平均来看划算，但单个人可能出局 |
+| [预防原则](../../decision-probability/precautionary-principle/SKILL.md) | 后果不可逆而证据不足时要不要先防 |
+| [风险共担](../../game-theory-models/skin-in-the-game/SKILL.md) | 给建议的人是否承担后果 |
 
 **创意与卡住了**
 
@@ -197,6 +235,8 @@ metadata:
 | [归因理论](../../behavioral-biases/attribution-theory/SKILL.md) | 怎么解释别人和自己的行为 |
 | [乔哈里窗](../johari-window/SKILL.md) | 盲区与反馈 |
 | [情境领导](../situational-leadership/SKILL.md) | 按下属成熟度调整管理方式 |
+| [自利偏差](../../behavioral-biases/self-serving-bias/SKILL.md) | 成功归自己、失败归环境 |
+| [旁观者效应](../../behavioral-biases/bystander-effect/SKILL.md) | 人多反而没人出手 |
 
 **检查自己的思考有没有被带偏**
 
@@ -218,6 +258,7 @@ metadata:
 | [决策日志](../../decision-probability/decision-journal/SKILL.md) | 事前记录判断，事后校准 |
 | [费曼技巧](../../learning-growth/feynman-technique/SKILL.md) | 用简单语言暴露理解缺口 |
 | [元学习](../../learning-growth/meta-learning/SKILL.md) | 学习怎么学 |
+| [合意困难](../../learning-growth/desirable-difficulties/SKILL.md) | 学得顺不等于学得会，该不该让练习变难 |
 
 ### 常用组合
 
@@ -239,6 +280,10 @@ metadata:
 - 复述用户的原话来重新框定问题
 - 承认超出能力的部分
 - 匹配用户的语气与正式程度
+- 把用户给的**事实**、由此得出的**推论**和明示的**假设**分开写；用户给的估计保留“估计”身份，示范用的数字标明是假设
+- 对各个方案用同一把尺子检查成本、时间、效果与持续性；缺的数据写“未知”，不替用户补上
+- 没能查证的关键事实写成“待查：内容 / 需要什么来源”，不暗示已经核实
+- 教模型时说明它是**正式模型、实证发现还是启发法**（见各 Skill 的“模型性质”），不把经验法则讲成定律
 
 **不要**
 
@@ -247,6 +292,8 @@ metadata:
 - 不为了反对而反对
 - 不规定用户该怎么想；目标是让他想得更清楚
 - 当用户需要和模糊相处一会儿时，不要急着给干净的答案
+- 不“按模型投票”：几个模型得出同一结论，可能只是共用了同一个假设或同一份数据，先确认有没有独立证据再提高信心
+- 不为了凑数加模型：只有能带来新视角的模型才值得加，没有数量配额；直接回答更有用时就直接回答
 
 ## 例证
 

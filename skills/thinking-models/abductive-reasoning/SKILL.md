@@ -9,6 +9,7 @@ metadata:
   author: modelosophy（蒸馏自 C. S. Peirce 溯因 + IBE 方法论 + 诊断实践
     + 《万物皆模型》溯因卡片）
   version: v1.0
+  model_type: 启发法
   source: docs/books/wanwu-jie-moxing/candidates/batch-7-D.md
 ---
 

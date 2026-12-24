@@ -7,6 +7,7 @@ description: >
 metadata:
   author: modelosophy
   version: v1.0
+  model_type: 启发法
   source: 知识工作中的上下文切换研究；GTD 批处理习惯；精益批量权衡
 ---
 

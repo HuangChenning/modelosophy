@@ -5,6 +5,7 @@ description: >
 metadata:
   author: modelosophy
   version: v1.0
+  model_type: 正式模型
   source: 宏观教科书 AD-AS；冲击识别直觉；研究笔记 docs/books/econ-knowledge-skills/
 ---
 

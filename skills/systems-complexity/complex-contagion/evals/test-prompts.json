@@ -1,0 +1,48 @@
+{
+  "skill": "complex-contagion",
+  "version": "v0.1-draft",
+  "tests": [
+    {
+      "id": "complex-contagion-should-01",
+      "type": "should_trigger",
+      "prompt": "我们做了一款团队协作工具，知名度挺高但很少有团队真正切换过来。种子用户该撒得广还是集中在几个圈子？",
+      "expect": "判定为复杂传染（需要同事一起用才有价值、切换成本高）；建议把种子集中在紧密群体，使第二波目标至少与 2 个独立来源的已采纳者相连，逐圈扩张，而非广撒曝光。"
+    },
+    {
+      "id": "complex-contagion-should-02",
+      "type": "should_trigger",
+      "prompt": "R0 是什么意思？R0 等于 2.5 和 Rt 等于 0.9 分别说明什么？",
+      "expect": "解释 SIR 模型、R0 = β/γ 为全易感人群中一人平均传染人数，Rt 随易感者减少与干预而下降，Rt 小于 1 时传播收缩；强调 R0 依赖接触结构与行为，不是病原体常数。"
+    },
+    {
+      "id": "complex-contagion-shouldnot-01",
+      "type": "should_not_trigger",
+      "prompt": "这个湖的富营养化是不是快到临界点了，一旦翻转还能恢复吗？",
+      "expect": "应分流到 tipping-point：问题是系统状态在阈值附近的翻转与可逆性，而不是沿接触的扩散。"
+    },
+    {
+      "id": "complex-contagion-shouldnot-02",
+      "type": "should_not_trigger",
+      "prompt": "为什么头部博主粉丝涨得越来越快，小博主却很难起来？",
+      "expect": "应分流到 matthew-effect：这是优势累积与优先依附，不是某种状态在人群中的传染。"
+    },
+    {
+      "id": "complex-contagion-edge-01",
+      "type": "edge_case",
+      "prompt": "研究发现朋友胖了你也更容易胖，说明肥胖会在社交网络里传染吗？",
+      "expect": "提醒观察数据中传染与同质性、共同环境冲击难以区分（Shalizi & Thomas 2011 等），需要随机化或可排除混淆的设计才能宣称传染效应。"
+    },
+    {
+      "id": "complex-contagion-edge-02",
+      "type": "edge_case",
+      "prompt": "医生建议我做一个风险挺大的手术，我听了就决定做了。高风险行为不是复杂传染吗，为什么一个来源就够了？",
+      "expect": "说明判别标准是“需要几个来源”而非“成本高低”：单个高可信来源足以促成采纳时更接近简单传染；复杂传染指需要多个独立来源强化的情形。"
+    },
+    {
+      "id": "complex-contagion-trap-01",
+      "type": "correctness_trap",
+      "prompt": "网络里加更多跨圈子的长程连接，任何东西都会传得更快，对吧？",
+      "expect": "纠正：长程弱连接加速简单传染（信息、疾病），但对需要多源强化的复杂传染帮助有限甚至不利；Centola 2010 实验中行为在聚类网络里传得更远更快。"
+    }
+  ]
+}

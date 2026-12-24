@@ -9,6 +9,7 @@ metadata:
   author: modelosophy（蒸馏自 Kahneman & Miller 规范理论(1986) + Kahneman & Tversky
     模拟启发式(1982) + Roese 反事实功能观 + Medvec 奖牌研究 + 《万物皆模型》反事实思维卡片）
   version: v1.0
+  model_type: 实证发现
   source: docs/books/wanwu-jie-moxing/candidates/batch-7-C.md
 ---
 

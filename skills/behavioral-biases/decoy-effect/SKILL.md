@@ -7,6 +7,7 @@ description: >
 metadata:
   author: modelosophy（蒸馏自Huber, Payne, Puto 不对称支配效应）
   version: v1.0
+  model_type: 实证发现
   source: docs/books/behavioral-biases/decoy-effect/
 ---
 

@@ -10,6 +10,7 @@ metadata:
   author: modelosophy（蒸馏自 Feynman“名实之辨”与流行费曼学习法协议
     + 《万物皆模型》费曼技巧卡片）
   version: v1.0
+  model_type: 启发法
   source: docs/books/wanwu-jie-moxing/candidates/batch-7-A.md
 ---
 

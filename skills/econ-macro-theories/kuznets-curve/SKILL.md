@@ -5,6 +5,7 @@ description: >
 metadata:
   author: modelosophy
   version: v1.0
+  model_type: 实证发现
   source: Kuznets；发展与不平等实证；EKC 文献；研究笔记 docs/books/econ-knowledge-skills/
 ---
 

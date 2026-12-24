@@ -5,6 +5,7 @@ description: >
 metadata:
   author: modelosophy
   version: v1.0
+  model_type: 启发法
   source: 公共财政归宿；分配与增长实证；政治修辞批判；研究笔记 docs/books/econ-knowledge-skills/
 ---
 

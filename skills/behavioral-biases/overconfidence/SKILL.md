@@ -8,6 +8,7 @@ description: >
 metadata:
   author: modelosophy（蒸馏自Moore & Healy 过度自信三分法 + 校准研究）
   version: v1.0
+  model_type: 实证发现
   source: docs/books/behavioral-biases/overconfidence/
 ---
 

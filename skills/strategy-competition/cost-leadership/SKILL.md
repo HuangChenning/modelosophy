@@ -7,6 +7,7 @@ description: >
 metadata:
   author: modelosophy（蒸馏自 Porter 通用战略之 Cost Leadership）
   version: v1.0
+  model_type: 启发法
   source: Porter Competitive Strategy；成本驱动因素实践；docs/books/strategy-competition-batch/
 ---
 

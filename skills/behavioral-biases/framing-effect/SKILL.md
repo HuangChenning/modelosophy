@@ -7,6 +7,7 @@ description: >
 metadata:
   author: modelosophy（蒸馏自Tversky & Kahneman 亚洲疾病问题等）
   version: v1.0
+  model_type: 实证发现
   source: docs/books/behavioral-biases/framing-effect/
 ---
 

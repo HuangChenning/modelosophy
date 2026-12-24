@@ -11,6 +11,7 @@ description: >
 metadata:
   author: modelosophy（蒸馏自 Teece 动态能力文献，并显式标注与 RBV/VRIO 的学术分歧）
   version: v1.0
+  model_type: 启发法
   source: >
     Teece, Pisano & Shuen, "Dynamic Capabilities and Strategic Management"
     (Strategic Management Journal, 1997); Teece, "Explicating Dynamic Capabilities"

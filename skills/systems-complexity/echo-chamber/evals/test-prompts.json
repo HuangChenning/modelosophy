@@ -1,0 +1,48 @@
+{
+  "skill": "echo-chamber",
+  "version": "v0.1-draft",
+  "tests": [
+    {
+      "id": "echo-chamber-should-01",
+      "type": "should_trigger",
+      "prompt": "我感觉我刷到的内容越来越一边倒，是不是被算法困在信息茧房里了？怎么办？",
+      "expect": "触发回音室：先做来源审计（前 10 个来源的立场），再分解为选择性接触、同质性、算法三类，指出多项研究显示算法作用常小于个人选择；针对性加入高质量异质来源。"
+    },
+    {
+      "id": "echo-chamber-should-02",
+      "type": "should_trigger",
+      "prompt": "我们创业团队五个人背景几乎一样，讨论时永远意见一致，这正常吗？",
+      "expect": "识别同质性导致的暴露同质：检查是否产生具体决策错误，引入外部评审或红队、在关键维度上增加顾问多样性；同时承认同质带来的信任与效率。"
+    },
+    {
+      "id": "echo-chamber-shouldnot-01",
+      "type": "should_not_trigger",
+      "prompt": "反方的研究报告我也读了，但我总觉得它们有问题，只有支持我的数据才可信。我是不是有偏见？",
+      "expect": "应分流到 confirmation-bias：信息已经接触到，问题在于解读与筛选证据的认知偏差，而不是暴露结构。"
+    },
+    {
+      "id": "echo-chamber-shouldnot-02",
+      "type": "should_not_trigger",
+      "prompt": "公司群里大家都在夸新政策，我其实有不同看法但不敢说，怕被当成刺头。",
+      "expect": "应分流到 spiral-of-silence：问题是因怕孤立而不表达，而非接触不到异质信息。"
+    },
+    {
+      "id": "echo-chamber-edge-01",
+      "type": "edge_case",
+      "prompt": "社交媒体是不是导致了社会极化的主要原因？",
+      "expect": "说明实证争议：Bakshy 2015、Gentzkow & Shapiro 2011、2020 年 Meta 合作实验显示效应小于流行说法；极化还有政党精英、传统媒体、经济身份等原因；平均效应小不等于对少数重度用户无效；不下简单因果结论。"
+    },
+    {
+      "id": "echo-chamber-edge-02",
+      "type": "edge_case",
+      "prompt": "我想通过每天强迫自己看对立阵营最激烈的帖子来打破回音室，好主意吗？",
+      "expect": "提示 Bail 等 2018 的结果：接触对抗性的对立内容可能加剧极化；建议以论证质量为标准挑选少量高质量异质来源，并配合复述反方最强论证。"
+    },
+    {
+      "id": "echo-chamber-trap-01",
+      "type": "correctness_trap",
+      "prompt": "研究已经证明了算法推荐制造了信息茧房，对吧？",
+      "expect": "纠正：同质性本身证据稳健，但“算法制造茧房并导致极化”的因果链并未被确证；多项大规模研究显示个人选择与关系构成的作用大于算法排序，短期改变算法对态度影响很小；观察数据中同质性与影响难以区分。"
+    }
+  ]
+}

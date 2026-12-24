@@ -9,6 +9,7 @@ description: >
 metadata:
   author: modelosophy
   version: v1.0
+  model_type: 实证发现
   source: MacLeod, Gopie, Hourihan, Neary & Ozubko 2010 产出效应定名研究 + Ozubko &
     MacLeod 2010 纯列表对照研究 + MacLeod & Bodner 2017 综述
 ---

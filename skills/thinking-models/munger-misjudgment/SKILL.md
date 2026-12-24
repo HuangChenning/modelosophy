@@ -10,6 +10,7 @@ metadata:
   author: modelosophy（蒸馏自 Charlie Munger《The Psychology of Human Misjudgment》/
     《穷查理宝典》倾向清单 + Lollapalooza + 《万物皆模型》人类误判心理卡片）
   version: v1.0
+  model_type: 启发法
   source: docs/books/wanwu-jie-moxing/candidates/batch-8-remaining-eight.md
 ---
 

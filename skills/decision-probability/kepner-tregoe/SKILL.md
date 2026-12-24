@@ -12,6 +12,7 @@ metadata:
     《A System of Logic》1843；结构参考 tjboudreaux/cc-thinking-skills（MIT）的 kepner-tregoe
     条目，内容按原始文献重写）
   version: v0.1-draft
+  model_type: 启发法
   source: Kepner & Tregoe（1965）；Mill 求异法
 ---
 

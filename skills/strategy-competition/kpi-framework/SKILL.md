@@ -7,6 +7,7 @@ description: >
 metadata:
   author: modelosophy（蒸馏自绩效指标设计实践与 Goodhart/Campbell 警示）
   version: v1.0
+  model_type: 启发法
   source: KPI 设计实践；Goodhart’s law；与 OKR/BSC 对照；docs/books/strategy-competition-batch/
 ---
 

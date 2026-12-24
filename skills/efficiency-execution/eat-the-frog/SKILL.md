@@ -7,6 +7,7 @@ description: >
 metadata:
   author: modelosophy
   version: v1.0
+  model_type: 启发法
   source: Brian Tracy Eat That Frog；Mark Twain 谚语引申的执行启发式
 ---
 

@@ -7,6 +7,7 @@ description: >
 metadata:
   author: modelosophy（蒸馏自多边平台 / 双边市场战略实践与经典框架）
   version: v1.0
+  model_type: 启发法
   source: 多边平台与双边市场文献（Eisenmann, Parker, Van Alstyne 等）；docs/books/strategy-competition-batch/
 ---
 

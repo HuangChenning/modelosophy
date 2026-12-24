@@ -5,6 +5,7 @@ description: >
 metadata:
   author: modelosophy
   version: v1.0
+  model_type: 启发法
   source: Schumpeter；产业动态与生产率文献；研究笔记 docs/books/econ-knowledge-skills/
 ---
 

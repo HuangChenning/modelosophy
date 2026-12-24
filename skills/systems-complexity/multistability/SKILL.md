@@ -8,6 +8,7 @@ description: >
 metadata:
   author: modelosophy（蒸馏自非线性动力学多稳态/回滞；生态与社会-技术系统应用）
   version: v1.0
+  model_type: 正式模型
   source: multistability / bistability / hysteresis；研究审计 docs/books/systems-complexity-batch2/
 ---
 

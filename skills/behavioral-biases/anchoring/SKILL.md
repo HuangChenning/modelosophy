@@ -7,6 +7,7 @@ description: >
 metadata:
   author: modelosophy（蒸馏自Tversky & Kahneman 锚定与调整启发 + 谈判/定价实验）
   version: v1.0
+  model_type: 实证发现
   source: docs/books/behavioral-biases/anchoring/
 ---
 

@@ -8,6 +8,7 @@ description: >
 metadata:
   author: modelosophy（蒸馏自 BCG growth-share matrix 经典框架及常见误用边界）
   version: v1.0
+  model_type: 启发法
   source: BCG growth-share matrix；公司战略组合文献
 ---
 

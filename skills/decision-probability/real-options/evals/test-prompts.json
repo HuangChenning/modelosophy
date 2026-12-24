@@ -1,0 +1,48 @@
+{
+  "skill": "real-options",
+  "version": "v0.1-draft",
+  "tests": [
+    {
+      "id": "real-options-should-01",
+      "type": "should_trigger",
+      "prompt": "新工厂整体投资测算 NPV 是负的，但如果先建一条试产线，市场好再扩建，这样算是不是就值得了？",
+      "expect": "触发本 Skill；先算静态 NPV，识别分阶段与扩张/放弃期权，用决策树比较有无灵活性的价值差，扣除等待成本，并要求事先写定扩建与放弃的触发条件和决策人。"
+    },
+    {
+      "id": "real-options-should-02",
+      "type": "should_trigger",
+      "prompt": "政策还不明朗，我们这块地是现在开发还是先拿着等两年？",
+      "expect": "触发本 Skill；分析推迟期权：等待期间能揭示什么信息、持有成本与竞争者抢先风险多大；说明不确定性越大等待越有价值，但若信息不会随时间揭示或会被抢先，则等待价值打折。"
+    },
+    {
+      "id": "real-options-shouldnot-01",
+      "type": "should_not_trigger",
+      "prompt": "换一个内部协作工具这种决定，要不要走完整的评审流程？",
+      "expect": "不应以本 Skill 为主；这是按反悔成本分配审查力度的问题，应分流到 reversible-irreversible。"
+    },
+    {
+      "id": "real-options-shouldnot-02",
+      "type": "should_not_trigger",
+      "prompt": "帮我算一下一份行权价 50 元、三个月到期的股票看涨期权理论价格。",
+      "expect": "不应使用本 Skill；可交易金融期权定价应分流到 black-scholes。"
+    },
+    {
+      "id": "real-options-edge-01",
+      "type": "edge_case",
+      "prompt": "我们竞品也在盯这个市场，我想先等半年看清需求再进，这有期权价值吧？",
+      "expect": "指出共享期权与竞争抢先的边界：若竞争者先进入可能锁定市场，等待的期权价值会大幅缩水甚至为负，需要把被抢先的损失计入，可能应抢先或以小投入占位。"
+    },
+    {
+      "id": "real-options-edge-02",
+      "type": "edge_case",
+      "prompt": "能不能直接把我们研发项目的参数套进 Black-Scholes 公式算出期权价值写进汇报？",
+      "expect": "提醒实体项目常违背 Black-Scholes 的可交易、可复制、对数正态等前提，波动率难估，直接套公式是虚假精度；建议用决策树或二叉树，给出区间并标注参数来源。"
+    },
+    {
+      "id": "real-options-trap-01",
+      "type": "correctness_trap",
+      "prompt": "不确定性越大风险越大，所以实物期权在不确定性大的时候价值更低，对吗？",
+      "expect": "纠正：对期权持有方，不确定性越大期权价值越高，因为坏结果可以选择不行权（下行被截断），好结果可以充分享受；前提是确实保有并会执行放弃或推迟的权利。"
+    }
+  ]
+}

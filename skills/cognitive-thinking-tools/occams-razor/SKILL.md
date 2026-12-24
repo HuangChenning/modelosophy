@@ -11,6 +11,7 @@ metadata:
   author: modelosophy（蒸馏自 William of Ockham 的 lex parsimoniae + 现代科学方法论/统计学模型
     选择准则 + 《万物皆模型》100个思维模型卡片，cangjie-skill 阶段2产出）
   version: v1.0
+  model_type: 启发法
   source: docs/books/wanwu-jie-moxing/candidates/{framework,case,principle,counter-example}.md
 ---
 

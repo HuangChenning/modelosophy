@@ -9,6 +9,7 @@ metadata:
   author: modelosophy（蒸馏自 Luft & Ingham Johari Window 1955
     + 群体动力学反馈实践 + 《万物皆模型》周哈里窗卡片）
   version: v1.0
+  model_type: 启发法
   source: docs/books/wanwu-jie-moxing/candidates/batch-6-deferred-five.md
 ---
 

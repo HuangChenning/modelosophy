@@ -7,6 +7,7 @@ description: >
 metadata:
   author: modelosophy（蒸馏自Laibson 双曲贴现 / Ainslie 等跨期选择）
   version: v1.0
+  model_type: 实证发现
   source: docs/books/behavioral-biases/hyperbolic-discounting/
 ---
 

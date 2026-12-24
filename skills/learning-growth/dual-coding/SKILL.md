@@ -7,6 +7,7 @@ description: >
 metadata:
   author: modelosophy（蒸馏自 Paivio 双重编码理论及后续多媒体学习相关实践）
   version: v1.0
+  model_type: 实证发现
   source: Paivio dual coding；适度参考 Mayer 多媒体学习原则（非照抄原书）
 ---
 

@@ -7,6 +7,7 @@ description: >
 metadata:
   author: modelosophy（蒸馏自 Toyota Kanban / David J. Anderson 知识工作看板实践）
   version: v1.0
+  model_type: 启发法
   source: Kanban method；精益拉动系统
 ---
 

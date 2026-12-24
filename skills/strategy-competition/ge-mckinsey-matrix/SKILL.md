@@ -7,6 +7,7 @@ description: >
 metadata:
   author: modelosophy（蒸馏自 GE–McKinsey nine-box / industry attractiveness–business strength，非原书卡片照抄）
   version: v1.0
+  model_type: 启发法
   source: GE–McKinsey nine-box matrix（1970s，McKinsey for GE）；战略管理教材中的多因子组合框架；研究笔记 docs/books/strategy-competition-7s-ge/
 ---
 

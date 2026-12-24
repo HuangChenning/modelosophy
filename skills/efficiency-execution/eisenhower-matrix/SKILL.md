@@ -10,6 +10,7 @@ metadata:
   author: modelosophy（蒸馏自 Eisenhower 紧急/重要原则 + Covey 四象限普及
     + 《万物皆模型》优先排序卡片）
   version: v1.0
+  model_type: 启发法
   source: docs/books/wanwu-jie-moxing/candidates/batch-19-30.md
 ---
 

@@ -8,6 +8,7 @@ description: >
 metadata:
   author: modelosophy（蒸馏自军事/安全红队传统与企业决策中的结构化反对实践）
   version: v1.0
+  model_type: 启发法
   source: Red teaming 实践；研究审计 docs/books/decision-probability-m2/
 ---
 

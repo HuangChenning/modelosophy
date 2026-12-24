@@ -9,6 +9,7 @@ metadata:
   author: modelosophy（蒸馏自 Heider / Kelley 共变 / Weiner 成就归因 + FAE 文献
     + 《万物皆模型》归因卡片）
   version: v1.0
+  model_type: 实证发现
   source: docs/books/wanwu-jie-moxing/candidates/batch-7-D.md
 ---
 

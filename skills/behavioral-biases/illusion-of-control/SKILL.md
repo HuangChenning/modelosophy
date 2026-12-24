@@ -7,6 +7,7 @@ description: >
 metadata:
   author: modelosophy（蒸馏自Langer 控制错觉实验）
   version: v1.0
+  model_type: 实证发现
   source: docs/books/behavioral-biases/illusion-of-control/
 ---
 

@@ -9,6 +9,7 @@ metadata:
   author: modelosophy（蒸馏自 Chris Argyris Ladder of Inference + Schön/Senge 组织学习用法
     + 《万物皆模型》推论阶梯卡片）
   version: v1.0
+  model_type: 启发法
   source: docs/books/wanwu-jie-moxing/candidates/batch-7-C.md
 ---
 

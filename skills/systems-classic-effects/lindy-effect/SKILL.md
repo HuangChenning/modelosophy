@@ -11,6 +11,7 @@ metadata:
     Nature》、Taleb 2012《Antifragile》；反例参考 Daepp 等 2015《The mortality of companies》；
     结构参考 tjboudreaux/cc-thinking-skills（MIT）的 lindy-effect 条目，内容按原始文献重写）
   version: v0.1-draft
+  model_type: 启发法
   source: Taleb《Antifragile》；Mandelbrot；Daepp et al., J. R. Soc. Interface 2015
 ---
 

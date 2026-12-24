@@ -9,6 +9,7 @@ metadata:
   author: modelosophy（蒸馏自可靠性工程 / 系统安全中的冗余与多样性
     + 《万物皆模型》冗余备份卡片）
   version: v1.0
+  model_type: 启发法
   source: docs/books/wanwu-jie-moxing/candidates/batch-7-B.md
 ---
 

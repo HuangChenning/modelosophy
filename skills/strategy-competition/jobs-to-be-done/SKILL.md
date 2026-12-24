@@ -12,6 +12,7 @@ metadata:
     Switch 访谈四力模型；结构参考 tjboudreaux/cc-thinking-skills（MIT）的 jobs-to-be-done 条目，
     内容按原始文献重写）
   version: v0.1-draft
+  model_type: 启发法
   source: Christensen et al.（2016）；Ulwick Outcome-Driven Innovation；Moesta / Spiek 的 Forces of Progress
 ---
 

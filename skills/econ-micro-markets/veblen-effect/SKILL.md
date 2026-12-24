@@ -5,6 +5,7 @@ description: >
 metadata:
   author: modelosophy（蒸馏自Veblen Theory of the Leisure Class + 炫耀性消费文献；可执行草案，待 skill-creator 后处理）
   version: v1.0
+  model_type: 实证发现
   source: docs/books/econ-micro-markets/veblen-effect.md
 ---
 

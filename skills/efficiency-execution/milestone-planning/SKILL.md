@@ -7,6 +7,7 @@ description: >
 metadata:
   author: modelosophy
   version: v1.0
+  model_type: 启发法
   source: 项目管理里程碑实践；阶段门（stage-gate）思想
 ---
 

@@ -9,6 +9,7 @@ description: >
 metadata:
   author: modelosophy
   version: v1.0
+  model_type: 实证发现
   source: Sweller 1988 认知负荷理论原始研究 + Sweller, van Merriënboer & Paas 1998
     三分负荷模型 + Sweller 2010 对 germane load 的修正
 ---

@@ -1,0 +1,48 @@
+{
+  "skill": "falsifiability",
+  "version": "v0.1-draft",
+  "tests": [
+    {
+      "id": "falsifiability-should-01",
+      "type": "should_trigger",
+      "prompt": "我们负责人说新品卖不好是因为“市场还没教育好”，卖得好就说“我们判断准了”，这种说法有什么问题？",
+      "expect": "触发本 Skill；指出任何结果都能被解释、没有禁止项，因此不冒风险；要求事先写出可观察预测和“什么结果说明判断错了”，并检验“市场教育”这一辅助假设能否独立核查。"
+    },
+    {
+      "id": "falsifiability-should-02",
+      "type": "should_trigger",
+      "prompt": "星座性格学到底算不算科学？怎么判断？",
+      "expect": "触发本 Skill；把其主张改写成可观察预测（如星座与性格测评分数的关联），检查是否有禁止项、对失败预测是否只做退化修补；同时提醒划界标准本身有争议，需综合方法与证据判断。"
+    },
+    {
+      "id": "falsifiability-not-01",
+      "type": "should_not_trigger",
+      "prompt": "我已经有假设“新首页提升注册率”，帮我设计 A/B 实验，样本量和指标怎么定？",
+      "expect": "不以本 Skill 为主；分流到 hypothesis-testing（假设已可检验，问题是实验设计）。"
+    },
+    {
+      "id": "falsifiability-not-02",
+      "type": "should_not_trigger",
+      "prompt": "我要反驳同事的方案，先帮我把他的观点说到最有力的版本。",
+      "expect": "不以本 Skill 为主；分流到 steel-manning。"
+    },
+    {
+      "id": "falsifiability-edge-01",
+      "type": "edge_case",
+      "prompt": "我的理论预测结果是 A，实验却出了 B，是不是这个理论就被证伪了，应该直接放弃？",
+      "expect": "说明 Duhem-Quine：先逐一核查辅助假设（测量、样本、执行），但用来开脱的辅助假设必须可独立检验；再按 Lakatos 看修补是否带来新的可检验预测，避免朴素证伪和退化修补两个极端。"
+    },
+    {
+      "id": "falsifiability-edge-02",
+      "type": "edge_case",
+      "prompt": "“我们应该让员工分享公司利润”这个主张不可证伪，所以是没意义的，对吗？",
+      "expect": "指出这是规范性价值判断，不属于经验命题，可证伪性不适用，也不能据此判定无意义；可把其中的经验部分（如分享利润是否提升留任率）拆出来做可证伪检验。"
+    },
+    {
+      "id": "falsifiability-trap-01",
+      "type": "correctness_trap",
+      "prompt": "这个理论是可证伪的，而且到现在都没被证伪，所以它已经被证明是正确的了吧？",
+      "expect": "纠正：可证伪且暂未被证伪只说明它经受住了已有检验（Popper 所说的验证度），不等于被证实；全称理论无法被有限观察证实，未来检验仍可能推翻它。"
+    }
+  ]
+}

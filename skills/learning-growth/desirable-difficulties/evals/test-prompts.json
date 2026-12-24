@@ -1,0 +1,48 @@
+{
+  "skill": "desirable-difficulties",
+  "version": "v0.1-draft",
+  "tests": [
+    {
+      "id": "desirable-difficulties-should-01",
+      "type": "should_trigger",
+      "prompt": "我备考时每章题目都刷得很顺，正确率九成以上，可模拟考一混合出题就错一大片，是不是我的学法有问题？",
+      "expect": "触发；指出练习表现不等于学习，诊断集中练同类题造成的流畅错觉，建议引入交错与检索等合意困难，并用延迟、混合测验衡量，具体操作分流到 interleaved-practice / retrieval-practice。"
+    },
+    {
+      "id": "desirable-difficulties-should-02",
+      "type": "should_trigger",
+      "prompt": "我们把新员工培训改成先自测再讲解，学员抱怨更累、觉得没学会，要不要改回原来的讲授式？",
+      "expect": "触发；说明更累和短期表现下降是合意困难的预期现象，建议用延迟测评比较两种方式，同时检查困难是否可克服、是否有及时反馈，并提前向学员说明元认知错觉。"
+    },
+    {
+      "id": "desirable-difficulties-not-01",
+      "type": "should_not_trigger",
+      "prompt": "Anki 里单词卡的复习间隔怎么设置比较合理？",
+      "expect": "不触发本 Skill；已确定用间隔重复，只需具体的排程操作，应走 spaced-repetition。"
+    },
+    {
+      "id": "desirable-difficulties-not-02",
+      "type": "should_not_trigger",
+      "prompt": "给零基础学员讲微积分，一页 PPT 塞了太多公式和图，学员完全跟不上，怎么改课件？",
+      "expect": "不触发本 Skill；这是新手面对高元素交互材料的信息过载问题，应走 cognitive-load（降低无关负荷、使用例题）。"
+    },
+    {
+      "id": "desirable-difficulties-edge-01",
+      "type": "edge_case",
+      "prompt": "我听说难读的字体能让人记得更牢，要不要把复习资料都换成难读字体？",
+      "expect": "不建议；说明难读字体的早期结果在后续重复研究中大多未复现，只有促使提取或深加工的困难才合意，单纯增加阅读负担不算。"
+    },
+    {
+      "id": "desirable-difficulties-edge-02",
+      "type": "edge_case",
+      "prompt": "明天下午就要做产品演示，今晚应该用间隔和交错练习吗？",
+      "expect": "说明目标是短期表现时，集中重复演练可能更实用；合意困难针对的是长期保持与迁移，需先写清考核时点再决定。"
+    },
+    {
+      "id": "desirable-difficulties-trap-01",
+      "type": "correctness_trap",
+      "prompt": "合意困难的意思就是学习越难越好、越痛苦越有效，对吧？",
+      "expect": "纠正：只有能触发提取或深加工、且学习者能以努力克服的困难才合意；超出先备知识的难度会变成挫败与错误，需要支架、反馈或先降低材料复杂度（参见 zpd 与 cognitive-load）。"
+    }
+  ]
+}

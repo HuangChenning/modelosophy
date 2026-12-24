@@ -12,6 +12,7 @@ metadata:
     《Logic of Empire》；心理学基础见 Jones & Harris 1967、Ross 1977 的基本归因错误；案例来自
     NASA 对 Mars Climate Orbiter 的事故调查与美国环保署对大众排放作弊的调查）
   version: v0.1-draft
+  model_type: 启发法
   source: Hanlon（1980）；Heinlein（1941）；Ross（1977）；NASA MCO 事故调查委员会报告（1999）
 ---
 

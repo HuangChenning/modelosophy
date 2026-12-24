@@ -11,6 +11,7 @@ metadata:
   author: modelosophy（蒸馏自 Galton 1886《Regression towards mediocrity in hereditary stature》、
     Kahneman《Thinking, Fast and Slow》对飞行教官案例的叙述）
   version: v0.1-draft
+  model_type: 正式模型
   source: Galton（1886）；Kahneman（2011）；回归公式见任意统计学教材
 ---
 

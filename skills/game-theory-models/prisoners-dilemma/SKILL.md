@@ -7,6 +7,7 @@ description: >
 metadata:
   author: modelosophy
   version: v1.0
+  model_type: 正式模型
   source: Tucker / Flood–Dresher；标准教材 2×2 PD
 ---
 

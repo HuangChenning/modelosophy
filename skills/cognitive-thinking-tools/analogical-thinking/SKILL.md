@@ -10,6 +10,7 @@ metadata:
   author: modelosophy（蒸馏自 Dedre Gentner 结构映射理论 Structure-Mapping + Holyoak/Thagard
     类比约束满足；非照抄《万物皆模型》卡片）
   version: v1.0
+  model_type: 启发法
   source: Gentner SMT；类比推理认知科学；研究审计 docs/books/cognitive-thinking-tools-m1/
 ---
 

@@ -9,6 +9,7 @@ description: >
 metadata:
   author: modelosophy
   version: v1.0
+  model_type: 启发法
   source: Eric Mazur 同伴教学法（Peer Instruction）研究 + Chi 等人 ICAP 框架中的
     互动性（Interactive）参照
 ---

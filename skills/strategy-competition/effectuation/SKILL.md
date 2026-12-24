@@ -11,6 +11,7 @@ metadata:
     专著《Effectual Entrepreneurship》；结构参考 tjboudreaux/cc-thinking-skills（MIT）的
     effectuation 条目，内容按原始文献重写）
   version: v0.1-draft
+  model_type: 启发法
   source: Sarasvathy《Causation and Effectuation》（Academy of Management Review, 2001）；《Effectuation - Elements of Entrepreneurial Expertise》（2008）
 ---
 

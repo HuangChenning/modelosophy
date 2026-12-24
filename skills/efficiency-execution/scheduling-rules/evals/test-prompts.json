@@ -1,0 +1,48 @@
+{
+  "skill": "scheduling-rules",
+  "version": "v0.1-draft",
+  "tests": [
+    {
+      "id": "scheduling-rules-should-01",
+      "type": "should_trigger",
+      "prompt": "今天有 6 个客户工单，每个耗时 10 分钟到 3 小时不等，我想让客户平均等待时间最短，应该怎么排？",
+      "expect": "触发本 Skill；主指标为平均完成时间，按工时从短到长（SPT/SJF）排序；提醒长工单可能被一直推后，可加等待上限。"
+    },
+    {
+      "id": "scheduling-rules-should-02",
+      "type": "should_trigger",
+      "prompt": "我们用 SAFe 的 WSJF 排需求，几个需求分数只差 0.2，到底谁先？WSJF 本身靠谱吗？",
+      "expect": "触发本 Skill；说明 WSJF 本质是 Smith 加权最短作业优先，规则本身有严格依据，但 SAFe 用相对估点相加相除，分差小于估计误差的条目应视为并列，再按依赖与风险等定先后。"
+    },
+    {
+      "id": "scheduling-rules-shouldnot-01",
+      "type": "should_not_trigger",
+      "prompt": "事情太多了，我想先分出哪些重要哪些紧急，哪些可以直接不做或交给别人。",
+      "expect": "不应以本 Skill 为主；这是筛选与授权问题，应分流到 eisenhower-matrix，之后再用本 Skill 给保留任务排序。"
+    },
+    {
+      "id": "scheduling-rules-shouldnot-02",
+      "type": "should_not_trigger",
+      "prompt": "装修项目里水电、泥瓦、木工有先后依赖，最快多久能完工、哪段最不能拖？",
+      "expect": "不应使用本 Skill；有依赖网络的工期分析应分流到 critical-path。"
+    },
+    {
+      "id": "scheduling-rules-edge-01",
+      "type": "edge_case",
+      "prompt": "最紧急的上线任务卡在等实习生改完一个小配置，但他手上排了一堆别的低优先级活，怎么办？",
+      "expect": "识别为优先级反转：高优先级在等低优先级任务占用的资源；应临时提升该配置任务的优先级（优先级继承）让它先完成，而不是让上线任务空等。"
+    },
+    {
+      "id": "scheduling-rules-edge-02",
+      "type": "edge_case",
+      "prompt": "我每天花一个多小时在 Notion 里重新给待办排序打分，但事情还是做不完。",
+      "expect": "识别为颠簸：排序与切换耗时接近干活时间；应停止精排，改为限制在制品、固定时段批处理，粗略顺序先做起来。"
+    },
+    {
+      "id": "scheduling-rules-trap-01",
+      "type": "correctness_trap",
+      "prompt": "按截止日期先后来排（EDD），就能让所有任务的总延误最少吧？",
+      "expect": "纠正：EDD 最小化的是最大延误（最糟那件迟多久），不是总延误；最小化延误任务个数要用 Moore-Hodgson，最小化总延误时长一般是 NP 难问题，没有简单最优规则；平均完成时间要用 SPT。"
+    }
+  ]
+}

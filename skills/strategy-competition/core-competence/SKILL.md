@@ -7,6 +7,7 @@ description: >
 metadata:
   author: modelosophy（蒸馏自 Prahalad & Hamel 核心能力理论，并与 RBV/VRIO 分流）
   version: v1.0
+  model_type: 启发法
   source: Prahalad & Hamel, “The Core Competence of the Corporation” (HBR, 1990)；docs/books/strategy-competition-batch/
 ---
 

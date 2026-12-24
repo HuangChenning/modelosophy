@@ -5,6 +5,7 @@ description: >
 metadata:
   author: modelosophy（蒸馏自产业组织范围经济定义（Panzar/Willig 等传统表述）；可执行草案，待 skill-creator 后处理）
   version: v1.0
+  model_type: 正式模型
   source: docs/books/econ-micro-markets/economies-of-scope.md
 ---
 

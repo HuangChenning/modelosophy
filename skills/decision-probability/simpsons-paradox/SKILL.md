@@ -11,6 +11,7 @@ metadata:
   author: modelosophy（蒸馏自 Simpson 1951、Bickel, Hammel & O'Connell 1975《Sex bias in graduate
     admissions》Science、Charig 等 1986 肾结石研究、Pearl《Causality》与《The Book of Why》）
   version: v0.1-draft
+  model_type: 正式模型
   source: Bickel et al.（1975）；Charig et al.（1986）；Pearl（2000, 2018）
 ---
 

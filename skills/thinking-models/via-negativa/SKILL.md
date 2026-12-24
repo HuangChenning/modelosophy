@@ -12,6 +12,7 @@ metadata:
     systematically overlook subtractive changes》Nature 592、Chesterton 1929《The Thing》的“栅栏”
     论证；结构参考 tjboudreaux/cc-thinking-skills（MIT）的 via-negativa 条目，内容按原始文献重写）
   version: v0.1-draft
+  model_type: 启发法
   source: Taleb《Antifragile》；Adams et al., Nature 2021；Chesterton《The Thing》（1929）
 ---
 

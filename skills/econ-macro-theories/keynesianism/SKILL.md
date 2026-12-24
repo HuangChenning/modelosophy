@@ -5,6 +5,7 @@ description: >
 metadata:
   author: modelosophy
   version: v1.0
+  model_type: 启发法
   source: Keynes 1936；IS-LM/AD-AS 教学框架；战后宏观稳定化文献；研究笔记 docs/books/econ-knowledge-skills/
 ---
 

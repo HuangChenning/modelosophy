@@ -11,6 +11,7 @@ metadata:
   author: modelosophy（蒸馏自 Fisher & Ury《Getting to Yes》1981、Raiffa《The Art and Science of
     Negotiation》1982；Camp David 案例见 Fisher & Ury 的讨论）
   version: v0.1-draft
+  model_type: 启发法
   source: Fisher & Ury（1981）；Raiffa（1982）；Follett 的整合式冲突解决思想
 ---
 

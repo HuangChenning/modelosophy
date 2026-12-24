@@ -12,6 +12,7 @@ metadata:
     《Intuition Pumps and Other Tools for Thinking》）、Kahneman–Klein 2009 对抗式合作论文；
     结构参考 tjboudreaux/cc-thinking-skills（MIT）的 steel-manning 条目，内容按原始文献重写）
   version: v0.1-draft
+  model_type: 启发法
   source: Mill《On Liberty》；Dennett（2013）转述 Anatol Rapoport；Kahneman & Klein, American Psychologist 2009
 ---
 

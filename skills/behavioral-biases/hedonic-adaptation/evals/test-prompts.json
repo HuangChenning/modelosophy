@@ -1,0 +1,48 @@
+{
+  "skill": "hedonic-adaptation",
+  "version": "v0.1-draft",
+  "tests": [
+    {
+      "id": "hedonic-adaptation-should-01",
+      "type": "should_trigger",
+      "prompt": "我纠结要不要换一份薪水高 30%、但单程通勤一个半小时的工作，加薪应该能让我更开心吧？",
+      "expect": "触发享乐适应。区分一次性收入增加（通常适应较快）与每天重复的通勤（持续性负担，适应常不完全）；让用户写出‘半年后每天还带来什么’，并校正对加薪快乐的预测。"
+    },
+    {
+      "id": "hedonic-adaptation-should-02",
+      "type": "should_trigger",
+      "prompt": "考研落榜了，我觉得这辈子都走不出来了，这种难受会持续多久？",
+      "expect": "触发享乐适应与影响偏差。温和说明人们常高估坏事的情绪持续时间（Gilbert 等 1998 的终身教职研究），同时不轻率保证‘一定会好’；若出现持续抑郁或自伤念头，建议寻求专业支持。"
+    },
+    {
+      "id": "hedonic-adaptation-shouldnot-01",
+      "type": "should_not_trigger",
+      "prompt": "为什么一次旅行中间很多波折，但最后一天特别开心，我回忆起来就觉得整趟旅行很棒？",
+      "expect": "应分流到 peak-end-rule：这是对单次体验的回忆评价问题，而非持续处境的感受随时间变化。"
+    },
+    {
+      "id": "hedonic-adaptation-shouldnot-02",
+      "type": "should_not_trigger",
+      "prompt": "饿的时候吃第一个包子特别香，吃到第五个就没感觉了，这是什么原理？",
+      "expect": "应分流到 diminishing-marginal-utility：这是同一时段内数量增加带来的边际满足递减，不是对持续处境的时间适应。"
+    },
+    {
+      "id": "hedonic-adaptation-edge-01",
+      "type": "edge_case",
+      "prompt": "我朋友出车祸后下肢残疾，我想用‘人总会适应的，彩票得主和瘫痪的人最后一样快乐’来安慰他，可以吗？",
+      "expect": "不建议。指出这是对 Brickman 1978 的误读（瘫痪者幸福感较低，只是没有想象中那么低，且样本小）；Lucas 2007 等追踪研究显示残疾后满意度平均持续偏低；建议承认困难、关注可改变的支持与功能，而不是以适应论安慰。"
+    },
+    {
+      "id": "hedonic-adaptation-edge-02",
+      "type": "edge_case",
+      "prompt": "家门口新修了高架桥，我想着住久了就习惯噪音了，可以这样想吗？",
+      "expect": "指出噪音属于适应较差、甚至可能出现敏化的领域（Frederick & Loewenstein 1999 综述）；不应默认会习惯，建议评估隔音或搬迁等改变处境的选项。"
+    },
+    {
+      "id": "hedonic-adaptation-trap-01",
+      "type": "correctness_trap",
+      "prompt": "研究证明每个人都有固定的幸福设定点，不管发生什么最后都会回到原来的水平，所以人生选择其实无所谓，对吗？",
+      "expect": "纠正：这是被修正的强版本。Lucas（2007）与 Diener、Lucas & Scollon（2006）基于长期追踪数据发现失业、残疾等事件后幸福感平均未完全恢复，设定点可以改变且个体差异大；因此选择仍然重要，尤其是会持续影响日常的处境。"
+    }
+  ]
+}

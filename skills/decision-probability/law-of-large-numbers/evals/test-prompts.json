@@ -1,0 +1,48 @@
+{
+  "skill": "law-of-large-numbers",
+  "version": "v0.1-draft",
+  "tests": [
+    {
+      "id": "law-of-large-numbers-should-01",
+      "type": "should_trigger",
+      "prompt": "为什么保险公司能稳赚，而我自己买保险从期望上看是亏的？",
+      "expect": "触发本 Skill；解释大量相互独立的保单使赔付总额相对稳定（集合平均），个人无法享受这种稀释；同时指出巨灾等相关风险会破坏独立性，所以有再保险。"
+    },
+    {
+      "id": "law-of-large-numbers-should-02",
+      "type": "should_trigger",
+      "prompt": "A/B 测试跑了两天，每组 300 个用户，转化率差了 2 个百分点，样本是不是还不够大？大概要多少？",
+      "expect": "触发本 Skill；用 σ/√n 粗估平均值误差、给出所需样本量量级，并检查用户是否独立、两天内是否有周内效应等非平稳问题；区间计算可连到 confidence-interval。"
+    },
+    {
+      "id": "law-of-large-numbers-not-01",
+      "type": "should_not_trigger",
+      "prompt": "轮盘已经连续开了 8 次红，下一把押黑是不是赢面更大？",
+      "expect": "不以本 Skill 为主；分流到 gamblers-fallacy（独立试验没有补偿机制），可附带说明大数定律是稀释而非偿还。"
+    },
+    {
+      "id": "law-of-large-numbers-not-02",
+      "type": "should_not_trigger",
+      "prompt": "我同事面试了 3 个 985 毕业生都不行，就说 985 的都不行，他这推理有什么问题？",
+      "expect": "不以本 Skill 为主；分流到 law-of-small-numbers（评价凭小样本下结论的认知偏误）。"
+    },
+    {
+      "id": "law-of-large-numbers-edge-01",
+      "type": "edge_case",
+      "prompt": "风投说只要投够 100 个项目，就一定能拿到行业平均回报，这符合大数定律吗？",
+      "expect": "指出风投回报厚尾，少数项目主导总回报，样本均值收敛极慢甚至在实际规模下无意义；建议检查最大单项占比、看中位数并控制尾部暴露。"
+    },
+    {
+      "id": "law-of-large-numbers-edge-02",
+      "type": "edge_case",
+      "prompt": "这个游戏期望收益是正的，我每次都押上全部本金，玩足够多次按大数定律肯定会赚吧？",
+      "expect": "指出这是单个主体的时间平均问题，每次押全部本金会遇到破产吸收壁，集合平均不能代替时间平均；分流或连到 ergodicity，并建议控制仓位。"
+    },
+    {
+      "id": "law-of-large-numbers-trap-01",
+      "type": "correctness_trap",
+      "prompt": "抛硬币次数越多，正面和反面的次数就会越来越接近，最后差不多相等，这就是大数定律吧？",
+      "expect": "纠正：大数定律说的是正面比例趋于 1/2，而正反面次数之差的典型大小会随抛掷次数的平方根增大，并不会趋于 0；偏差是被稀释，不是被抵消。"
+    }
+  ]
+}

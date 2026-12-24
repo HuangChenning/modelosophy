@@ -7,6 +7,7 @@ description: >
 metadata:
   author: modelosophy（蒸馏自Tversky & Kahneman 对小数定律的批判）
   version: v1.0
+  model_type: 实证发现
   source: docs/books/behavioral-biases/law-of-small-numbers/
 ---
 

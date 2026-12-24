@@ -11,6 +11,7 @@ metadata:
   author: modelosophy（蒸馏自 Snowden & Kurtz 2003 IBM Systems Journal、Snowden & Boone 2007 HBR；
     结构参考 tjboudreaux/cc-thinking-skills（MIT）的 cynefin 条目，内容按原始文献重写）
   version: v0.1-draft
+  model_type: 启发法
   source: Snowden & Kurtz《The new dynamics of strategy》；Snowden & Boone《A Leader's Framework for Decision Making》
 ---
 

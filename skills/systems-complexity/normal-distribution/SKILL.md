@@ -8,6 +8,7 @@ description: >
 metadata:
   author: modelosophy（蒸馏自概率论中心极限与测量误差传统；强调与幂律对照的可执行判据）
   version: v1.0
+  model_type: 正式模型
   source: Gaussian / CLT；研究审计 docs/books/systems-complexity-batch2/
 ---
 

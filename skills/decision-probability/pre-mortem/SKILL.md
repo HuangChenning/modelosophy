@@ -9,6 +9,7 @@ description: >
 metadata:
   author: modelosophy（蒸馏自 Gary Klein 事前验尸方法 + Kahneman 推广的 prospective hindsight）
   version: v1.0
+  model_type: 启发法
   source: Klein pre-mortem；判断与决策；研究审计 docs/books/decision-probability-m2/
 ---
 

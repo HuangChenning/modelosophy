@@ -11,6 +11,7 @@ metadata:
     判断分区参考 tjboudreaux/cc-thinking-skills（MIT）的 circle-of-competence 条目，但该条目
     把概念改写成了“AI 回答的事实依据检查”，本条回归原始含义，并把该用法作为一种延伸应用）
   version: v0.1-draft
+  model_type: 启发法
   source: Buffett《1996 Chairman's Letter》；Munger 相关演讲；Kruger & Dunning 1999（边界误判的心理基础）
 ---
 

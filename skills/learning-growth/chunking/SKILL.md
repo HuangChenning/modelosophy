@@ -7,6 +7,7 @@ description: >
 metadata:
   author: modelosophy（蒸馏自 Miller 工作记忆、Chase & Simon 棋块等专长与组块文献）
   version: v1.0
+  model_type: 实证发现
   source: chunking；Miller 1956；Chase & Simon chess chunks；认知负荷相关实践
 ---
 

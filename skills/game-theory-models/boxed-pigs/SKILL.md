@@ -7,6 +7,7 @@ description: >
 metadata:
   author: modelosophy
   version: v1.0
+  model_type: 正式模型
   source: 经典非对称 2×2 寓言；公共品不对称
 ---
 

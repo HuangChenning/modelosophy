@@ -10,6 +10,7 @@ metadata:
   author: modelosophy（蒸馏自 Kahneman《思考，快与慢》+ Stanovich & West 双加工 + Klein RPD 反馈条件
     + 《万物皆模型》卡尼曼双系统卡片）
   version: v1.0
+  model_type: 实证发现
   source: docs/books/wanwu-jie-moxing/candidates/batch-19-30.md
 ---
 

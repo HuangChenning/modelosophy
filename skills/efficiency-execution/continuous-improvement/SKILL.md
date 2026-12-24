@@ -7,6 +7,7 @@ description: >
 metadata:
   author: modelosophy
   version: v1.0
+  model_type: 启发法
   source: Toyota Kaizen；Imai Masaaki；精益持续改进实践
 ---
 

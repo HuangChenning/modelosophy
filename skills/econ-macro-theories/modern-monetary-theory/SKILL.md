@@ -5,6 +5,7 @@ description: >
 metadata:
   author: modelosophy
   version: v1.0
+  model_type: 启发法
   source: MMT 文献（Kelton 等）；主流批评（宏观预算约束、通胀风险）；研究笔记 docs/books/econ-knowledge-skills/
 ---
 

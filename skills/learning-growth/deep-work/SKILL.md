@@ -8,6 +8,7 @@ description: >
 metadata:
   author: modelosophy（蒸馏自 Cal Newport Deep Work 实践框架 + 注意力/认知负荷常识）
   version: v1.0
+  model_type: 启发法
   source: Newport Deep Work；注意力管理实践
 ---
 

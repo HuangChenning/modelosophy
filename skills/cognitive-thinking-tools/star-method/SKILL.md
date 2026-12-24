@@ -10,6 +10,7 @@ metadata:
   author: modelosophy（蒸馏自行为面试中广泛使用的 STAR 叙事结构；
     与 SCQA / 金字塔分流）
   version: v1.0
+  model_type: 启发法
   source: 行为面试 STAR 惯例；研究审计 docs/books/cognitive-thinking-tools-m1/
 ---
 

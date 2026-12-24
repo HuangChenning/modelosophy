@@ -5,6 +5,7 @@ description: >
 metadata:
   author: modelosophy（蒸馏自保险经济学与委托-代理文献中的道德风险传统；可执行草案，待 skill-creator 后处理）
   version: v1.0
+  model_type: 正式模型
   source: docs/books/econ-micro-markets/moral-hazard.md
 ---
 

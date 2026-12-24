@@ -11,6 +11,7 @@ metadata:
     economic settings》、Newton 1990 斯坦福博士论文的敲击实验，Heath & Heath《Made to Stick》
     的转述）
   version: v0.1-draft
+  model_type: 实证发现
   source: Camerer et al.（1989）；Newton（1990）；Birch & Bloom（2007）
 ---
 

@@ -8,6 +8,7 @@ metadata:
   author: modelosophy（蒸馏自 von Neumann-Morgenstern / Nash 直觉 + 经典 2×2 博弈
     + 《万物皆模型》博弈论卡片）
   version: v1.0
+  model_type: 正式模型
   source: docs/books/wanwu-jie-moxing/candidates/batch-7-D.md
 ---
 

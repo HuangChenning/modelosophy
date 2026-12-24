@@ -11,6 +11,7 @@ metadata:
   author: modelosophy（蒸馏自 Dewey 反省思维、APA/Facione Delphi 报告
     + 《万物皆模型》批判性思维卡片）
   version: v1.0
+  model_type: 启发法
   source: docs/books/wanwu-jie-moxing/candidates/batch-8-remaining-eight.md
 ---
 

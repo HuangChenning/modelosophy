@@ -5,6 +5,7 @@ description: >
 metadata:
   author: modelosophy
   version: v1.0
+  model_type: 正式模型
   source: Malthus；统一增长理论/经济史；研究笔记 docs/books/econ-knowledge-skills/
 ---
 

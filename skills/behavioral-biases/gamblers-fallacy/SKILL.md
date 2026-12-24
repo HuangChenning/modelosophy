@@ -7,6 +7,7 @@ description: >
 metadata:
   author: modelosophy（蒸馏自Tversky & Kahneman 机遇的信念 / 赌场实践）
   version: v1.0
+  model_type: 实证发现
   source: docs/books/behavioral-biases/gamblers-fallacy/
 ---
 

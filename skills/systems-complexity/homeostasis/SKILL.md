@@ -8,6 +8,7 @@ description: >
 metadata:
   author: modelosophy（蒸馏自 Cannon 内稳态与控制论负反馈；组织/产品可操作化）
   version: v1.0
+  model_type: 正式模型
   source: homeostasis / negative feedback control；研究审计 docs/books/systems-complexity-batch2/
 ---
 

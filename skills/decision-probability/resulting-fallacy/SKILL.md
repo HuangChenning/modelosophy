@@ -11,6 +11,7 @@ metadata:
   author: modelosophy（蒸馏自 Baron & Hershey 1988 JPSP《Outcome bias in decision evaluation》、
     Duke 2018《Thinking in Bets》、Mauboussin 2012《The Success Equation》）
   version: v0.1-draft
+  model_type: 实证发现
   source: Baron & Hershey（1988）；Duke（2018）；Mauboussin（2012）
 ---
 

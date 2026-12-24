@@ -8,9 +8,9 @@ SWOT, first principles, MECE, compound thinking, second-order thinking — each 
 
 ## What's here now
 
-This repository is early. There are **407** executable Skills under `skills/<category>/` (category READMEs remain the per-domain index; `_templates` is not a skill).
+This repository is early. There are **436** executable Skills under `skills/<category>/` (category READMEs remain the per-domain index; `_templates` is not a skill). Every Skill carries a `metadata.model_type` tag (`正式模型` formal model / `实证发现` empirical finding / `启发法` heuristic) so heuristics are not taught as universal laws.
 
-**384 of the 407 Skills have completed Socratic self-checks, test set creation (>=10 test prompts per skill covering 4 categories with >=2 correctness traps), `quick_validate.py` structure validation, and independent blind testing, and are `version: v1.0`. The other 23 are `v0.1-draft` and have not been blind-tested: 10 were adapted from [tjboudreaux/cc-thinking-skills](https://github.com/tjboudreaux/cc-thinking-skills) (MIT), 13 were added after reviewing [mattnowdev/thinking-partner](https://github.com/mattnowdev/thinking-partner) (MIT) — 12 models plus the `thinking-partner` entry-point router — all rewritten from primary sources with 7–10 eval cases each.**
+**384 of the 436 Skills have completed Socratic self-checks, test set creation (>=10 test prompts per skill covering 4 categories with >=2 correctness traps), `quick_validate.py` structure validation, and independent blind testing, and are `version: v1.0`. The other 52 are `v0.1-draft` and have not been blind-tested: 10 were adapted from [tjboudreaux/cc-thinking-skills](https://github.com/tjboudreaux/cc-thinking-skills) (MIT), 13 were added after reviewing [mattnowdev/thinking-partner](https://github.com/mattnowdev/thinking-partner) (MIT) — 12 models plus the `thinking-partner` entry-point router — and 29 were added after a gap audit against [kcchien/model-thinking](https://github.com/kcchien/model-thinking) (MIT), all rewritten from primary sources with 7–12 eval cases each.**
 
 Useful fields from an earlier “9-field card” draft (author, misuse, memory hook, …) may be absorbed into executable `SKILL.md` sections; cards are **not** the primary deliverable. Plan: [`ROADMAP.md`](ROADMAP.md). Repository-level history: [`CHANGELOG.md`](CHANGELOG.md).
 
@@ -20,19 +20,19 @@ Category snapshot (full per-skill blurbs: [Skill catalog](#skill-catalog)):
 | --- | ---: | ---: | ---: | --- |
 | [Business / Org Intel](skills/business/README.md) | 6 | 6 | 0 | [index](#business-/-org-intel1) |
 | [Thinking Models](skills/thinking-models/README.md) | 32 | 25 | 7 | [index](#thinking-models32) |
-| [Cognitive Thinking Tools](skills/cognitive-thinking-tools/README.md) | 36 | 33 | 3 | [index](#cognitive-thinking-tools36) |
-| [Decision & Probability](skills/decision-probability/README.md) | 30 | 24 | 6 | [index](#decision--probability30) |
-| [Learning & Growth](skills/learning-growth/README.md) | 30 | 30 | 0 | [index](#learning--growth30) |
-| [Strategy & Competition](skills/strategy-competition/README.md) | 33 | 31 | 2 | [index](#strategy--competition33) |
-| [Efficiency & Execution](skills/efficiency-execution/README.md) | 31 | 31 | 0 | [index](#efficiency--execution31) |
-| [Systems & Complexity](skills/systems-complexity/README.md) | 24 | 23 | 1 | [index](#systems--complexity24) |
+| [Cognitive Thinking Tools](skills/cognitive-thinking-tools/README.md) | 38 | 33 | 5 | [index](#cognitive-thinking-tools38) |
+| [Decision & Probability](skills/decision-probability/README.md) | 39 | 24 | 15 | [index](#decision--probability39) |
+| [Learning & Growth](skills/learning-growth/README.md) | 31 | 30 | 1 | [index](#learning--growth31) |
+| [Strategy & Competition](skills/strategy-competition/README.md) | 35 | 31 | 4 | [index](#strategy--competition35) |
+| [Efficiency & Execution](skills/efficiency-execution/README.md) | 33 | 31 | 2 | [index](#efficiency--execution33) |
+| [Systems & Complexity](skills/systems-complexity/README.md) | 31 | 23 | 8 | [index](#systems--complexity31) |
 | [Macroeconomic Theories](skills/econ-macro-theories/README.md) | 30 | 30 | 0 | [index](#macroeconomic-theories30) |
-| [Microeconomics & Markets](skills/econ-micro-markets/README.md) | 30 | 30 | 0 | [index](#microeconomics--markets30) |
-| [Game Theory & Strategy](skills/game-theory-models/README.md) | 32 | 31 | 1 | [index](#game-theory--strategy32) |
-| [Behavioral Biases](skills/behavioral-biases/README.md) | 31 | 30 | 1 | [index](#behavioral-biases31) |
+| [Microeconomics & Markets](skills/econ-micro-markets/README.md) | 31 | 30 | 1 | [index](#microeconomics--markets31) |
+| [Game Theory & Strategy](skills/game-theory-models/README.md) | 33 | 31 | 2 | [index](#game-theory--strategy33) |
+| [Behavioral Biases](skills/behavioral-biases/README.md) | 35 | 30 | 5 | [index](#behavioral-biases35) |
 | [Finance & Investing](skills/finance-investing-models/README.md) | 30 | 30 | 0 | [index](#finance--investing30) |
 | [Systems & Classic Effects](skills/systems-classic-effects/README.md) | 32 | 30 | 2 | [index](#systems--classic-effects32) |
-| **Total** | **407** | **384** | **23** | |
+| **Total** | **436** | **384** | **52** | |
 
 Skills formerly under Thinking Models have been moved into domain categories in batches (including **25** this round into cognitive / decision / learning / strategy / efficiency / complexity); they are listed only under the new categories.
 
@@ -71,9 +71,9 @@ Skills that render an HTML report follow the shared visual spec in [`DESIGN.md`]
 
 ## Limitations
 
-The library is still early — **407** executable models across categories (`business/` 6 + `thinking-models/` 32 + the other 12 categories 369, the last of which just reached its ~30/category roster target). Known gaps, stated plainly:
+The library is still early — **436** executable models across categories (`business/` 6 + `thinking-models/` 32 + the other 12 categories 398). Known gaps, stated plainly:
 
-- **384 of 407 are `v1.0`; 23 are `v0.1-draft`.** The 384 `v1.0` Skills have completed eval set expansion (>=10 test prompts per skill covering should_trigger, should_not_trigger, edge_case, and >=2 correctness traps), Socratic self-checks, and structure validation.
+- **384 of 436 are `v1.0`; 52 are `v0.1-draft`.** The 384 `v1.0` Skills have completed eval set expansion (>=10 test prompts per skill covering should_trigger, should_not_trigger, edge_case, and >=2 correctness traps), Socratic self-checks, and structure validation.
 - **All 384 `v1.0` Skills average 10+ eval cases covering 4 types.** Every such skill includes should_trigger, should_not_trigger, edge_case, and >=2 correctness traps. A benchmark run across 3,737 test prompts (predating the most recent 7-skill addition; not yet re-run) achieved a 99.65% overall pass rate. Note: evals verify triggering and routing precision, not factual accuracy.
 - **`v1.0` is not a content-accuracy guarantee.** A 2026-08-19 content audit (three rounds) read all 350 `SKILL.md` files that existed at the time for factual/logical correctness — full coverage of that snapshot, not sampling — and fixed 50 real issues found on both sides of the version line: mojibake'd formula subscripts, misremembered experiment/citation details, a naming clash between two same-named formulas, self-contradictions between a skill's own steps and its stated boundaries, an unresolved theory conflict between two strategy skills, and — in the `v1.0` set specifically — a router skill (`munger-misjudgment`) whose lookup table pointed at five wrong or missing targets. The underlying lesson stands regardless: blind testing checks triggering, not facts, and neither draft nor `v1.0` status should be read as "fact-checked." See [`ROADMAP.md`](ROADMAP.md) for the full audit trail.
 
@@ -130,7 +130,7 @@ General reasoning, leadership, communication (domain-specific items moved out).
 - **[thinking-partner](skills/thinking-models/thinking-partner/SKILL.md)** — Thinking partner (entry point): clarify, read the user's thinking state, route to 2-3 models and apply them one question at a time. (`v0.1-draft`)
 - **[via-negativa](skills/thinking-models/via-negativa/SKILL.md)** — Via negativa: ask what to remove before adding; guard load-bearing controls with a Chesterton's-fence check. (`v0.1-draft`, adapted import)
 
-### Cognitive Thinking Tools（36）
+### Cognitive Thinking Tools（38）
 
 First principles, structured decomposition, critical thinking tools.
 
@@ -140,12 +140,14 @@ First principles, structured decomposition, critical thinking tools.
 - **[bab](skills/cognitive-thinking-tools/bab/SKILL.md)** — BAB: Before–After–Bridge — a positive-vision sales copy structure (≠ pas's fear-driven agitation).
 - **[backward-goal](skills/cognitive-thinking-tools/backward-goal/SKILL.md)** — Backward goal: define a verifiable end state, then plan prerequisites back to today.
 - **[concept-map](skills/cognitive-thinking-tools/concept-map/SKILL.md)** — Concept map: proposition networks with linking words.
+- **[constraint-relaxation](skills/cognitive-thinking-tools/constraint-relaxation/SKILL.md)** — Constraint relaxation: when over-constrained, relax to find bounds, then tighten back. (`v0.1-draft`)
 - **[correlation-vs-causation](skills/cognitive-thinking-tools/correlation-vs-causation/SKILL.md)** — Correlation vs causation: rule out reverse causality, confounding, selection and chance before claiming an effect. (`v0.1-draft`)
 - **[critical-thinking](skills/cognitive-thinking-tools/critical-thinking/SKILL.md)** — Critical thinking: Facione Delphi skills (interpretation, analysis, evaluation, inference, explanation, self-regulation).
 - **[cross-validation-thinking](skills/cognitive-thinking-tools/cross-validation-thinking/SKILL.md)** — Cross-validation thinking: corroborate claims via independent evidence paths (≠ ML k-fold).
 - **[decision-matrix](skills/cognitive-thinking-tools/decision-matrix/SKILL.md)** — Decision matrix: multi-criteria weighted scoring with sensitivity (probability trees → decision-probability).
 - **[diamond-six-steps](skills/cognitive-thinking-tools/diamond-six-steps/SKILL.md)** — Diamond six steps: two diverge–converge cycles with stage gates.
 - **[fab](skills/cognitive-thinking-tools/fab/SKILL.md)** — FAB: Feature–Advantage–Benefit structure for explaining a product/feature's value.
+- **[falsifiability](skills/cognitive-thinking-tools/falsifiability/SKILL.md)** — Falsifiability: ask what evidence would refute a claim, and know the limits of naive falsificationism. (`v0.1-draft`)
 - **[first-principles](skills/cognitive-thinking-tools/first-principles/SKILL.md)** — First principles: strip a claim to hard facts/constraints, then rebuild upward without analogy crutches.
 - **[five-whys](skills/cognitive-thinking-tools/five-whys/SKILL.md)** — Five Whys: drill a causal chain to an actionable root cause.
 - **[force-field-analysis](skills/cognitive-thinking-tools/force-field-analysis/SKILL.md)** — Force field analysis: list driving and restraining forces; weaken restraints before pushing harder. (`v0.1-draft`)
@@ -171,7 +173,7 @@ First principles, structured decomposition, critical thinking tools.
 - **[thought-experiment](skills/cognitive-thinking-tools/thought-experiment/SKILL.md)** — Thought experiment: probe principles in counterfactual setups with explicit limits.
 - **[triz](skills/cognitive-thinking-tools/triz/SKILL.md)** — TRIZ: frame design contradictions and seek non-compromise inventive moves.
 
-### Decision & Probability（30）
+### Decision & Probability（39）
 
 Expected value, decision trees, Bayesian updating, Monte Carlo, journals/AAR, and other decisions under uncertainty (M2 + M2b batches included).
 
@@ -179,22 +181,30 @@ Expected value, decision trees, Bayesian updating, Monte Carlo, journals/AAR, an
 - **[asymmetric-payoff](skills/decision-probability/asymmetric-payoff/SKILL.md)** — Asymmetric payoff: compare upside/downside shapes, not means alone.
 - **[base-rate](skills/decision-probability/base-rate/SKILL.md)** — Base rate / reference class: anchor on class frequencies before case details.
 - **[bayesian-updating](skills/decision-probability/bayesian-updating/SKILL.md)** — Bayesian updating: prior × likelihood → posterior.
+- **[confidence-interval](skills/decision-probability/confidence-interval/SKILL.md)** — Confidence intervals: how uncertain an estimate is, and what '95%' actually means. (`v0.1-draft`)
 - **[decision-journal](skills/decision-probability/decision-journal/SKILL.md)** — Decision journal: pre-register beliefs/forecasts for calibration.
 - **[decision-tree](skills/decision-probability/decision-tree/SKILL.md)** — Decision tree: multi-stage choices with known options, uncertain outcomes, and estimable probabilities/payoffs.
+- **[ergodicity](skills/decision-probability/ergodicity/SKILL.md)** — Ergodicity: ensemble averages are not time averages; a positive-EV bet can still ruin the individual. (`v0.1-draft`)
 - **[expected-utility](skills/decision-probability/expected-utility/SKILL.md)** — Expected utility: choose when money is nonlinear or ruin matters.
 - **[expected-value](skills/decision-probability/expected-value/SKILL.md)** — Expected value: quantify uncertain outcomes as probability-weighted averages (EV = Σ p·x).
+- **[explore-exploit](skills/decision-probability/explore-exploit/SKILL.md)** — Explore/exploit: the multi-armed bandit view; let the remaining horizon decide how much to try new options. (`v0.1-draft`)
 - **[grey-thinking](skills/decision-probability/grey-thinking/SKILL.md)** — Grey thinking: hold revisable confidence instead of binary certainty.
 - **[kepner-tregoe](skills/decision-probability/kepner-tregoe/SKILL.md)** — Kepner-Tregoe: IS/IS-NOT difference analysis for causes plus MUST/WANT decision analysis. (`v0.1-draft`, adapted import)
+- **[law-of-large-numbers](skills/decision-probability/law-of-large-numbers/SKILL.md)** — Law of large numbers: when sample averages converge, and when they don't (i.i.d. vs fat tails). (`v0.1-draft`)
 - **[loss-function](skills/decision-probability/loss-function/SKILL.md)** — Loss function: asymmetric error costs → action/threshold.
 - **[margin-of-safety](skills/decision-probability/margin-of-safety/SKILL.md)** — Margin of safety: size the buffer from error distribution and breach cost, not a magic multiplier. (`v0.1-draft`, adapted import)
 - **[monte-carlo](skills/decision-probability/monte-carlo/SKILL.md)** — Monte Carlo: sample uncertain inputs to get outcome distributions.
 - **[mvp](skills/decision-probability/mvp/SKILL.md)** — MVP: minimum artifact that tests the riskiest assumption.
 - **[ooda-loop](skills/decision-probability/ooda-loop/SKILL.md)** — OODA loop: observe–orient–decide–act under competitive tempo.
+- **[optimal-stopping](skills/decision-probability/optimal-stopping/SKILL.md)** — Optimal stopping: the secretary problem and the 37% rule, and the assumptions behind them. (`v0.1-draft`)
+- **[overfitting](skills/decision-probability/overfitting/SKILL.md)** — Overfitting: great in-sample, broken out-of-sample; separate signal from noise. (`v0.1-draft`)
 - **[oz-principle](skills/decision-probability/oz-principle/SKILL.md)** — Oz Principle: Above the Line accountability (See–Own–Solve–Do).
 - **[planning-fallacy](skills/decision-probability/planning-fallacy/SKILL.md)** — Planning fallacy: correct optimistic schedules with outside view.
 - **[pre-mortem](skills/decision-probability/pre-mortem/SKILL.md)** — Pre-mortem: assume failure already happened to surface preventable causes.
+- **[precautionary-principle](skills/decision-probability/precautionary-principle/SKILL.md)** — Precautionary principle: strong and weak versions for severe, irreversible risks under thin evidence, and their critiques. (`v0.1-draft`)
 - **[probability-thinking](skills/decision-probability/probability-thinking/SKILL.md)** — Probability thinking: define events and speak in probabilities.
 - **[rapid-experimentation](skills/decision-probability/rapid-experimentation/SKILL.md)** — Rapid experimentation: short falsifiable loops with kill criteria.
+- **[real-options](skills/decision-probability/real-options/SKILL.md)** — Real options: the right to delay, stage or abandon is worth more under uncertainty. (`v0.1-draft`)
 - **[red-team](skills/decision-probability/red-team/SKILL.md)** — Red team: structured independent attack on a plan.
 - **[regression-to-the-mean](skills/decision-probability/regression-to-the-mean/SKILL.md)** — Regression to the mean: extreme outcomes drift back on their own; don't credit the intervention. (`v0.1-draft`)
 - **[regret-minimization](skills/decision-probability/regret-minimization/SKILL.md)** — Regret minimization: the Bezos 'look back at 80' heuristic versus Savage's minimax regret. (`v0.1-draft`)
@@ -205,8 +215,9 @@ Expected value, decision trees, Bayesian updating, Monte Carlo, journals/AAR, an
 - **[sensitivity-analysis](skills/decision-probability/sensitivity-analysis/SKILL.md)** — Sensitivity analysis: find flip assumptions and robust regions.
 - **[simpsons-paradox](skills/decision-probability/simpsons-paradox/SKILL.md)** — Simpson's paradox: when subgroup and aggregate results flip, use causal structure to pick which to trust. (`v0.1-draft`)
 - **[threshold-effect](skills/decision-probability/threshold-effect/SKILL.md)** — Threshold effect: dose/rule cutoffs (≠ tipping-point phase change).
+- **[wrap-decision](skills/decision-probability/wrap-decision/SKILL.md)** — WRAP: widen options, reality-test assumptions, attain distance, prepare to be wrong. (`v0.1-draft`)
 
-### Learning & Growth（30）
+### Learning & Growth（31）
 
 Feynman, flow, metacognition, forgetting curve, antifragility, M3 batch (deliberate practice, SRS, growth mindset, deep work, ZPD, 10k-hours), plus batches (retrieval/interleaving/transfer, dual coding, elaborative interrogation, chunking, T-shaped, learning-pyramid caveat, mentorship, learning-by-teaching, meta-learning, unlearning), plus a 2026-08-19 roster-completion batch (habit formation, project-based learning, peer instruction, cognitive load, self-explanation, production effect, sleep consolidation).
 
@@ -215,6 +226,7 @@ Feynman, flow, metacognition, forgetting curve, antifragility, M3 batch (deliber
 - **[cognitive-load](skills/learning-growth/cognitive-load/SKILL.md)** — Cognitive load theory: keep intrinsic/extraneous/germane load within limited working-memory capacity.
 - **[deep-work](skills/learning-growth/deep-work/SKILL.md)** — Deep work: protect uninterrupted high-cognitive focus blocks (canonical home; efficiency category cross-links only).
 - **[deliberate-practice](skills/learning-growth/deliberate-practice/SKILL.md)** — Deliberate practice: train just beyond comfort with goals, feedback, and weak-point focus.
+- **[desirable-difficulties](skills/learning-growth/desirable-difficulties/SKILL.md)** — Desirable difficulties: which kinds and how much difficulty help long-term retention. (`v0.1-draft`)
 - **[dual-coding](skills/learning-growth/dual-coding/SKILL.md)** — Dual coding: align verbal and imagistic representations for dual retrieval cues.
 - **[elaborative-interrogation](skills/learning-growth/elaborative-interrogation/SKILL.md)** — Elaborative interrogation: ask why a claim is sensible to anchor it in prior knowledge.
 - **[feynman-technique](skills/learning-growth/feynman-technique/SKILL.md)** — Feynman technique: expose gaps by teaching a concept in plain language, then repair and retry.
@@ -241,7 +253,7 @@ Feynman, flow, metacognition, forgetting curve, antifragility, M3 batch (deliber
 - **[unlearning](skills/learning-growth/unlearning/SKILL.md)** — Unlearning: retire interfering old knowledge/responses under managed triggers.
 - **[zpd](skills/learning-growth/zpd/SKILL.md)** — Zone of proximal development: place tasks between independent and assisted success with fading scaffolds.
 
-### Strategy & Competition（33）
+### Strategy & Competition（35）
 
 Five forces, moats, flywheels, SWOT, blue ocean, second curve, disruption, BCG, GE–McKinsey, 7S, OKR, VRIO, plus batches (Ansoff, BSC, value chain, generic strategies/clock, positioning, platform, RBV/core competence, KPI), plus a 2026-08-19 roster-completion batch (Business Model Canvas, strategy map, dynamic capabilities, Porter's Diamond, Three Horizons, strategic intent) awaiting blind testing.
 
@@ -257,6 +269,7 @@ Five forces, moats, flywheels, SWOT, blue ocean, second curve, disruption, BCG, 
 - **[dynamic-capabilities](skills/strategy-competition/dynamic-capabilities/SKILL.md)** — Dynamic capabilities: sensing-seizing-transforming ability to reconfigure resources as environments shift fast — a direct critique of static RBV/VRIO.
 - **[economic-moat](skills/strategy-competition/economic-moat/SKILL.md)** — Economic moat: assess whether a firm can sustain excess returns via durable competitive advantages.
 - **[effectuation](skills/strategy-competition/effectuation/SKILL.md)** — Effectuation: start from means and affordable loss, advance via real commitments rather than forecasts. (`v0.1-draft`, adapted import)
+- **[first-mover-advantage](skills/strategy-competition/first-mover-advantage/SKILL.md)** — First-mover advantage vs fast following: where pioneering pays off and where it backfires. (`v0.1-draft`)
 - **[flywheel](skills/strategy-competition/flywheel/SKILL.md)** — Flywheel: design or diagnose accelerating causal loops where each turn strengthens the next.
 - **[ge-mckinsey-matrix](skills/strategy-competition/ge-mckinsey-matrix/SKILL.md)** — GE–McKinsey nine-box: industry attractiveness × competitive strength for invest/select/harvest.
 - **[jobs-to-be-done](skills/strategy-competition/jobs-to-be-done/SKILL.md)** — Jobs to be done: users hire products for progress in a situation, not for feature lists. (`v0.1-draft`, adapted import)
@@ -268,6 +281,7 @@ Five forces, moats, flywheels, SWOT, blue ocean, second curve, disruption, BCG, 
 - **[porters-diamond](skills/strategy-competition/porters-diamond/SKILL.md)** — Porter's Diamond: why a nation/region's industry cluster keeps producing globally leading firms (≠ Porter's five forces).
 - **[porters-five-forces](skills/strategy-competition/porters-five-forces/SKILL.md)** — Porter’s five forces: diagnose industry profit structure via rivalry, entrants, substitutes, buyers, suppliers.
 - **[positioning](skills/strategy-competition/positioning/SKILL.md)** — Positioning: own a clear, defensible spot in the target mind.
+- **[red-queen-effect](skills/strategy-competition/red-queen-effect/SKILL.md)** — Red Queen effect: rivals all improve while relative positions stay put. (`v0.1-draft`)
 - **[resource-based-view](skills/strategy-competition/resource-based-view/SKILL.md)** — Resource-based view: internal heterogeneous resources/capabilities as advantage sources.
 - **[second-curve](skills/strategy-competition/second-curve/SKILL.md)** — Second curve: start the next S-curve before the first peaks; set funding and kill rules.
 - **[strategic-clock](skills/strategy-competition/strategic-clock/SKILL.md)** — Strategic clock: price × perceived value paths; spot stuck-in-the-middle.
@@ -279,13 +293,14 @@ Five forces, moats, flywheels, SWOT, blue ocean, second curve, disruption, BCG, 
 - **[value-proposition-canvas](skills/strategy-competition/value-proposition-canvas/SKILL.md)** — Value Proposition Canvas: match customer jobs/pains/gains against a value map, item by item (≠ positioning).
 - **[vrio](skills/strategy-competition/vrio/SKILL.md)** — VRIO: audit whether resources are valuable, rare, costly to imitate, and organized.
 
-### Efficiency & Execution（31）
+### Efficiency & Execution（33）
 
 Eisenhower, PDCA, M3 batch (Pomodoro, GTD, Kanban, agile, lean, critical path, 5S), plus batches (batching, checklist/SOP, continuous improvement, delegation, eat-the-frog, energy, Gantt, milestones, standup, time-blocking, two-minute rule, WIP limits), plus a 2026-08-19 roster-completion batch (meeting hygiene, single-tasking, task-switching cost, Inbox Zero, structured procrastination, buffer time, mise en place, weekly review, commitment devices). Deep work lives under Learning & Growth.
 
 - **[agile-iteration](skills/efficiency-execution/agile-iteration/SKILL.md)** — Agile iteration: short timeboxes delivering inspectable increments, then adapt.
 - **[batching](skills/efficiency-execution/batching/SKILL.md)** — Batching: group similar tasks to cut context switching.
 - **[buffer-time](skills/efficiency-execution/buffer-time/SKILL.md)** — Buffer time: pool per-task safety margins into a few strategic buffers, monitored by consumption rate not per-task deadlines (Critical Chain).
+- **[caching](skills/efficiency-execution/caching/SKILL.md)** — Caching: arrange things, files and knowledge by recency of use to cut retrieval cost. (`v0.1-draft`)
 - **[checklist-sop](skills/efficiency-execution/checklist-sop/SKILL.md)** — Checklist/SOP: externalize critical steps to cut omission variance.
 - **[commitment-devices](skills/efficiency-execution/commitment-devices/SKILL.md)** — Commitment devices: bind your future self to an externally-enforced cost while calm, so backing out becomes worse than finishing.
 - **[continuous-improvement](skills/efficiency-execution/continuous-improvement/SKILL.md)** — Continuous improvement (Kaizen): small, frequent standard raises.
@@ -306,6 +321,7 @@ Eisenhower, PDCA, M3 batch (Pomodoro, GTD, Kanban, agile, lean, critical path, 5
 - **[pdca](skills/efficiency-execution/pdca/SKILL.md)** — PDCA: Plan–Do–Check/Study–Act continuous improvement loops with explicit measures.
 - **[pomodoro](skills/efficiency-execution/pomodoro/SKILL.md)** — Pomodoro: fixed focus/break timeboxes (≠ deep-work long blocks).
 - **[raci](skills/efficiency-execution/raci/SKILL.md)** — RACI: cross-role responsibility matrix — exactly one Accountable owner per task (≠ delegation).
+- **[scheduling-rules](skills/efficiency-execution/scheduling-rules/SKILL.md)** — Scheduling rules: pick earliest-due-date, shortest-job-first or weighted SJF by what you're minimizing. (`v0.1-draft`)
 - **[single-tasking](skills/efficiency-execution/single-tasking/SKILL.md)** — Single-tasking: process one task at a time, finishing cleanly before switching, instead of being interrupt-driven.
 - **[standup](skills/efficiency-execution/standup/SKILL.md)** — Standup: short sync of yesterday/today/blockers.
 - **[structured-procrastination](skills/efficiency-execution/structured-procrastination/SKILL.md)** — Structured procrastination: Perry's tongue-in-cheek trick — let avoidance of a big task drive completion of other useful ones; not for real procrastination addiction.
@@ -315,31 +331,38 @@ Eisenhower, PDCA, M3 batch (Pomodoro, GTD, Kanban, agile, lean, critical path, 5
 - **[weekly-review](skills/efficiency-execution/weekly-review/SKILL.md)** — Weekly review: a protected timebox to clear, check, and redirect — usable standalone outside GTD.
 - **[wip-limits](skills/efficiency-execution/wip-limits/SKILL.md)** — WIP limits: cap in-progress work to expose bottlenecks.
 
-### Systems & Complexity（24）
+### Systems & Complexity（31）
 - **[causal-loop-diagram](skills/systems-complexity/causal-loop-diagram/SKILL.md)** — Causal loop diagram: polarity-marked reinforcing/balancing loops with delays.
 - **[collective-intelligence](skills/systems-complexity/collective-intelligence/SKILL.md)** — Collective intelligence: diversity, independence, and aggregation design.
 - **[complex-adaptive-systems](skills/systems-complexity/complex-adaptive-systems/SKILL.md)** — Complex adaptive systems: heterogeneous adapting agents, local rules, coevolution.
+- **[complex-contagion](skills/systems-complexity/complex-contagion/SKILL.md)** — Complex contagion and SIR: how behaviors that need reinforcement from several contacts spread. (`v0.1-draft`)
 - **[cynefin](skills/systems-complexity/cynefin/SKILL.md)** — Cynefin: classify the cause-effect domain first, then pick the matching response sequence. (`v0.1-draft`, adapted import)
 - **[delay-feedback](skills/systems-complexity/delay-feedback/SKILL.md)** — Delay feedback: how lags create overshoot and oscillation.
 - **[dissipative-structures](skills/systems-complexity/dissipative-structures/SKILL.md)** — Dissipative structures: far-from-equilibrium order via fluctuations past a threshold, sustained by ongoing dissipation.
+- **[dunbars-number](skills/systems-complexity/dunbars-number/SKILL.md)** — Dunbar's number: the ~150 stable-relationship hypothesis and the evidence against treating it as a law. (`v0.1-draft`)
+- **[echo-chamber](skills/systems-complexity/echo-chamber/SKILL.md)** — Echo chambers and homophily, and the mixed evidence on filter bubbles. (`v0.1-draft`)
 - **[edge-of-chaos](skills/systems-complexity/edge-of-chaos/SKILL.md)** — Edge of chaos: workable zone between freeze and scramble.
 - **[emergence](skills/systems-complexity/emergence/SKILL.md)** — Emergence: macro patterns from micro interactions, not linear sums of parts.
 - **[fitness-landscape](skills/systems-complexity/fitness-landscape/SKILL.md)** — Fitness landscape: multi-peak search, local optima, jump or reshape.
 - **[fractals](skills/systems-complexity/fractals/SKILL.md)** — Fractals: cross-scale self-similarity within a stated scale window.
 - **[homeostasis](skills/systems-complexity/homeostasis/SKILL.md)** — Homeostasis: sense–compare–actuate regulation around a setpoint.
 - **[iceberg-model](skills/systems-complexity/iceberg-model/SKILL.md)** — Iceberg model: layer artifacts/behaviors above norms and basic assumptions—don’t only change the waterline.
+- **[information-cascade](skills/systems-complexity/information-cascade/SKILL.md)** — Information cascades: rational people drop private signals to follow predecessors; cascades are fragile. (`v0.1-draft`)
 - **[leverage](skills/systems-complexity/leverage/SKILL.md)** — Leverage points: find small interventions with large structural effect (Meadows)—not financial leverage cheerleading.
 - **[multistability](skills/systems-complexity/multistability/SKILL.md)** — Multistability: multiple attractors and hysteresis.
 - **[network-topology](skills/systems-complexity/network-topology/SKILL.md)** — Network topology: graph metrics and structural interventions.
 - **[normal-distribution](skills/systems-complexity/normal-distribution/SKILL.md)** — Normal distribution: thin-tailed bell curve; contrast with power laws.
 - **[power-law](skills/systems-complexity/power-law/SKILL.md)** — Power law: heavy tails and tail-aware strategy; contrast with the normal.
 - **[requisite-variety](skills/systems-complexity/requisite-variety/SKILL.md)** — Requisite variety: Ashby matching of disturbance vs response menus.
+- **[resilience](skills/systems-complexity/resilience/SKILL.md)** — Resilience: engineering resilience (recovery speed) vs ecological resilience (absorbing shocks without crossing thresholds). (`v0.1-draft`)
 - **[scale-free-network](skills/systems-complexity/scale-free-network/SKILL.md)** — Scale-free network: heavy-tailed degrees and hubs; preferential attachment and fragility.
 - **[self-organization](skills/systems-complexity/self-organization/SKILL.md)** — Self-organization: order from local rules and flows without a central blueprint.
 - **[small-world-network](skills/systems-complexity/small-world-network/SKILL.md)** — Small-world network: high clustering with short paths via a few long-range shortcuts.
 - **[stock-and-flow](skills/systems-complexity/stock-and-flow/SKILL.md)** — Stock and flow: bathtub accumulation with unit-consistent rates.
+- **[structural-holes](skills/systems-complexity/structural-holes/SKILL.md)** — Structural holes: brokering between disconnected groups brings information and control advantages, at a cost. (`v0.1-draft`)
 - **[system-archetypes](skills/systems-complexity/system-archetypes/SKILL.md)** — System archetypes: reusable feedback stories (limits to growth, fixes that fail, …).
 - **[tipping-point](skills/systems-complexity/tipping-point/SKILL.md)** — Tipping point: nonlinear phase change near critical mass—state can flip quickly past a threshold.
+- **[weak-ties](skills/systems-complexity/weak-ties/SKILL.md)** — Weak ties: new information and opportunities tend to come from moderate, cross-cluster ties. (`v0.1-draft`)
 
 ### Macroeconomic Theories（30）
 
@@ -376,7 +399,7 @@ Macroeconomic theories.
 - **[tobins-q](skills/econ-macro-theories/tobins-q/SKILL.md)** — Tobin’s Q: market value vs replacement cost of assets; Q>1 favors expansion.
 - **[trickle-down-economics](skills/econ-macro-theories/trickle-down-economics/SKILL.md)** — Trickle-down: claim that gains at the top percolate downward—often weakly evidenced and easily misused.
 
-### Microeconomics & Markets（30）
+### Microeconomics & Markets（31）
 
 Microeconomics and market mechanisms.
 
@@ -393,6 +416,7 @@ Microeconomics and market mechanisms.
 - **[externality](skills/econ-micro-markets/externality/SKILL.md)** — Externality: effects on bystanders not reflected in market prices.
 - **[general-equilibrium](skills/econ-micro-markets/general-equilibrium/SKILL.md)** — General equilibrium: linked analysis where all markets clear simultaneously.
 - **[lemons-market](skills/econ-micro-markets/lemons-market/SKILL.md)** — Lemons market: quality asymmetry can drive bad products to crowd out good ones.
+- **[marginal-thinking](skills/econ-micro-markets/marginal-thinking/SKILL.md)** — Marginal thinking: compare the benefit and cost of one more unit, not the average. (`v0.1-draft`)
 - **[monopolistic-competition](skills/econ-micro-markets/monopolistic-competition/SKILL.md)** — Monopolistic competition: many firms sell differentiated goods—some pricing power plus intense rivalry.
 - **[monopoly-natural-monopoly](skills/econ-micro-markets/monopoly-natural-monopoly/SKILL.md)** — Monopoly / natural monopoly: sole supply; natural monopoly when one firm is the cheapest way to produce.
 - **[moral-hazard](skills/econ-micro-markets/moral-hazard/SKILL.md)** — Moral hazard: after contracting, one party changes hidden behavior because they don’t bear full consequences.
@@ -411,7 +435,7 @@ Microeconomics and market mechanisms.
 - **[transaction-costs-coase](skills/econ-micro-markets/transaction-costs-coase/SKILL.md)** — Transaction costs & Coase: with clear rights and low enough costs, parties can bargain externalities; else institutions matter.
 - **[veblen-effect](skills/econ-micro-markets/veblen-effect/SKILL.md)** — Veblen effect: higher price raises demand via status/conspicuous signaling.
 
-### Game Theory & Strategy（32）
+### Game Theory & Strategy（33）
 
 Game theory and strategy models.
 
@@ -441,6 +465,7 @@ Game theory and strategy models.
 - **[schelling-point](skills/game-theory-models/schelling-point/SKILL.md)** — Schelling point: the option people converge on without communication.
 - **[shapley-value](skills/game-theory-models/shapley-value/SKILL.md)** — Shapley value: fair division by average marginal contribution.
 - **[signaling-games](skills/game-theory-models/signaling-games/SKILL.md)** — Signaling games: informed senders and uninformed receivers contest information.
+- **[skin-in-the-game](skills/game-theory-models/skin-in-the-game/SKILL.md)** — Skin in the game: whether advisers and decision-makers bear the downside. (`v0.1-draft`)
 - **[stag-hunt](skills/game-theory-models/stag-hunt/SKILL.md)** — Stag hunt: cooperation pays more but requires mutual trust; safe hare is tempting.
 - **[subgame-perfect-equilibrium](skills/game-theory-models/subgame-perfect-equilibrium/SKILL.md)** — Subgame-perfect equilibrium: refine Nash by eliminating non-credible threats.
 - **[travelers-dilemma](skills/game-theory-models/travelers-dilemma/SKILL.md)** — Traveler’s dilemma: chasing individual optimum can make both worse off.
@@ -448,7 +473,7 @@ Game theory and strategy models.
 - **[ultimatum-game](skills/game-theory-models/ultimatum-game/SKILL.md)** — Ultimatum game: responders may reject unfair splits even at a personal cost.
 - **[zero-sum-game](skills/game-theory-models/zero-sum-game/SKILL.md)** — Zero-sum game: one side’s gain equals the other’s loss.
 
-### Behavioral Biases（31）
+### Behavioral Biases（35）
 
 Prospect theory, heuristics, and systematic biases.
 
@@ -457,15 +482,18 @@ Prospect theory, heuristics, and systematic biases.
 - **[attribution-theory](skills/behavioral-biases/attribution-theory/SKILL.md)** — Attribution theory: separate internal vs external explanations of outcomes; watch bias patterns.
 - **[authority-bias](skills/behavioral-biases/authority-bias/SKILL.md)** — Authority bias: titles, uniforms, or expert aura lower independent verification standards.
 - **[availability-heuristic](skills/behavioral-biases/availability-heuristic/SKILL.md)** — Availability heuristic: vivid/recent/easy-to-recall cases mistaken for higher base rates.
+- **[bystander-effect](skills/behavioral-biases/bystander-effect/SKILL.md)** — Bystander effect: diffusion of responsibility in groups, and the evidence limits (including the Genovese myth). (`v0.1-draft`)
 - **[commitment-consistency](skills/behavioral-biases/commitment-consistency/SKILL.md)** — Commitment & consistency: small pledges escalate into larger compliance—or help lock better habits.
 - **[confirmation-bias](skills/behavioral-biases/confirmation-bias/SKILL.md)** — Confirmation bias: search, remember, and interpret evidence in ways that protect prior beliefs.
 - **[curse-of-knowledge](skills/behavioral-biases/curse-of-knowledge/SKILL.md)** — Curse of knowledge: once you know it, you can't imagine not knowing it; explanations and docs fail. (`v0.1-draft`)
 - **[decoy-effect](skills/behavioral-biases/decoy-effect/SKILL.md)** — Decoy effect: an asymmetrically dominated third option steers share between two real options.
 - **[default-effect](skills/behavioral-biases/default-effect/SKILL.md)** — Default effect: preset options (opt-in/out) heavily shape choices like donations or privacy.
+- **[denominator-neglect](skills/behavioral-biases/denominator-neglect/SKILL.md)** — Denominator neglect: attending to counts and cases while ignoring rates and absolute risk. (`v0.1-draft`)
 - **[dunning-kruger](skills/behavioral-biases/dunning-kruger/SKILL.md)** — Dunning–Kruger: low performers often overestimate relative ability; calibrate self-assessment.
 - **[endowment-effect](skills/behavioral-biases/endowment-effect/SKILL.md)** — Endowment effect: mere ownership inflates valuation and blocks trades/rebalancing.
 - **[framing-effect](skills/behavioral-biases/framing-effect/SKILL.md)** — Framing effect: identical outcomes change choices when worded as gains vs losses.
 - **[gamblers-fallacy](skills/behavioral-biases/gamblers-fallacy/SKILL.md)** — Gambler’s fallacy: believing independent random sequences “owe” a correction.
+- **[hedonic-adaptation](skills/behavioral-biases/hedonic-adaptation/SKILL.md)** — Hedonic adaptation: emotional impact fades, though not every life event is fully adapted to. (`v0.1-draft`)
 - **[hindsight-bias](skills/behavioral-biases/hindsight-bias/SKILL.md)** — Hindsight bias: after outcomes, exaggerate how predictable they felt beforehand.
 - **[hot-hand-fallacy](skills/behavioral-biases/hot-hand-fallacy/SKILL.md)** — Hot-hand fallacy: treat random or weak streaks as a hot state that warrants chasing.
 - **[hyperbolic-discounting](skills/behavioral-biases/hyperbolic-discounting/SKILL.md)** — Hyperbolic discounting: overweight near-term rewards/costs → time-inconsistent plans.
@@ -479,6 +507,7 @@ Prospect theory, heuristics, and systematic biases.
 - **[reciprocity](skills/behavioral-biases/reciprocity/SKILL.md)** — Reciprocity: “give first, then ask” creates return pressure—for defense or fair design.
 - **[representativeness-heuristic](skills/behavioral-biases/representativeness-heuristic/SKILL.md)** — Representativeness: judge probability by “how typical the story looks,” ignoring base rates.
 - **[scarcity-principle](skills/behavioral-biases/scarcity-principle/SKILL.md)** — Scarcity principle: limited/urgent/exclusive cues inflate subjective value beyond real constraints.
+- **[self-serving-bias](skills/behavioral-biases/self-serving-bias/SKILL.md)** — Self-serving bias: credit for success, blame for failure on circumstances, with cross-cultural variation. (`v0.1-draft`)
 - **[social-proof](skills/behavioral-biases/social-proof/SKILL.md)** — Social proof: follow “what others do,” especially under uncertainty.
 - **[status-quo-bias](skills/behavioral-biases/status-quo-bias/SKILL.md)** — Status quo bias: prefer keeping current arrangements even when switching has higher expected net value.
 - **[sunk-cost](skills/behavioral-biases/sunk-cost/SKILL.md)** — Sunk cost: ignore irrecoverable past outlays when deciding whether to continue.

@@ -7,6 +7,7 @@ description: >
 metadata:
   author: modelosophy（蒸馏自 Ries & Trout Positioning 及品类心智竞争实践，非原书卡片照抄）
   version: v1.0
+  model_type: 启发法
   source: Ries & Trout, Positioning; 品类战略实践；研究笔记 docs/books/strategy-competition-batch/
 ---
 

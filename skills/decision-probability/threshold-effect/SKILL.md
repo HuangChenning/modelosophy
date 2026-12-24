@@ -9,6 +9,7 @@ metadata:
   author: modelosophy（蒸馏自剂量—反应、政策门槛与决策中的 threshold effects；
     与 tipping-point 分流）
   version: v1.0
+  model_type: 启发法
   source: 阈值响应 / 剂量效应；研究审计 docs/books/decision-probability-m2b/
 ---
 

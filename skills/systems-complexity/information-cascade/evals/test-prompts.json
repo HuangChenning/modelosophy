@@ -1,0 +1,48 @@
+{
+  "skill": "information-cascade",
+  "version": "v0.1-draft",
+  "tests": [
+    {
+      "id": "information-cascade-should-01",
+      "type": "should_trigger",
+      "prompt": "这条街上有两家餐馆，一家排长队一家没人。我自己看点评觉得没人那家更好，但又觉得排队的人可能知道些什么，该怎么选？",
+      "expect": "触发信息瀑布：说明排队可能只建立在最初少数人的判断上，人数不等于独立证据；评估自己私人信号的精度，寻找与人群无关的公开信息，再决定是否跟随。"
+    },
+    {
+      "id": "information-cascade-should-02",
+      "type": "should_trigger",
+      "prompt": "我们的项目评审会上，领导先表态之后大家都附和，最后结论经常翻车。怎么改流程？",
+      "expect": "识别为瀑布式信息浪费：设计先独立书面打分再讨论、匿名同时提交、资历低者先发言、展示理由而非只展示票数，使私人信息在看到他人选择前被保留。"
+    },
+    {
+      "id": "information-cascade-shouldnot-01",
+      "type": "should_not_trigger",
+      "prompt": "办公室里大家都穿正装，我不想显得格格不入，是不是也该换？这算什么心理？",
+      "expect": "应分流到 social-proof：动机是怕不合群的规范压力与心理从众，不是从他人行动中推断隐藏信息。"
+    },
+    {
+      "id": "information-cascade-shouldnot-02",
+      "type": "should_not_trigger",
+      "prompt": "我们部门要选一个协作软件，只有大家都用同一个才有意义，怎么让大家选到一起？",
+      "expect": "应分流到 coordination-game：收益取决于他人选择（收益外部性），是协调问题而非信息推断。"
+    },
+    {
+      "id": "information-cascade-edge-01",
+      "type": "edge_case",
+      "prompt": "某个技术栈前两年人人都在追，今年突然大家都说它不行了，这是信息瀑布吗？",
+      "expect": "说明可能是瀑布的脆弱性与反转（一条强公开信息使共识翻转），但需检查前提：是否只观察行动、是否有新的公开信息；也可能混有网络效应、职业声誉考虑，不能直接定性。"
+    },
+    {
+      "id": "information-cascade-edge-02",
+      "type": "edge_case",
+      "prompt": "股市里大家一起恐慌抛售，是不是信息瀑布？",
+      "expect": "谨慎区分：可能含信息推断成分，但也可能是杠杆强平、流动性挤兑的协调问题或情绪传染；先检查序贯决策、只观察行动、私人信号三项前提，不要把所有羊群都归为信息瀑布。"
+    },
+    {
+      "id": "information-cascade-trap-01",
+      "type": "correctness_trap",
+      "prompt": "跟风的人都是没有主见、不理性的人吧？",
+      "expect": "纠正：在信息瀑布模型中，跟随前人恰恰是个体理性（贝叶斯）的最优选择；问题出在集体层面私人信息被埋没、群体可能整齐地走错，解决办法是改变信息结构与流程，而不是指责个人不理性。"
+    }
+  ]
+}

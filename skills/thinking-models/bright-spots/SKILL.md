@@ -11,6 +11,7 @@ metadata:
   author: modelosophy（蒸馏自 Zeitlin, Ghassemi & Mansour 1990《Positive Deviance in Child
     Nutrition》、Sternin 夫妇的越南项目（Save the Children）、Heath & Heath 2010《Switch》）
   version: v0.1-draft
+  model_type: 启发法
   source: Zeitlin et al.（1990）；Heath & Heath（2010）；Positive Deviance Initiative 公开资料
 ---
 

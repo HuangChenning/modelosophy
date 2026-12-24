@@ -13,6 +13,7 @@ metadata:
   author: modelosophy（蒸馏自亚里士多德 archê + 马斯克公开表述的 first principles 工程用法
     + 基础主义/无穷回溯问题 + 《万物皆模型》100个思维模型卡片，cangjie-skill 阶段2产出）
   version: v1.0
+  model_type: 启发法
   source: docs/books/wanwu-jie-moxing/candidates/{framework,case,principle,counter-example}.md
 ---
 

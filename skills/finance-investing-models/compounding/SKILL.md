@@ -10,6 +10,7 @@ metadata:
   author: modelosophy（蒸馏自复利公式与长期回报文献 + 习惯/债务同构
     + 《万物皆模型》复利效应卡片）
   version: v1.0
+  model_type: 正式模型
   source: docs/books/wanwu-jie-moxing/candidates/batch-19-30.md
 ---
 

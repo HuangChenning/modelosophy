@@ -5,6 +5,7 @@ description: >
 metadata:
   author: modelosophy
   version: v1.0
+  model_type: 正式模型
   source: Romer；Lucas；内生增长综述；研究笔记 docs/books/econ-knowledge-skills/
 ---
 

@@ -6,7 +6,7 @@
 
 路径：`skills/econ-micro-markets/<skill-name>/SKILL.md`。
 
-本分类合计 **30** 条。
+本分类合计 **31** 条。
 
 ## Skills
 
@@ -23,6 +23,7 @@
 - **[externality](./externality/SKILL.md)** — 外部性：行为对旁观者造成未在市场价格中反映的影响。
 - **[general-equilibrium](./general-equilibrium/SKILL.md)** — 一般均衡理论：所有市场同时出清的联动均衡分析。
 - **[lemons-market](./lemons-market/SKILL.md)** — 柠檬市场：质量信息不对称时，劣质品可能驱逐优质品。
+- **[marginal-thinking](./marginal-thinking/SKILL.md)** — 边际思维：比较多做一单位的收益与成本，而不是看平均（`v0.1-draft`）。
 - **[monopolistic-competition](./monopolistic-competition/SKILL.md)** — 垄断竞争：众多厂商卖差异化产品，有一定定价权又竞争激烈。
 - **[monopoly-natural-monopoly](./monopoly-natural-monopoly/SKILL.md)** — 垄断与自然垄断：独占供给；若成本结构使一家生产最便宜，称自然垄断。
 - **[moral-hazard](./moral-hazard/SKILL.md)** — 道德风险：签约后，一方因不承担全部后果而改变隐藏行为。
@@ -48,6 +49,8 @@
 - 新建条目均为 `v0.x-draft`；`opportunity-cost` 保持既有版本，不删不迁。
 - `economic-moat` / `porters-five-forces` → `strategy-competition/`；`long-term-thinking` → `thinking-models/`（均不迁入本分类）。
 - 研究审计仅本机：`docs/books/econ-micro-markets/`（gitignore）。
+
+- **补缺批次（`v0.1-draft`）**：marginal-thinking——对照 kcchien/model-thinking（MIT）找出的缺口选题，正文按学科原始文献重写，未经盲测。
 
 ## Other categories
 

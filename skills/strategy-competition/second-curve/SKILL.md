@@ -7,6 +7,7 @@ description: >
 metadata:
   author: modelosophy（蒸馏自 Charles Handy 第二曲线等管理叙事 + S 曲线增长实践）
   version: v1.0
+  model_type: 启发法
   source: Handy second curve；增长 S-curve 实践
 ---
 
