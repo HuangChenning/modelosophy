@@ -32,6 +32,7 @@
 
 - 重构 `cognitive-thinking-tools/lateral-thinking` 为水平思考入口：症状 → 技法路由表、一次只跑一种技法、共享放弃规则 / 冗余测试 / 元模式扫描；evals 重写为 12 条并重新盲测。
 - 补强 `cognitive-thinking-tools/critical-thinking`：新增第 5 步“给判决定价”（参照类先验、区间、推翻条件；规范性主张不直接报概率），参考 [Johna2an/critical-thinking](https://github.com/Johna2an/critical-thinking)（MIT）；evals 10 → 12 并重新盲测。
+- 修 `thinking-models/socratic-questioning` 的同名误触发：“用苏格拉底式方法教我”是教学而非诘问，改为分流到 `zpd` / `self-explanation`，并写明“永远不给答案”对新手与工作样例效应的证据相冲突（Kirschner, Sweller & Clark 2006；Bastani 等 2025）；顺带修正“苏格拉底始终不提出正面主张”与正文史实说明的自相矛盾。evals 11 → 13 并重新盲测。问题由 [bevibing/socrates-skill](https://github.com/bevibing/socrates-skill) 暴露，未复制其内容。
 - `inversion`、`six-thinking-hats`、`abstraction-ladder` 的“相关模型”补入与新技法的分流判据。
 - 强化入口 `thinking-models/thinking-partner`：第 1 步改为“先给条件式暂定判断，再只问一个最可能推翻它的缺口”；对话约定新增事实/推论/假设三分、对称标尺检查、未核事实标“待查”、不按模型投票、无模型配额；路由表从 13 组 85 行扩至 **15 组 114 行**（新增“搜索、排序与时机”与“网络、传播与群体”两组），evals 扩至 12 条。
 
